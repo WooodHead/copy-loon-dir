@@ -1,0 +1,384 @@
+{
+  "slug": "open-source-backup-tools-spdx-audit-2026",
+  "title": "开源备份工具 SPDX 许可证与活跃度核查报告（2026）",
+  "subtitle": "完整核查 20 个已确认 SPDX 许可证的 GitHub 开源备份、复制与恢复仓库（截至 2026 年 12 月 25 日合计 316,808 星标），逐项对比宽松与著作权保护许可条款、近期提交日期、归档风险以及搭配云存储的实际成本。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "仅供参考的软件定价与许可证信息。不构成网络安全保险核保、HIPAA、SOC2、GDPR 合规认证或勒索软件恢复 SLA 保证。SPDX 许可证摘要仅作信息参考，不构成法律意见；商业再分发或嵌入 SaaS 产品前请咨询专业律师。",
+  "sections": [
+    {
+      "heading": "1. 核查范围与总体数据：20 个已核实 SPDX 仓库，合计 316,808 星标",
+      "paragraphs": [
+        "开源备份软件可以省去前期软件授权费，但在企业采购评审中仍有两个不可回避的核查问题：一是商业再分发或打包交付时的许可证义务，二是上游仓库停更或归档后的维护风险。CopyLoon 在 2026 年 12 月 25 日的核查中，对全目录 169 款产品里所有已完成 SPDX 许可证元数据确认的 GitHub 开源备份仓库进行了完整盘点。最终共有 20 个仓库通过核验，合计拥有 316,808 个 GitHub 星标。",
+        "从星标分布看，社区关注高度集中在头部三款工具。排名前三的 syncthing/syncthing（92,102 星标）、rclone/rclone（61,937 星标）和 restic/restic（38,186 星标）合计 192,225 星标，占全部 316,808 星标的 60.68%。这三款全部归属于终端备份分类，说明开发者与技术团队对加密文件同步、多云存储传输和去重快照工具有极高的采用率。按仓库数量计算，数据库备份分类占比最高，共有 10 个仓库（占仓库数 50.00%，合计 88,571 星标，占星标总数 27.96%）；服务器与云备份、灾难恢复以及 SaaS 与 M365 备份三个分类各仅有 1 个已核实 SPDX 开源仓库。",
+        "整体维护活跃度表现良好，但必须单独标注两项已归档例外。20 个仓库中有 18 个仍保持活跃维护（311,693 星标，占比 98.39%），全部在 2026 年 11 月 29 日至 2026 年 12 月 25 日之间有过代码推送记录。其余 2 个仓库——superfly/litefs（4,925 星标，推送日期 2026-10-30，[ARCHIVED]）与 alcionai/corso（190 星标，推送日期 2024-10-11，[ARCHIVED]）——合计 5,115 星标（占比 1.61%），在 GitHub 上均已设为只读归档状态。CopyLoon 将这两个已归档仓库保留在 20 项核查清单中，正是为了帮助排查存量系统的团队一眼识别停更依赖。",
+        "同样需要说明的是未计入本次 20 个仓库与 316,808 星标总和的项目。目录里另有 5 个开源来源条目——pgbackrest/pgbackrest、wal-g/wal-g、percona/percona-xtrabackup、Altinity/clickhouse-backup 以及 clonezilla.org——因本轮快照尚未完成标准 SPDX 元数据核验，目前继续保留在询价分类中，不计入本文核心开源总数，从而保证所有汇总数字均可严格复核。"
+      ],
+      "bullets": [
+        "核查快照日期：2026 年 12 月 25 日，覆盖 CopyLoon 全部 169 款已收录产品。",
+        "已核实 SPDX 开源仓库总数：20 个 GitHub 仓库，精确星标合计 316,808。",
+        "活跃与归档比例：18 个活跃仓库（311,693 星标，98.39%）对比 2 个归档仓库（5,115 星标，1.61%）。",
+        "前三名集中度：syncthing/syncthing、rclone/rclone 与 restic/restic 合计 192,225 星标，占 60.68%。",
+        "许可证家族分布：14 个宽松许可仓库（Apache-2.0、MIT、BSD-2-Clause，合计 211,481 星标，66.75%）、1 个文件级弱著作权保护许可仓库（MPL-2.0，92,102 星标，29.07%）、5 个强著作权保护许可仓库（GPL-3.0，13,225 星标，4.17%）。",
+        "全目录背景：169 款产品 = 商业公开价 13 款 + 免费增值 2 款 + 已核实 SPDX 开源 20 款 + 询价型 134 款。"
+      ],
+      "table": {
+        "headers": [
+          "核查统计项",
+          "已核实数量",
+          "星标合计",
+          "占 316,808 星标比例",
+          "核查说明"
+        ],
+        "rows": [
+          ["全部已核实 SPDX 开源仓库", "20", "316,808", "100.00%", "CopyLoon 2026-12-25 快照精确加总"],
+          ["活跃仓库（未归档）", "18", "311,693", "98.39%", "最近推送均在 2026-11-29 至 2026-12-25 之间"],
+          ["已归档仓库 [ARCHIVED]", "2", "5,115", "1.61%", "superfly/litefs（4,925）与 alcionai/corso（190）"],
+          ["宽松许可证（Apache-2.0/MIT/BSD-2-Clause）", "14", "211,481", "66.75%", "含 10 个 Apache-2.0、3 个 MIT、1 个 BSD-2-Clause"],
+          ["弱著作权保护（MPL-2.0）", "1", "92,102", "29.07%", "仅 syncthing/syncthing 一项"],
+          ["强著作权保护（GPL-3.0）", "5", "13,225", "4.17%", "Barman、mydumper、Vorta、Borgmatic、FOG Project"]
+        ]
+      }
+    },
+    {
+      "heading": "2. 完整总表：全部 20 个已核实 SPDX 开源备份仓库",
+      "paragraphs": [
+        "下方总表按 GitHub 星标数量从高到低完整列出 CopyLoon 2026 年 12 月 25 日快照中的全部 20 个已核实 SPDX 开源备份仓库。每个项目的目录标识、显示名称、完整仓库路径、所属分类、精确 SPDX 许可证、星标数量、占 316,808 总星标的百分比、最近推送日期（pushedAt）及归档标记均按原始核查结果原样列出。",
+        "通读全表可以看到开源备份工具的技术覆盖面。文件与基础架构层包括点对点文件同步（syncthing/syncthing）、多云对象传输（rclone/rclone）以及加密去重快照工具（restic/restic、kopia/kopia、rustic-rs/rustic）。数据库层包括 MySQL 水平扩展集群（vitessio/vitess）、基于 SQLite 的容错复制数据库（rqlite/rqlite）、SQLite 持续流式复制（benbjohnson/litestream）、Kubernetes PostgreSQL 运维控制器（cloudnative-pg/cloudnative-pg）、带时间点恢复与校验界面的 PostgreSQL 备份工具（RostislavDugin/postgresus）、已归档的 FUSE 文件系统 SQLite 复制工具（superfly/litefs [ARCHIVED]）、PostgreSQL 备份管理器（EnterpriseDB/barman）、多线程 MySQL 导出工具（mydumper/mydumper）、定时云端备份命令行工具（gobackup/gobackup）以及 MongoDB 备份工具（percona/percona-backup-mongodb）。",
+        "其余五项涵盖 Kubernetes 应用与持久卷迁移（vmware-tanzu/velero）、两款 Borg Backup 客户端（borgbase/vorta 与 borgmatic-collective/borgmatic）、局域网电脑克隆与装机系统（FOGProject/fogproject），以及已归档的 Microsoft 365 开源备份工具（alcionai/corso [ARCHIVED]）。单行占比因四舍五入至两位小数，累加可能与 100.00% 存在 0.01% 的细微舍入差异，星标整数列相加则精确等于 316,808。"
+      ],
+      "bullets": [
+        "核查一致性：表中仓库路径、SPDX 标识、星标数、推送日期与归档标记均来自 2026 年 12 月 25 日核实记录。",
+        "归档标注：superfly/litefs 明确标记 [ARCHIVED]（推送 2026-10-30，4,925 星标）；alcionai/corso 明确标记 [ARCHIVED]（推送 2024-10-11，190 星标）。",
+        "Borg 依赖提醒：borgbase/vorta 与 borgmatic-collective/borgmatic 为 Borg Backup 前端或配置包装工具，商业打包前须一并检查底层 Borg Backup 的许可证。",
+        "单文件部署优势：Go 与 Rust 编写的项目（如 restic、rclone、kopia、syncthing、velero、litestream、cnpg、vitess、rqlite、gobackup 与 rustic）便于跨服务器快速分发与运行。",
+        "整数加总校验：92,102 + 61,937 + 38,186 + 21,463 + 18,034 + 15,177 + 14,863 + 10,418 + 9,774 + 9,512 + 4,925 + 3,558 + 3,292 + 3,264 + 3,100 + 2,553 + 2,385 + 1,731 + 344 + 190 = 316,808。"
+      ],
+      "table": {
+        "headers": [
+          "排名",
+          "名称（目录标识）",
+          "GitHub 仓库",
+          "分类",
+          "SPDX 许可证",
+          "星标数",
+          "占比",
+          "推送日期",
+          "状态"
+        ],
+        "rows": [
+          ["1", "Syncthing（syncthing-oss）", "syncthing/syncthing", "endpoint-backup", "MPL-2.0", "92,102", "29.07%", "2026-12-23", "活跃"],
+          ["2", "Rclone（rclone-oss）", "rclone/rclone", "endpoint-backup", "MIT", "61,937", "19.55%", "2026-12-21", "活跃"],
+          ["3", "Restic（restic-oss）", "restic/restic", "endpoint-backup", "BSD-2-Clause", "38,186", "12.05%", "2026-12-24", "活跃"],
+          ["4", "Vitess（vitess-oss）", "vitessio/vitess", "database-backup", "Apache-2.0", "21,463", "6.77%", "2026-12-24", "活跃"],
+          ["5", "rqlite（rqlite-oss）", "rqlite/rqlite", "database-backup", "MIT", "18,034", "5.69%", "2026-12-25", "活跃"],
+          ["6", "Kopia（kopia-oss）", "kopia/kopia", "endpoint-backup", "Apache-2.0", "15,177", "4.79%", "2026-12-23", "活跃"],
+          ["7", "Litestream（litestream-oss）", "benbjohnson/litestream", "database-backup", "Apache-2.0", "14,863", "4.69%", "2026-12-23", "活跃"],
+          ["8", "Velero（velero-oss）", "vmware-tanzu/velero", "server-cloud-backup", "Apache-2.0", "10,418", "3.29%", "2026-12-24", "活跃"],
+          ["9", "CloudNativePG（cnpg-oss）", "cloudnative-pg/cloudnative-pg", "database-backup", "Apache-2.0", "9,774", "3.09%", "2026-12-25", "活跃"],
+          ["10", "postgresus / pg_dump UI（pgbouncer-dump）", "RostislavDugin/postgresus", "database-backup", "Apache-2.0", "9,512", "3.00%", "2026-12-24", "活跃"],
+          ["11", "LiteFS（litefs-oss）", "superfly/litefs", "database-backup", "Apache-2.0", "4,925", "1.55%", "2026-10-30", "[ARCHIVED]"],
+          ["12", "Rustic（rustic-oss）", "rustic-rs/rustic", "endpoint-backup", "Apache-2.0", "3,558", "1.12%", "2026-12-19", "活跃"],
+          ["13", "Barman（barman-oss）", "EnterpriseDB/barman", "database-backup", "GPL-3.0", "3,292", "1.04%", "2026-12-14", "活跃"],
+          ["14", "mydumper（mydumper-oss）", "mydumper/mydumper", "database-backup", "GPL-3.0", "3,264", "1.03%", "2026-12-22", "活跃"],
+          ["15", "gobackup（dbbackup-go）", "gobackup/gobackup", "database-backup", "MIT", "3,100", "0.98%", "2026-12-08", "活跃"],
+          ["16", "Vorta（vorta-oss）", "borgbase/vorta", "endpoint-backup", "GPL-3.0", "2,553", "0.81%", "2026-11-29", "活跃"],
+          ["17", "Borgmatic（borgmatic-oss）", "borgmatic-collective/borgmatic", "endpoint-backup", "GPL-3.0", "2,385", "0.75%", "2026-12-24", "活跃"],
+          ["18", "FOG Project（fogproject-oss）", "FOGProject/fogproject", "disaster-recovery", "GPL-3.0", "1,731", "0.55%", "2026-12-25", "活跃"],
+          ["19", "Percona MongoDB Backup（percona-pbm-oss）", "percona/percona-backup-mongodb", "database-backup", "Apache-2.0", "344", "0.11%", "2026-12-23", "活跃"],
+          ["20", "Corso (M365)（corso-oss）", "alcionai/corso", "saas-m365-backup", "Apache-2.0", "190", "0.06%", "2024-10-11", "[ARCHIVED]"]
+        ]
+      }
+    },
+    {
+      "heading": "3. SPDX 许可证分布与条款事实对照（非法律意见）",
+      "paragraphs": [
+        "这 20 个已核实仓库共涉及五种标准 SPDX 许可证：Apache-2.0、MIT、BSD-2-Clause、MPL-2.0 与 GPL-3.0。值得注意，本集合中没有任何仓库采用 AGPL-3.0、SSPL、BSL 或自定义源码可见许可。按客观事实梳理这五类许可证的常见条款要求，有助于技术与采购团队在对外交付安装包、容器镜像或硬件设备前，提前识别需要法务审阅的项目。",
+        "按仓库数量计算，Apache-2.0 数量最多，共有 10 个仓库（占仓库数 50.00%），合计 90,224 星标（占星标总数 28.48%）。Apache-2.0 属于宽松许可证，包含明确的贡献者专利授权条款，要求保留版权与 NOTICE 声明，并对改动过的文件注明变更说明。MIT 包含 3 个仓库，合计 83,071 星标（26.22%）；BSD-2-Clause 仅含 restic/restic 1 个仓库，共 38,186 星标（12.05%）。这 14 个宽松许可仓库合计 211,481 星标，占全部星标的 66.75%。",
+        "其余 105,327 星标（33.25%）来自著作权保护型许可证。MPL-2.0 仅对应 syncthing/syncthing 1 个仓库，但凭借 92,102 星标（29.07%）成为单类星标占比最高的许可证。MPL-2.0 属于文件级弱著作权保护许可：对外分发时，直接修改过的 MPL-2.0 源码文件通常须继续以 MPL-2.0 公开，但放在更大作品里的独立新增专有文件可适用其他许可。GPL-3.0 涵盖 5 个仓库，合计 13,225 星标（4.17%），属于强著作权保护许可，对外分发修改版或紧密组合的衍生作品时通常须按 GPL-3.0 提供对应源代码。",
+        "再次强调：本节所有说明仅作标准 SPDX 许可证条款的客观摘要参考，不构成法律意见或商业合规保证。企业在将任何二进制文件、镜像、客户端界面或改动源码放入对外商业产品前，均应扫描完整间接依赖清单并交由专业律师审阅。"
+      ],
+      "bullets": [
+        "非法律意见声明：以下内容仅陈述常见 SPDX 许可证文本的事实差异，不替代执业律师审查。",
+        "Apache-2.0（10 个，90,224 星标，28.48%）：宽松许可，含专利授权条款，须保留声明及 NOTICE 文件并注明改动。",
+        "MIT（3 个，83,071 星标，26.22%）：简短宽松许可，须保留版权与许可声明，文本未包含专门的专利授权段。",
+        "BSD-2-Clause（1 个，38,186 星标，12.05%）：宽松许可，源码及二进制分发时须保留版权、两条条件与免责声明。",
+        "MPL-2.0（1 个，92,102 星标，29.07%）：文件级弱著作权保护许可，对外分发时已修改的 MPL 文件须按原许可共享。",
+        "GPL-3.0（5 个，13,225 星标，4.17%）：强著作权保护许可，对外分发衍生作品时须提供对应源码，并含部分设备安装条款。",
+        "本集合未出现类型：AGPL-3.0 等网络交互触发型许可及 BSL、SSPL 等源码可见许可均不在本次 20 个仓库之内。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "许可类别",
+          "仓库数",
+          "星标总数",
+          "星标占比",
+          "常见义务事实摘要（非法律意见）",
+          "内部使用与商业分发提示"
+        ],
+        "rows": [
+          ["Apache-2.0", "宽松许可", "10", "90,224", "28.48%", "保留许可、版权与 NOTICE；标注改动；含专利授权条款", "内部使用与商业集成通常摩擦较低"],
+          ["MIT", "宽松许可", "3", "83,071", "26.22%", "保留版权与许可声明；无专门专利授权文字", "通常摩擦较低，须核查间接依赖许可"],
+          ["BSD-2-Clause", "宽松许可", "1", "38,186", "12.05%", "在源码或二进制分发时保留版权、条件与免责声明", "通常摩擦较低，注意商标引用规范"],
+          ["MPL-2.0", "文件级弱著作权保护", "1", "92,102", "29.07%", "分发修改过的 MPL 覆盖文件时须按 MPL-2.0 共享", "内部自用无碍；对外修改须隔离 MPL 文件"],
+          ["GPL-3.0", "强著作权保护", "5", "13,225", "4.17%", "对外分发修改版或衍生作品须提供对应 GPL-3.0 源码", "内部运行不同于对外捆绑分发，须法务核查"]
+        ]
+      }
+    },
+    {
+      "heading": "4. 宽松许可核心仓库清单：14 个 Apache-2.0、MIT 与 BSD-2-Clause 项目",
+      "paragraphs": [
+        "这 14 个采用 Apache-2.0、MIT 或 BSD-2-Clause 许可的仓库合计 211,481 星标，占全部星标的 66.75%。只要遵守版权声明与 NOTICE 保留要求并通过法务复核，宽松许可在内部平台集成、自动化脚本调用以及客户现场部署场景中通常限制较少，因此常被技术团队列为首选候选。",
+        "在终端与服务器备份方面，rclone/rclone（MIT，61,937 星标，推送 2026-12-21）支持 S3、Google Drive、Dropbox、Backblaze B2、OneDrive、Wasabi、Google Cloud Storage、Azure Blob 及 Azure Files 等多种目标，常充当通用异地传输工具。restic/restic（BSD-2-Clause，38,186 星标，推送 2026-12-24）提供加密与去重快照备份，既可直连 S3 兼容存储，也可借助 Rclone 扩展目标。kopia/kopia（Apache-2.0，15,177 星标，推送 2026-12-23）同时提供命令行与图形界面，支持跨 Windows、macOS 与 Linux 的加密压缩去重备份。rustic-rs/rustic（Apache-2.0，3,558 星标，推送 2026-12-19）使用 Rust 实现快速加密去重备份，为倾向 Apache-2.0 许可的团队提供额外选择。",
+        "在数据库与容器领域，宽松许可几乎覆盖全部常见引擎。vitessio/vitess（Apache-2.0，21,463 星标，推送 2026-12-24）用于 MySQL 水平分片集群；rqlite/rqlite（MIT，18,034 星标，推送 2026-12-25）在 SQLite 之上构建轻量级容错集群数据库；benbjohnson/litestream（Apache-2.0，14,863 星标，推送 2026-12-23）为 SQLite 提供持续流式复制；vmware-tanzu/velero（Apache-2.0，10,418 星标，推送 2026-12-24）负责 Kubernetes 应用与持久卷备份迁移；cloudnative-pg/cloudnative-pg（Apache-2.0，9,774 星标，推送 2026-12-25）管理 Kubernetes 上的 PostgreSQL；RostislavDugin/postgresus（Apache-2.0，9,512 星标，推送 2026-12-24）提供带时间点恢复与恢复校验的 PostgreSQL 界面；gobackup/gobackup（MIT，3,100 星标，推送 2026-12-08）支持定时备份数据库与文件至云端；percona/percona-backup-mongodb（Apache-2.0，344 星标，推送 2026-12-23）负责 MongoDB 一致性备份。",
+        "需要重点警惕的两个宽松许可项目是 superfly/litefs（Apache-2.0，4,925 星标，推送 2026-10-30，[ARCHIVED]）与 alcionai/corso（Apache-2.0，190 星标，推送 2024-10-11，[ARCHIVED]）。风险不在许可证，而在官方已归档停止维护。宽松许可允许用户自行复制维护源码，但不会自动获得上游安全修补或云接口升级。"
+      ],
+      "bullets": [
+        "宽松许可星标核验：90,224（Apache-2.0）+ 83,071（MIT）+ 38,186（BSD-2-Clause）= 211,481 星标，共 14 个仓库。",
+        "活跃与归档拆分：12 个活跃宽松许可仓库（206,366 星标），以及 2 个已归档 Apache-2.0 仓库（5,115 星标）。",
+        "异地副本组合：rclone/rclone（MIT）搭配 Wasabi（7.99 美元/TB/月）可低成本实现多云或异地备份复制。",
+        "Kubernetes 组合：vmware-tanzu/velero 保护集群应用与持久卷，cloudnative-pg/cloudnative-pg 负责 PostgreSQL 归档与恢复。",
+        "SQLite 选型建议：新项目应选择活跃维护的 benbjohnson/litestream 或 rqlite/rqlite，避开已归档的 superfly/litefs [ARCHIVED]。",
+        "M365 风险警示：切勿在生产环境新部署已归档的 alcionai/corso [ARCHIVED]。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "SPDX 许可证",
+          "星标数",
+          "推送日期",
+          "状态",
+          "核心适用角色",
+          "适配存储目标"
+        ],
+        "rows": [
+          ["rclone/rclone", "MIT", "61,937", "2026-12-21", "活跃", "多云文件同步与对象存储命令行工具", "Wasabi、B2、S3、GCS、Azure Blob"],
+          ["restic/restic", "BSD-2-Clause", "38,186", "2026-12-24", "活跃", "加密去重快照备份程序", "S3 兼容对象存储或 Rclone 后端"],
+          ["vitessio/vitess", "Apache-2.0", "21,463", "2026-12-24", "活跃", "MySQL 水平扩展集群与数据弹性", "兼容对象存储集群备份"],
+          ["rqlite/rqlite", "MIT", "18,034", "2026-12-25", "活跃", "基于 SQLite 的轻量级容错数据库", "多节点仲裁与云端快照导出"],
+          ["kopia/kopia", "Apache-2.0", "15,177", "2026-12-23", "活跃", "跨平台命令行加界面加密去重备份", "S3、Wasabi、B2、GCS、WebDAV"],
+          ["benbjohnson/litestream", "Apache-2.0", "14,863", "2026-12-23", "活跃", "SQLite 流式 WAL 异步复制", "S3 兼容桶或副本磁盘"],
+          ["vmware-tanzu/velero", "Apache-2.0", "10,418", "2026-12-24", "活跃", "Kubernetes 应用与持久卷备份迁移", "对象存储加卷快照"],
+          ["cloudnative-pg/cloudnative-pg", "Apache-2.0", "9,774", "2026-12-25", "活跃", "Kubernetes 上 PostgreSQL 运维控制器", "对象存储 WAL 归档与基础备份"],
+          ["RostislavDugin/postgresus", "Apache-2.0", "9,512", "2026-12-24", "活跃", "PostgreSQL 备份界面与时间点恢复校验", "S3 兼容或本地存储"],
+          ["superfly/litefs", "Apache-2.0", "4,925", "2026-10-30", "[ARCHIVED]", "旧版 FUSE SQLite 集群复制工具", "已归档，新项目改选活跃替代"],
+          ["rustic-rs/rustic", "Apache-2.0", "3,558", "2026-12-19", "活跃", "Rust 实现的快速加密去重备份", "S3 兼容存储与本地仓库"],
+          ["gobackup/gobackup", "MIT", "3,100", "2026-12-08", "活跃", "数据库与文件定时云备份工具", "云对象存储及 FTP/SFTP"],
+          ["percona/percona-backup-mongodb", "Apache-2.0", "344", "2026-12-23", "活跃", "MongoDB 一致性备份与恢复", "S3 兼容对象存储或文件系统"],
+          ["alcionai/corso", "Apache-2.0", "190", "2024-10-11", "[ARCHIVED]", "旧版开源 Microsoft 365 备份", "已归档，建议改查商业方案"]
+        ]
+      }
+    },
+    {
+      "heading": "5. 著作权保护许可核查：MPL-2.0 与 GPL-3.0 项目评估",
+      "paragraphs": [
+        "另有 6 个仓库合计 105,327 星标（占总星标 33.25%）采用著作权保护型 SPDX 许可证：1 个为 MPL-2.0（syncthing/syncthing，92,102 星标），5 个为 GPL-3.0（合计 13,225 星标）。必须区分内部自用与对外分发两种情形：多数企业只在内部服务器或员工设备上运行开源备份工具而不对外出售修改版本，此时通常不触发对外公开自身业务代码的要求。",
+        "syncthing/syncthing（MPL-2.0，92,102 星标，推送 2026-12-23）是 CopyLoon 全部目录中星标最高的开源仓库。它解决的是多设备之间点对点持续文件同步，而不是不可变历史归档备份。实际运维中，文件同步会把误删操作或勒索加密变更一并同步到另一台设备，因此不能直接取代带版本保留与隔离加密快照的 Restic 或 Kopia。在 MPL-2.0 下，如果企业仅打包未修改的 Syncthing 可执行程序作为独立进程调用，一般审阅难度低于直接改动其源码文件；凡涉及修改 MPL 覆盖源码并对外分发时，须核对相应源码提供义务。",
+        "5 个 GPL-3.0 仓库均处于持续更新状态，在内部运维界口碑扎实。EnterpriseDB/barman（3,292 星标，推送 2026-12-14）专精 PostgreSQL 备份与恢复管理；mydumper/mydumper（3,264 星标，推送 2026-12-22）提供高性能多线程 MySQL 逻辑导出；borgbase/vorta（2,553 星标，推送 2026-11-29）是 Borg Backup 桌面图形客户端；borgmatic-collective/borgmatic（2,385 星标，推送 2026-12-24）用配置文件自动化管理服务器与工作站 Borg 备份；FOGProject/fogproject（1,731 星标，推送 2026-12-25）则用于局域网内电脑批量克隆与镜像管理。",
+        "如果托管服务商、硬件厂商或软件供应商计划把 GPL-3.0 工具直接打包进收费软件安装包或预装设备中，应请专业律师逐项确认调用方式（独立进程还是链接修改）、是否随包分发对应源码及安装说明。若内部政策要求避免一切 GPL-3.0 打包审查，可转向功能相近的宽松许可工具，例如以 postgresus 或 CloudNativePG 覆盖 PostgreSQL，以 gobackup 处理定时导出，以 Restic 或 Kopia 处理加密去重快照。"
+      ],
+      "bullets": [
+        "著作权保护星标校验：92,102（MPL-2.0）+ 3,292 + 3,264 + 2,553 + 2,385 + 1,731 = 105,327 星标（33.25%）。",
+        "同步不等于备份：syncthing/syncthing 会同步误删或勒索加密文件，须配合版本历史或不可变快照。",
+        "全部 6 项均处于活跃状态：所有 MPL-2.0 与 GPL-3.0 仓库在 2026-11-29 至 2026-12-25 之间均有推送。",
+        "自用与分发界限：在公司内部运行 Barman、mydumper、Vorta、Borgmatic 或 FOG Project 与对外捆绑再分发在许可义务上明显不同。",
+        "上游 Borg 依赖：使用 Vorta 与 Borgmatic 时，应同步检查底层 Borg Backup 的许可证版本。",
+        "提示：商业打包与再分发前请咨询具备开源许可经验的执业律师。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "SPDX 许可证",
+          "限制范围",
+          "星标数",
+          "推送日期",
+          "分类",
+          "业务角色与打包注意事项"
+        ],
+        "rows": [
+          ["syncthing/syncthing", "MPL-2.0", "文件级弱保护", "92,102", "2026-12-23", "endpoint-backup", "点对点连续同步；需搭配不可变快照；分发改动文件须保留 MPL"],
+          ["EnterpriseDB/barman", "GPL-3.0", "强著作权保护", "3,292", "2026-12-14", "database-backup", "PostgreSQL 备份管理器；常见于内部运维，设备捆绑需审查"],
+          ["mydumper/mydumper", "GPL-3.0", "强著作权保护", "3,264", "2026-12-22", "database-backup", "MySQL 并行逻辑导出工具；对外再分发须核对源码提供义务"],
+          ["borgbase/vorta", "GPL-3.0", "强著作权保护", "2,553", "2026-11-29", "endpoint-backup", "Borg Backup 桌面界面；须单独复核底层 Borg 许可证"],
+          ["borgmatic-collective/borgmatic", "GPL-3.0", "强著作权保护", "2,385", "2026-12-24", "endpoint-backup", "配置驱动 Borg 自动化；须单独复核底层 Borg 许可证"],
+          ["FOGProject/fogproject", "GPL-3.0", "强著作权保护", "1,731", "2026-12-25", "disaster-recovery", "局域网装机与磁盘克隆；非跨区域连续云容灾"]
+        ]
+      }
+    },
+    {
+      "heading": "6. 五大分类覆盖分析：终端、数据库、容器、容灾与 M365 缺口",
+      "paragraphs": [
+        "将 20 个已核实 SPDX 仓库映射回 CopyLoon 五大业务分类后，开源供给失衡现象一目了然。开发者常用的终端文件备份和数据库备份生态十分成熟，容器云备份高度集中在 Kubernetes，灾难恢复仅停留在本地克隆镜像阶段，而 Microsoft 365 云办公备份则在开源领域出现了明显断层。",
+        "终端备份分类共有 7 个活跃仓库，合计 215,898 星标，独占全部星标的 68.15%。覆盖范围从点对点同步（syncthing/syncthing）、跨云传输（rclone/rclone）到加密去重快照（restic/restic、kopia/kopia、rustic-rs/rustic）以及 Borg 客户端（borgbase/vorta、borgmatic-collective/borgmatic）。与 Backblaze（年付折合 8.25 美元/月/电脑）或 CrashPlan（年付 7.33 美元/用户/月）等商业产品相比，开源方案缺少的是开包即用的集中管理后台、终端统一策略下发、法务留置和无限量云端空间托管。",
+        "数据库备份分类以 10 个仓库位居数量第一（占比 50.00%），合计 88,571 星标（27.96%），其中 9 个活跃（83,646 星标）、1 个已归档（superfly/litefs，4,925 星标）。开源工具完整覆盖 SQLite、PostgreSQL、MySQL 与 MongoDB 四大引擎，因此技术团队往往用免费数据库备份程序搭配按量对象存储，而不急于采购昂贵的询价型企业套件。",
+        "其余三大分类均只有 1 个已核实仓库。服务器与云备份分类仅包含 vmware-tanzu/velero（10,418 星标，活跃，专注 Kubernetes），缺少面向传统虚拟机和物理机的多租户托管面板。灾难恢复分类仅包含 FOGProject/fogproject（1,731 星标，活跃，专注局域网克隆装机），跨区域连续容灾依然完全依赖询价型商业 DRaaS。缺口最突出的是 SaaS 与 M365 备份分类：唯一收录的 alcionai/corso（190 星标，推送日期 2024-10-11）已经标记 [ARCHIVED]，意味着本核查数据集中已没有任何活跃的已核实 SPDX 开源 M365 备份方案，企业必须预留商业 SaaS 席位预算。"
+      ],
+      "bullets": [
+        "endpoint-backup（终端备份）：7 个仓库全部活跃，215,898 星标（68.15%），开源生态最成熟。",
+        "database-backup（数据库备份）：10 个仓库（9 活跃、1 已归档），88,571 星标（27.96%），覆盖四大主流数据库引擎。",
+        "server-cloud-backup（服务器与云）：1 个活跃仓库（velero），10,418 星标（3.29%），偏重 Kubernetes 持久卷。",
+        "disaster-recovery（灾难恢复）：1 个活跃仓库（fogproject），1,731 星标（0.55%），仅覆盖克隆镜像。",
+        "saas-m365-backup（SaaS 与 M365）：1 个已归档仓库（corso [ARCHIVED]），190 星标（0.06%），零活跃替代项。",
+        "百分比加总检查：68.15% + 27.96% + 3.29% + 0.55% + 0.06% = 100.01%（两位小数舍入）。"
+      ],
+      "table": {
+        "headers": [
+          "CopyLoon 目录分类",
+          "仓库数",
+          "活跃与归档",
+          "分类星标合计",
+          "占总星标比例",
+          "包含的已核实仓库",
+          "相较商业产品的核心缺口"
+        ],
+        "rows": [
+          ["endpoint-backup", "7", "7 活跃 / 0 归档", "215,898", "68.15%", "syncthing、rclone、restic、kopia、rustic、vorta、borgmatic", "集中终端管控、合规留置及自带不限量存储"],
+          ["database-backup", "10", "9 活跃 / 1 归档", "88,571", "27.96%", "vitess、rqlite、litestream、cnpg、postgresus、litefs [ARCHIVED]、barman、mydumper、gobackup、percona-pbm", "全年人工响应协议、SQL Server 企业套件对接"],
+          ["server-cloud-backup", "1", "1 活跃 / 0 归档", "10,418", "3.29%", "velero", "非 Kubernetes 虚拟机/物理机与 MSP 多租户后台"],
+          ["disaster-recovery", "1", "1 活跃 / 0 归档", "1,731", "0.55%", "fogproject", "跨区连续复制、温备自动切换与托管演练服务"],
+          ["saas-m365-backup", "1", "0 活跃 / 1 归档", "190", "0.06%", "corso [ARCHIVED]", "本数据集中无任何活跃已核实 M365 开源工具"]
+        ]
+      }
+    },
+    {
+      "heading": "7. 维护新鲜度、最近推送日期与归档替代评估",
+      "paragraphs": [
+        "开源工具即便许可证干净，一旦停止维护，也会在数据库大版本升级、云厂商接口改版或操作系统内核更新后悄然失效。核对截至 2026 年 12 月 25 日的全部 20 个 pushedAt 推送日期，可以将活跃项目与陈旧归档项目清楚区分。需要留意的是，GitHub pushedAt 反映最新分支提交活动，不等同于正式稳定版发布日期，生产部署前还需核查正式发版频率与安全补丁响应记录。",
+        "20 个仓库中有 17 个（占比 85.00%）在 2026 年 12 月内有过代码推送。其中 3 个在 2026-12-25 当天推送（rqlite/rqlite、cloudnative-pg/cloudnative-pg、FOGProject/fogproject）；5 个在 2026-12-24 推送（restic/restic、vitessio/vitess、vmware-tanzu/velero、RostislavDugin/postgresus、borgmatic-collective/borgmatic）；4 个在 2026-12-23 推送（syncthing/syncthing、kopia/kopia、benbjohnson/litestream、percona/percona-backup-mongodb）；1 个在 2026-12-22 推送（mydumper/mydumper）；1 个在 2026-12-21 推送（rclone/rclone）；1 个在 2026-12-19 推送（rustic-rs/rustic）；1 个在 2026-12-14 推送（EnterpriseDB/barman）；1 个在 2026-12-08 推送（gobackup/gobackup）。此外，borgbase/vorta 于 2026-11-29 推送，距核查日仅 26 天，仍属近期活跃状态。",
+        "两项已归档仓库须立刻纳入替换计划。首先是 superfly/litefs（Apache-2.0，4,925 星标，推送日期 2026-10-30，[ARCHIVED]）。仍在运行 LiteFS 的团队应先冻结升级并建立独立于 FUSE 的完整数据导出备份，新项目则建议按需求改选 benbjohnson/litestream（Apache-2.0，14,863 星标，推送 2026-12-23）做持续流式对象存储备份，或选 rqlite/rqlite（MIT，18,034 星标，推送 2026-12-25）实现分布式容错。",
+        "其次是 alcionai/corso（Apache-2.0，190 星标，推送日期 2024-10-11，[ARCHIVED]），距核查日已超过 26 个月未更新。由于 Microsoft 365 接口与认证策略持续变动，继续依赖归档两年的代码存在极高的静默失败风险。迁移预算可直接参考 CopyLoon 已核实商业 M365 价格表：Rewind（SaaS 档平均 5.20 美元/用户/月，基础月费 30 至 52 美元起）以及 CloudAlly（MSP 月度套餐 5.50 美元/用户/席位/月起，备选套餐 8.00 美元/席位/月）。"
+      ],
+      "bullets": [
+        "2026-12-21 至 12-25 活跃带：14 个仓库（占总数 70%），合计 299,190 星标（占 94.44%）。",
+        "2026-12-08 至 12-19 活跃带：3 个仓库（rustic-rs/rustic、EnterpriseDB/barman、gobackup/gobackup），合计 9,950 星标。",
+        "2026 年 11 月底活跃带：borgbase/vorta（2026-11-29，2,553 星标），距核查日仅 26 天。",
+        "superfly/litefs [ARCHIVED] 处理建议：停止用于新项目，评估迁移至 benbjohnson/litestream 或 rqlite/rqlite。",
+        "alcionai/corso [ARCHIVED] 处理建议：导出历史数据并切换至商业 M365 备份服务（参照 Rewind 5.20 美元/用户/月或 CloudAlly 5.50 美元/席位/月）。",
+        "例行复查周期：建议每季度重新核对一次上游 pushedAt、归档状态、已公开安全漏洞与正式签名发行版。"
+      ],
+      "table": {
+        "headers": [
+          "推送时间分段",
+          "仓库数",
+          "星标合计",
+          "对应仓库与精确推送日期",
+          "风险评估与行动建议"
+        ],
+        "rows": [
+          ["2026-12-25（核查当日）", "3", "29,539", "rqlite/rqlite、cloudnative-pg/cloudnative-pg、FOGProject/fogproject（均为 2026-12-25）", "停更风险极低；上线仍须核查稳定版标签"],
+          ["2026-12-21 至 2026-12-24", "11", "269,651", "restic、vitess、velero、postgresus、borgmatic（12-24）；syncthing、kopia、litestream、percona-pbm（12-23）；mydumper（12-22）；rclone（12-21）", "活跃核心组；保持季度漏洞扫描与恢复演练"],
+          ["2026-12-08 至 2026-12-19", "3", "9,950", "rustic-rs/rustic（12-19）、EnterpriseDB/barman（12-14）、gobackup/gobackup（12-08）", "活跃；关注发版频率与依赖库安全更新"],
+          ["2026-11-29（11 月底）", "1", "2,553", "borgbase/vorta（2026-11-29）", "活跃桌面客户端；留意与新版 Borg 兼容性"],
+          ["2026-10-30 [ARCHIVED]", "1", "4,925", "superfly/litefs（2026-10-30）[ARCHIVED]", "禁止新项目选用；改选 litestream 或 rqlite"],
+          ["2024-10-11 [ARCHIVED]", "1", "190", "alcionai/corso（2024-10-11）[ARCHIVED]", "M365 接口变更风险极高；建议切换商业订阅"]
+        ]
+      }
+    },
+    {
+      "heading": "8. 总拥有成本：开源软件搭配付费云存储与未计入的 5 个项目",
+      "paragraphs": [
+        "开源软件许可费为零，并不代表备份总成本为零。所有自建开源部署仍须购买可靠的异地云存储，并承担监控告警、加密密钥异地保管以及定期恢复演练等运行投入。把活跃开源工具（如 Restic、Kopia、Rustic、Rclone、Litestream、CloudNativePG、Barman 或 Velero）直接对接 Wasabi Hot Cloud Storage（7.99 美元/TB/月，无独立传出流量费，使用前请核实最短保存期限），1 TB 仅需 7.99 美元/月（95.88 美元/年），5 TB 为 39.95 美元/月（479.40 美元/年），10 TB 为 79.90 美元/月（958.80 美元/年），50 TB 为 399.50 美元/月（4,794.00 美元/年）。",
+        "将这套开源加裸存储预算与商业公开价格表对比，能很快判断何时该省钱、何时该买省心服务。以单台办公电脑为例，Backblaze Computer Backup 公布年费 99 美元/台（折合 8.25 美元/月，月付 9 美元）且不限备份数据量；CrashPlan Professional 年付 88 美元（7.33 美元/用户/月，服务器档 15.75 美元/台/月即 189 美元/年）。如果一台工作站存有 5 TB 数据，仅 Wasabi 裸存储就需要 39.95 美元/月，接近 Backblaze 包年均价的五倍，因此重容量电脑往往买商业套餐更划算，而经过压缩去重的服务器与数据库则更适合开源软件搭配对象存储。对于不想自行搭建告警面板的托管服务商，Comet Backup 云控制台（49 美元/月起 + 2 美元/终端/月起 + 6.99 美元/TB/月促销存储）折中了可控单价与集中管理能力。",
+        "此外，做企业盘点时务必同时留意留在询价分类中、未计入 20 个仓库和 316,808 星标总和的 5 个开源来源条目：pgbackrest/pgbackrest、wal-g/wal-g、percona/percona-xtrabackup、Altinity/clickhouse-backup 以及 clonezilla.org。将它们暂列询价可避免未经标准 SPDX 核验的星标或授权标签混入统计结果；团队若确需采用，应直接前往上游仓库人工核实许可证正文与安全更新节奏。",
+        "需要统一筛选全部 169 款产品（含 20 个已核实 SPDX 开源仓库、15 款公开美元定价产品及 134 款询价产品）的团队，可获取 CopyLoon 12 美元一次性买断的 Pro Excel 工作簿（含 Inputs、Model、Categories、OpenSource 与 Catalog 五张工作表）。希望提交已核实公开定价并在目录中展示徽章的供应商，也可选择 29 美元一次性精选展示位（48 小时审核、已核实徽章与 dofollow 外链）。"
+      ],
+      "bullets": [
+        "开源加 Wasabi 存储年化参考：1 TB 为 95.88 美元/年；5 TB 为 479.40 美元/年；10 TB 为 958.80 美元/年；50 TB 为 4,794.00 美元/年。",
+        "办公电脑交叉点：单台电脑 5 TB 数据用 Backblaze（99 美元/年不限量）远低于裸买 5 TB Wasabi（479.40 美元/年）。",
+        "已归档 Corso 的商业 M365 替代参照：Rewind 均价 5.20 美元/用户/月（基础 30 至 52 美元/月），CloudAlly MSP 套餐 5.50 美元/席位/月起。",
+        "未计入 316,808 星标的 5 个询价分类条目：pgbackrest/pgbackrest、wal-g/wal-g、percona/percona-xtrabackup、Altinity/clickhouse-backup、clonezilla.org。",
+        "应按工时单列但本文不虚构薪资的运维事项：告警监控配置、加密密钥异地托管、版本升级补丁、每季度恢复演练及应急值班。"
+      ],
+      "table": {
+        "headers": [
+          "组合方案 / 未计入条目",
+          "软件授权费",
+          "已核实存储或商业参考价",
+          "10 TB 年度参考支出（不含人力）",
+          "适用场景或核查状态"
+        ],
+        "rows": [
+          ["活跃开源引擎 + Wasabi", "0 美元（已核实 SPDX）", "7.99 美元/TB/月，无独立传出流量费", "$958.80/年（10 TB）", "工程师自管的服务器、数据库与 Kubernetes"],
+          ["活跃开源引擎 + IDrive 5/10 TB 参照", "0 美元（已核实 SPDX）", "5 TB 目录价 11.99/月（2.40/TB）；10 TB 17.99/月", "$215.88/年（10 TB 目录价）", "使用前须核实 S3 接口兼容性与不可变能力"],
+          ["Comet Backup 云控制台（10 终端）", "含于平台月费", "49/月基价 + 2/终端/月 + 6.99/TB/月促销存储", "$1,666.80/年（10 终端、10 TB）", "需要集中多租户后台的托管服务商与 IT 团队"],
+          ["Backblaze 电脑备份（1 台）", "商业固定价", "99 美元/年（折合 8.25/月）不限量", "$99.00/年/台（留意产品条款范围）", "大容量办公电脑，优于裸买高容量对象存储"],
+          ["pgbackrest/pgbackrest（pgbackrest-oss）", "待核验 SPDX", "暂列询价分类，未计入 316,808 星标", "存储费 + 数据库运维工时", "采用前须人工审阅上游仓库许可证文本"],
+          ["wal-g/wal-g（walg-oss）", "待核验 SPDX", "暂列询价分类，未计入 316,808 星标", "存储费 + 数据库运维工时", "采用前须人工审阅上游仓库许可证文本"],
+          ["percona/percona-xtrabackup（percona-xb-oss）", "待核验 SPDX", "暂列询价分类，未计入 316,808 星标", "存储费 + 数据库运维工时", "采用前须人工审阅上游仓库许可证文本"],
+          ["Altinity/clickhouse-backup（clickhouse-bk-oss）", "待核验 SPDX", "暂列询价分类，未计入 316,808 星标", "存储费 + 数据库运维工时", "采用前须人工审阅上游仓库许可证文本"],
+          ["clonezilla.org（clonezilla-oss）", "待核验 SPDX", "暂列询价分类，未计入 316,808 星标", "本地介质 + 运维工时", "采用前须人工审阅上游许可证文本"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "本报告中的 316,808 星标总和是如何核实出来的？",
+      "a": "该数字是 CopyLoon 2026 年 12 月 25 日快照中全部 20 个已核实 SPDX 开源仓库的 GitHub 星标精确整数之和。从最高的 syncthing/syncthing（92,102）加到最低的 alcionai/corso（190），合计精确等于 316,808，其中 18 个活跃仓库占 311,693 星标，2 个已归档仓库占 5,115 星标。"
+    },
+    {
+      "q": "为什么已经归档的 superfly/litefs [ARCHIVED] 和 alcionai/corso [ARCHIVED] 仍留在总表中？",
+      "a": "直接删掉已归档项目会遮蔽存量系统的停更风险。superfly/litefs（Apache-2.0，4,925 星标，推送 2026-10-30，[ARCHIVED]）和 alcionai/corso（Apache-2.0，190 星标，推送 2024-10-11，[ARCHIVED]）本身仍带有有效的 Apache-2.0 许可记录，因此保留在 20 项核查表并醒目标注归档标记，方便企业核查旧架构并规划迁移。"
+    },
+    {
+      "q": "公司内部使用 GPL-3.0 工具（如 Barman 或 mydumper）是否需要公开自身业务代码？",
+      "a": "本回答仅作事实说明，不构成法律意见。在常见的 GPL-3.0 解读下，企业仅在内部服务器运行未修改的 GPL-3.0 备份工具来保护自有数据库、不对外分发该软件时，通常不会触发公开自家专有业务代码的义务。一旦涉及修改并对外分发安装包、镜像或预装设备，则须由专业律师评估对应源码提供义务。"
+    },
+    {
+      "q": "syncthing/syncthing 采用的 MPL-2.0 与 GPL-3.0 及 MIT 有何区别？",
+      "a": "MPL-2.0 属于文件级弱著作权保护许可，严格程度介于宽松许可（MIT、BSD-2-Clause、Apache-2.0）与强著作权保护许可（GPL-3.0）之间。若修改了 MPL-2.0 覆盖的源码文件并对外分发，这些改动文件通常须继续采用 MPL-2.0；但同一作品里独立编写的专有文件一般可采用其他许可。具体商用分发前仍请律师审查。"
+    },
+    {
+      "q": "为什么企业法务往往更偏好 Apache-2.0，而非 MIT 或 BSD-2-Clause？",
+      "a": "Apache-2.0 文本内含有明确的贡献者专利授权条款，并要求保留 NOTICE 声明与标注修改文件；MIT 与 BSD-2-Clause 文本简短，但未包含专门的专利授权文字。正因如此，云原生与基础设施项目广泛采用 Apache-2.0，在本次 20 个仓库中占了整整 10 个。"
+    },
+    {
+      "q": "Restic（BSD-2-Clause）和 Rustic（Apache-2.0）有哪些客观区别？",
+      "a": "在 CopyLoon 已核实记录中，restic/restic 采用 BSD-2-Clause 许可（38,186 星标，推送 2026-12-24），属于历史悠久、社区庞大的加密去重备份工具；rustic-rs/rustic 采用 Apache-2.0 许可（3,558 星标，推送 2026-12-19），使用 Rust 语言实现快速加密去重备份。迁移线上数据仓库前请直接核对双方官方文档的格式兼容性与加密选项。"
+    },
+    {
+      "q": "为什么 pgBackRest、WAL-G、Percona XtraBackup、clickhouse-backup 和 Clonezilla 未计入 20 个仓库？",
+      "a": "这 5 个知名开源来源项目仍展示在 CopyLoon 的 169 款目录内，但因 2026 年 12 月 25 日快照尚未完成其标准 SPDX 元数据核验，目前继续留在询价分类中，不计入 20 项总数和 316,808 星标总和，确保每项核心统计都严格可复核。"
+    },
+    {
+      "q": "在 alcionai/corso 归档后，Microsoft 365 备份还有开源选择吗？",
+      "a": "在 CopyLoon 2026 年 12 月 25 日已核实 SPDX 开源清单里，alcionai/corso（推送 2024-10-11，[ARCHIVED]）是唯一的 M365 项目，因此本数据集中不存在活跃的已核实 M365 开源替代项。建议预算商业 SaaS 备份服务，例如 Rewind（SaaS 档平均 5.20 美元/用户/月，基础 30 至 52 美元/月起）或 CloudAlly（MSP 套餐 5.50 美元/席位/月起，备选 8.00 美元/席位/月）。"
+    },
+    {
+      "q": "使用许可费为零的开源备份工具时，还有哪些实际开支必须预算？",
+      "a": "除了软件授权费为零，团队仍须持续支出异地对象存储费用（例如 Wasabi 7.99 美元/TB/月，无独立传出流量费，核实最短保存期限），并投入监控告警、密钥异地保管、定期版本升级测试以及每季度的隔离恢复演练。"
+    },
+    {
+      "q": "通过 SPDX 许可核查是否意味着开源工具符合 HIPAA、SOC2、GDPR 或保险核保要求？",
+      "a": "不是。SPDX 标识核查仅确认软件仓库在快照日期记录的开源许可证名称，不提供安全性保证，也不构成网络安全保险核保、HIPAA、SOC2、GDPR 合规认证或勒索软件恢复 SLA 保证。"
+    }
+  ],
+  "sources": [
+    { "label": "SPDX 官方许可证列表", "url": "https://spdx.org/licenses/" },
+    { "label": "syncthing/syncthing（MPL-2.0）", "url": "https://github.com/syncthing/syncthing" },
+    { "label": "rclone/rclone（MIT）", "url": "https://github.com/rclone/rclone" },
+    { "label": "restic/restic（BSD-2-Clause）", "url": "https://github.com/restic/restic" },
+    { "label": "vitessio/vitess（Apache-2.0）", "url": "https://github.com/vitessio/vitess" },
+    { "label": "rqlite/rqlite（MIT）", "url": "https://github.com/rqlite/rqlite" },
+    { "label": "kopia/kopia（Apache-2.0）", "url": "https://github.com/kopia/kopia" },
+    { "label": "benbjohnson/litestream（Apache-2.0）", "url": "https://github.com/benbjohnson/litestream" },
+    { "label": "vmware-tanzu/velero（Apache-2.0）", "url": "https://github.com/vmware-tanzu/velero" },
+    { "label": "cloudnative-pg/cloudnative-pg（Apache-2.0）", "url": "https://github.com/cloudnative-pg/cloudnative-pg" },
+    { "label": "RostislavDugin/postgresus（Apache-2.0）", "url": "https://github.com/RostislavDugin/postgresus" },
+    { "label": "superfly/litefs（Apache-2.0，ARCHIVED）", "url": "https://github.com/superfly/litefs" },
+    { "label": "rustic-rs/rustic（Apache-2.0）", "url": "https://github.com/rustic-rs/rustic" },
+    { "label": "EnterpriseDB/barman（GPL-3.0）", "url": "https://github.com/EnterpriseDB/barman" },
+    { "label": "mydumper/mydumper（GPL-3.0）", "url": "https://github.com/mydumper/mydumper" },
+    { "label": "gobackup/gobackup（MIT）", "url": "https://github.com/gobackup/gobackup" },
+    { "label": "borgbase/vorta（GPL-3.0）", "url": "https://github.com/borgbase/vorta" },
+    { "label": "borgmatic-collective/borgmatic（GPL-3.0）", "url": "https://github.com/borgmatic-collective/borgmatic" },
+    { "label": "FOGProject/fogproject（GPL-3.0）", "url": "https://github.com/FOGProject/fogproject" },
+    { "label": "percona/percona-backup-mongodb（Apache-2.0）", "url": "https://github.com/percona/percona-backup-mongodb" },
+    { "label": "alcionai/corso（Apache-2.0，ARCHIVED）", "url": "https://github.com/alcionai/corso" },
+    { "label": "Wasabi Hot Cloud Storage 官方定价页", "url": "https://wasabi.com/pricing" },
+    { "label": "IDrive 官方定价页", "url": "https://www.idrive.com/pricing" },
+    { "label": "Comet Backup 官方定价页", "url": "https://cometbackup.com/pricing" },
+    { "label": "Rewind 官方定价页", "url": "https://rewind.com/pricing/" },
+    { "label": "CloudAlly 官方定价页", "url": "https://www.cloudally.com/pricing/" }
+  ]
+}

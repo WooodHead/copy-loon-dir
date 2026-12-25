@@ -1,0 +1,969 @@
+{
+  "slug": "saas-m365-and-workspace-backup-costs-2026",
+  "title": "2026 SaaS, Microsoft 365 & WordPress Backup Cost Analysis",
+  "subtitle": "Compare per-seat SaaS protection, flat team tiers, modular backup job add-ons, and WordPress agency renewal jumps across 7 verified rate cards and 1 to 100 sites.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. Confirm retention caps, egress fees, and contracts directly with vendors.",
+  "sections": [
+    {
+      "heading": "1. Four Distinct Billing Models Inside SaaS and Workspace Backup",
+      "paragraphs": [
+        "Cloud productivity tools and hosted websites lull buyers into a costly assumption: because Microsoft 365, Google Workspace, Salesforce, or managed WordPress hosts run in resilient cloud data centers, separate backup budgets feel optional. In reality, platform uptime protects hardware availability, not accidental deletions, departed-employee purges, faulty plugin updates, or account compromises. Once teams start pricing dedicated protection, however, they hit four completely different billing models packed into a single category.",
+        "Inside CopyLoon's 169 tracked backup and recovery platforms verified on December 25, 2026, the saas-m365-backup category contains 34 platforms. Of those 34 vendors, 7 publish clear commercial or freemium USD pricing directly on public pages, while 26 require custom sales quotes and 1 notable open-source repository (Corso for Microsoft 365) is archived. That split means buyers can benchmark SMB and agency SaaS backup spend accurately using 7 verified rate cards—Rewind, Pro Backup, CloudAlly, BlogVault, Jetpack VaultPress, ManageWP, and SimpleBackups—before negotiating custom contracts with quote-only enterprise vendors.",
+        "Each of those 7 verified rate cards scales along a different invoice trigger. Rewind and CloudAlly bill per protected user seat (with Rewind also publishing a $30 to $52 monthly starting base and an enterprise $25K+ annual commitment option). Pro Backup sells flat team tiers ($25, $38, or $69 per month billed annually, or $31, $47, and $86 monthly), decoupling small-team bills from individual seat additions inside each plan's allowances. BlogVault, Jetpack VaultPress, and ManageWP charge per protected WordPress site—though ManageWP flips to a bulk 100-site bundle at $75 per month. Finally, SimpleBackups prices modular add-on packs for extra jobs (+5 jobs) and storage (+50 GB SimpleStorage or +250 GB database storage).",
+        "Comparing those 7 tools solely by headline monthly price produces apples-to-oranges mistakes. Jetpack VaultPress's $20.30 promotional monthly rate and ManageWP's $2.00 per-site add-on sit in the same WordPress category, yet they target different operational budgets and renewal schedules. Likewise, Pro Backup's $25.00 annual Starter tier cannot be judged purely against Rewind's $5.20 average per-seat rate without checking how many SaaS apps, workspaces, and retention limits each flat tier includes on the live vendor page.",
+        "This analysis uses strictly verified December 25, 2026 published figures. Where a vendor advertises a first-year promotional rate alongside a regular renewal rate—such as BlogVault ($49.50 promo versus $99.00 list per year) or Jetpack VaultPress ($20.30 promo versus $29.00 regular per month)—both rates are modeled separately across Year 1, Year 2, Year 3, and three-year cumulative totals. For all 26 quote-only SaaS platforms, zero prices are invented; Section 8 lists representative vendors, official links, and exact procurement RFP questions.",
+        "Remember also that SaaS backups and endpoint backups protect different layers of the business. Laptop backup tools such as Backblaze or CrashPlan protect local drives, while SaaS backup tools protect cloud-hosted mailboxes, collaboration records, app metadata, and live websites. Budget them on separate lines inside your IT spreadsheet so neither category quietly crowds out the other."
+      ],
+      "bullets": [
+        "Per-seat SaaS plans (Rewind at avg $5.20/user/mo; CloudAlly at $5.50 or $8.00/seat/mo) grow linearly with employee headcount, making active-versus-archived seat rules critical.",
+        "Flat team tiers (Pro Backup at $25/$38/$69 annual or $31/$47/$86 monthly) stabilize spend for small teams, but buyers must verify included seat and retention limits inside each tier.",
+        "Per-site WordPress plans split sharply between dedicated annual plans (BlogVault $99/yr list), promo-to-renewal monthly plans (Jetpack VaultPress $20.30 to $29.00/mo), and bulk agency add-ons (ManageWP $2/site or $75/mo for 100 sites).",
+        "Modular job and storage add-ons (SimpleBackups from $10/mo per +5 jobs or +50 GB, and +$25/mo per +250 GB DB storage) price infrastructure growth incrementally rather than by employee headcount.",
+        "Always confirm which exact SaaS applications, custom objects, shared drives, and historical retention windows are covered before equating two different vendor rate cards."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Model & Billing Unit",
+          "Published Tier",
+          "Base / List Rate",
+          "Promo / Alt Rate",
+          "Verified Scope & Official Terms"
+        ],
+        "rows": [
+          [
+            "Rewind",
+            "Commercial · Per seat",
+            "SaaS Protection (avg)",
+            "$5.20/user/mo avg",
+            "$30–$52/mo base",
+            "Published plans start at $30–$52/mo base; avg $5.20/user/mo listed; enterprise $25K+ annual commitment option"
+          ],
+          [
+            "Pro Backup",
+            "Commercial · Flat tier",
+            "Starter / Small Teams",
+            "$25/mo ann ($31 mo)",
+            "Growing $38/$47; Ent $69/$86",
+            "Flat monthly tiers billed annually vs monthly; confirm included apps and caps directly on vendor site"
+          ],
+          [
+            "CloudAlly",
+            "Commercial · Per seat",
+            "MSP Monthly Bundle",
+            "$5.50/seat/mo",
+            "$8.00/seat/mo alt",
+            "MSP monthly bundle from $5.50/user/seat/mo; alternate bundle listed at $8.00/seat/mo"
+          ],
+          [
+            "BlogVault",
+            "Commercial · Per site",
+            "Single Site (annualized)",
+            "$99/site/yr ($8.25/mo)",
+            "$49.50/site/yr (50% off)",
+            "Published list $99/site/year ($8.25/mo amortized); 50% promo shown at $49.50/site/year"
+          ],
+          [
+            "Jetpack VaultPress",
+            "Commercial · Per site",
+            "VaultPress Backup",
+            "$29.00/site/mo",
+            "$20.30/site/mo yr-1",
+            "Yr-1 promo $20.30/mo vs $29.00/mo regular renewal; higher bundle $34.30 promo / $49.00 regular"
+          ],
+          [
+            "ManageWP",
+            "Freemium · Per site",
+            "Backup Add-on",
+            "$2.00/site/mo",
+            "$75/mo (100 sites)",
+            "Free basic dashboard; automated cloud backup add-on $2/site/mo; 100-site bundle listed at $75/mo"
+          ],
+          [
+            "SimpleBackups",
+            "Commercial · Modular tier",
+            "Add-on Jobs / Storage",
+            "$10/mo (+5 jobs / +50 GB)",
+            "+$25/mo (+250 GB DB)",
+            "Modular add-ons listed from $10/mo (+5 jobs or +50 GB SimpleStorage); larger DB storage +$25/mo (+250 GB)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Per-Seat SaaS and M365 Scaling From 5 to 500 Seats",
+      "paragraphs": [
+        "Seat-based pricing dominates cloud office protection because mailboxes, chat archives, and shared workspace drives correlate closely with licensed employees. Yet small errors in reading minimum bases, alternate bundle rates, or inactive-user billing rules can swing annual budgets by tens of thousands of dollars once headcount passes 100 seats.",
+        "At the entry end, Rewind illustrates why buyers must always read starting-base disclaimers alongside per-seat averages. Although Rewind's verified SaaS tiers list an average of $5.20 per user per month, its published plans start at a $30 to $52 monthly base. Multiplying 5 seats by $5.20 produces $26.00—a figure that sits below the published starting floor. A 5-seat startup should therefore budget at least $30 to $52 per month ($360 to $624 per year) until confirming which exact Rewind plan applies, whereas a 10-seat team crosses $52.00 naturally at $52.00 per month ($624 per year).",
+        "CloudAlly removes starting-base math in its verified MSP monthly bundle rate card, starting at $5.50 per user seat per month, with an alternate bundle listed at $8.00 per seat per month. The gap between $5.50 and $8.00 may look modest per person ($2.50 per seat per month, or $30 per seat per year), yet it widens relentlessly at scale. At 50 seats, CloudAlly's $5.50 MSP bundle costs $275.00 per month ($3,300 per year), while its $8.00 alternate bundle costs $400.00 per month ($4,800 per year)—a $1,500 annual spread. By 500 seats, that same $2.50 unit difference reaches $15,000.00 every single year ($33,000 versus $48,000).",
+        "Comparing Rewind's $5.20 average against CloudAlly's $5.50 MSP bundle shows how tightly clustered baseline per-seat pricing sits in 2026: only $0.30 per seat per month separates them. At 25 seats, that spread is just $7.50 per month ($90 per year). At 100 seats, it is $30 per month ($360 per year). At 200 seats, it is $60 per month ($720 per year). And at 500 seats, it reaches $150 per month ($1,800 per year)—meaning feature coverage, restore speed, compliance contracts, and inactive-mailbox policies should decide between them rather than a 30-cent list difference.",
+        "At enterprise volume, watch for commitment thresholds. Rewind explicitly notes an enterprise $25,000+ annual commitment option. Using the linear $5.20 average rate, 401 seats equal $25,022.40 per year ($2,085.20 per month), and 500 seats equal $31,200.00 per year ($2,600.00 per month)—placing 400-to-500-seat organizations squarely inside enterprise sales territory where custom retention terms, invoicing cadence, and multi-year renewal caps can be negotiated directly.",
+        "One operational cost multiplies every row in the table below: former employees. Many organizations keep ex-employee mailboxes or shared archives preserved for legal or audit reasons. Ask every per-seat vendor explicitly whether departed or archived users continue billing at full active-seat rates ($5.20, $5.50, or $8.00 per month) or drop to a reduced archive license. In companies with 20 percent annual turnover over five years, paying full active rates on archived accounts can silently double the protected-seat count."
+      ],
+      "bullets": [
+        "Always check published minimum base fees: Rewind's linear math for 5 seats ($26.00) falls below its published $30–$52/mo starting base.",
+        "Rewind avg ($5.20/seat) and CloudAlly MSP ($5.50/seat) stay within $0.30/seat/mo, separating 200-seat annual budgets by only $720.",
+        "CloudAlly's $8.00 alternate bundle adds a 45.5 percent premium over its $5.50 MSP bundle—costing $15,000/yr extra at 500 seats.",
+        "Rewind's $25K+ annual enterprise option aligns closely with 400+ seats at list averages ($31,200/yr at 500 seats); ask for written volume discounts before hitting that tier.",
+        "Confirm archived/former-employee seat billing in writing, since accumulating retained leavers can inflate seat counts far faster than active payroll."
+      ],
+      "table": {
+        "headers": [
+          "Active Seats",
+          "Rewind Avg ($5.20/mo)",
+          "Rewind Annualized",
+          "CloudAlly MSP ($5.50/mo)",
+          "CloudAlly MSP Annual",
+          "CloudAlly Alt ($8.00/mo)",
+          "CloudAlly Alt Annual",
+          "Spread ($8.00 vs $5.20/yr)"
+        ],
+        "rows": [
+          [
+            "5 seats",
+            "$26.00 (floor $30–$52)",
+            "$312 (floor $360–$624)",
+            "$27.50",
+            "$330.00",
+            "$40.00",
+            "$480.00",
+            "$168 (floor diffs)"
+          ],
+          [
+            "10 seats",
+            "$52.00",
+            "$624.00",
+            "$55.00",
+            "$660.00",
+            "$80.00",
+            "$960.00",
+            "$336.00"
+          ],
+          [
+            "15 seats",
+            "$78.00",
+            "$936.00",
+            "$82.50",
+            "$990.00",
+            "$120.00",
+            "$1,440.00",
+            "$504.00"
+          ],
+          [
+            "25 seats",
+            "$130.00",
+            "$1,560.00",
+            "$137.50",
+            "$1,650.00",
+            "$200.00",
+            "$2,400.00",
+            "$840.00"
+          ],
+          [
+            "50 seats",
+            "$260.00",
+            "$3,120.00",
+            "$275.00",
+            "$3,300.00",
+            "$400.00",
+            "$4,800.00",
+            "$1,680.00"
+          ],
+          [
+            "100 seats",
+            "$520.00",
+            "$6,240.00",
+            "$550.00",
+            "$6,600.00",
+            "$800.00",
+            "$9,600.00",
+            "$3,360.00"
+          ],
+          [
+            "200 seats",
+            "$1,040.00",
+            "$12,480.00",
+            "$1,100.00",
+            "$13,200.00",
+            "$1,600.00",
+            "$19,200.00",
+            "$6,720.00"
+          ],
+          [
+            "500 seats",
+            "$2,600.00",
+            "$31,200.00",
+            "$2,750.00",
+            "$33,000.00",
+            "$4,000.00",
+            "$48,000.00",
+            "$16,800.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Flat Team Tiers vs Per-Seat Pricing: Exact Crossover Points",
+      "paragraphs": [
+        "Small teams often prefer flat-tier pricing because adding two contractors or three interns does not trigger immediate invoice adjustments. Pro Backup publishes three clean flat tiers verified on December 25, 2026: Starter / Small Teams at $25 per month billed annually ($31 monthly), Growing Teams at $38 per month annually ($47 monthly), and an Enterprise compliance tier at $69 per month annually ($86 monthly). Comparing those fixed ceilings against per-seat pricing reveals exactly when flat plans pull ahead.",
+        "Even on the smallest tier, Pro Backup Starter annual ($25/mo) sits below Rewind's published $30 to $52 starting base from seat one. Against pure linear per-seat math (ignoring starting minimums), Starter annual beats Rewind ($5.20/seat) and CloudAlly MSP ($5.50/seat) starting at 5 seats ($26.00 and $27.50 versus $25.00), and beats CloudAlly's $8.00 alternate bundle starting at just 4 seats ($32.00 versus $25.00). If a team chooses monthly billing on Pro Backup Starter ($31/mo), the crossover nudges up by just one person: 6 seats against Rewind ($31.20) and CloudAlly MSP ($33.00), and still 4 seats against CloudAlly $8.00.",
+        "Moving up to Pro Backup Growing Teams ($38/mo annual, $47/mo monthly) keeps fixed pricing competitive across small-business departments. Annual Growing Teams beats CloudAlly MSP ($5.50) at 7 seats ($38.50), beats Rewind ($5.20) at 8 seats ($41.60), and beats CloudAlly $8.00 at 5 seats ($40.00). If a 15-person workspace fits inside the plan's published allowances, paying $38 per month flat instead of $78 (Rewind) or $82.50 (CloudAlly MSP) saves $480 to $534 per year.",
+        "Pro Backup's Enterprise compliance tier ($69/mo annual, $86/mo monthly) follows the same pattern for regulated or audit-conscious teams needing higher-tier features without jumping directly to a custom quote. It undercuts CloudAlly $8.00 at 9 seats ($72.00), CloudAlly MSP ($5.50) at 13 seats ($71.50), and Rewind ($5.20) at 14 seats ($72.80). At 25 seats, assuming plan caps permit 25 users, $69 flat saves $61/mo ($732/yr) against Rewind, $68.50/mo ($822/yr) against CloudAlly MSP, and $131/mo ($1,572/yr) against CloudAlly's $8.00 bundle.",
+        "Crucially, flat tiers only deliver those savings if your real usage fits inside vendor-defined boundaries. Never assume a $25, $38, or $69 flat tier covers unlimited users, unlimited storage, or the exact same SaaS app list as Rewind or CloudAlly without inspecting the live Pro Backup pricing matrix. Verify connected app count, storage quota, backup frequency, export formats, and retention duration on each tier directly with the vendor before switching.",
+        "Notice also the monthly billing surcharge baked into all three Pro Backup tiers: Starter rises from $25 to $31 (+24.0 percent, +$72/yr), Growing rises from $38 to $47 (+23.7 percent, +$108/yr), and Enterprise rises from $69 to $86 (+24.6 percent, +$204/yr). Because those annual discounts are substantial—roughly one quarter off the monthly rate—teams confident in their tool choice after a pilot recover real budget simply by switching from card-monthly to annual billing."
+      ],
+      "bullets": [
+        "Pro Backup Starter annual ($25/mo) undercuts Rewind's published $30–$52/mo base immediately and beats linear $5.20/seat math starting at 5 seats.",
+        "Growing Teams annual ($38/mo) crosses below CloudAlly $5.50 at 7 seats and Rewind $5.20 at 8 seats—confirm seat and app limits inside the tier.",
+        "Enterprise compliance annual ($69/mo) crosses below CloudAlly $8.00 at 9 seats, CloudAlly $5.50 at 13 seats, and Rewind $5.20 at 14 seats.",
+        "Paying Pro Backup monthly rather than annually adds a 23.7 percent to 24.6 percent surcharge across all three tiers ($72 to $204 extra per year).",
+        "Always confirm exact seat ceilings, storage allowances, and covered SaaS apps (such as Workspace, Trello, Notion, or Jira) directly on vendor pricing pages before modeling flat tiers for 25+ users."
+      ],
+      "table": {
+        "headers": [
+          "Seats",
+          "Pro Backup Starter (Ann/Mo)",
+          "Pro Backup Growing (Ann/Mo)",
+          "Pro Backup Ent (Ann/Mo)",
+          "Rewind ($5.20 linear)",
+          "CloudAlly MSP ($5.50)",
+          "CloudAlly Alt ($8.00)",
+          "Cheapest Verified Math (subject to tier caps)"
+        ],
+        "rows": [
+          [
+            "1 seat",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$5.20 (floor $30–$52)",
+            "$5.50",
+            "$8.00",
+            "CloudAlly MSP ($5.50)"
+          ],
+          [
+            "3 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$15.60 (floor $30–$52)",
+            "$16.50",
+            "$24.00",
+            "CloudAlly MSP ($16.50)"
+          ],
+          [
+            "5 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$26.00 (floor $30–$52)",
+            "$27.50",
+            "$40.00",
+            "Pro Backup Starter Ann ($25)"
+          ],
+          [
+            "7 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$36.40",
+            "$38.50",
+            "$56.00",
+            "Pro Backup Starter Ann ($25)"
+          ],
+          [
+            "10 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$52.00",
+            "$55.00",
+            "$80.00",
+            "Pro Backup Flat Ann (verify cap)"
+          ],
+          [
+            "15 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$78.00",
+            "$82.50",
+            "$120.00",
+            "Pro Backup Flat Ann (verify cap)"
+          ],
+          [
+            "20 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$104.00",
+            "$110.00",
+            "$160.00",
+            "Pro Backup Flat Ann (verify cap)"
+          ],
+          [
+            "25 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$130.00",
+            "$137.50",
+            "$200.00",
+            "Pro Backup Flat Ann (verify cap)"
+          ],
+          [
+            "50 seats",
+            "$25 / $31",
+            "$38 / $47",
+            "$69 / $86",
+            "$260.00",
+            "$275.00",
+            "$400.00",
+            "Verify flat-tier cap vs per-seat"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. WordPress Site Backup Economics From 1 to 100 Sites",
+      "paragraphs": [
+        "Web agencies, WooCommerce merchants, and content publishers face a completely different unit-economics problem from M365 IT managers. Here the billing multiplier is not employee headcount—it is the number of client websites under management. Across the three verified WordPress backup rate cards—BlogVault, Jetpack VaultPress, and ManageWP—monthly costs at 100 sites range anywhere from $75.00 per month to $4,900.00 per month, a staggering 65-to-1 price spread.",
+        "ManageWP anchors the budget end with a freemium model: its basic dashboard is free, its automated cloud backup add-on lists at $2.00 per site per month, and its bulk 100-site bundle lists at $75.00 per month ($0.75 per site effective). Doing the crossover arithmetic reveals an important agency threshold: 37 sites at $2.00 each cost $74.00 per month, while 38 sites cost $76.00 per month. Assuming a buyer qualifies for ManageWP's 100-site bundle terms, the flat $75.00 bundle becomes cheaper than individual add-ons starting at 38 sites—and delivers a 62.5 percent discount per site once all 100 slots are filled.",
+        "BlogVault occupies the dedicated mid-market tier with annual billing. Its regular published list rate is $99.00 per site per year ($8.25 per month amortized), while its 50 percent promotional rate displays at $49.50 per site per year ($4.13 per month rounded, exact $4.125). For a single business site, $99 per year is easy to approve. For a 25-site agency at regular renewal pricing, BlogVault costs $206.25 per month amortized ($2,475 per year), and at 100 sites it reaches $825.00 per month amortized ($9,900 per year)—11 times ManageWP's $75 monthly 100-site bundle, though agencies should weigh workflow features, staging, backup frequency, and support requirements rather than price alone.",
+        "Jetpack VaultPress sits at the premium end of verified public pricing. Its standalone VaultPress Backup tier advertises a year-one promotional rate of $20.30 per month per site and renews at $29.00 per month regular rate ($348 per site per year). Its higher bundle lists at $34.30 promotional and $49.00 regular renewal ($588 per site per year). Notice what happens when an agency puts 10 sites on Jetpack VaultPress regular rates: $290.00 per month ($3,480 per year) for the standard tier, or $490.00 per month ($5,880 per year) for the higher bundle. Scale that to 100 sites and regular renewals hit $2,900.00 per month ($34,800 per year) on standard VaultPress or $4,900.00 per month ($58,800 per year) on the higher bundle.",
+        "Those gaps explain why WordPress agencies should segment client portfolios rather than standardizing every brochure site on the costliest tier. A static marketing site earning low monthly traffic rarely warrants a $29 or $49 regular monthly subscription when a $2 add-on or pooled agency bundle protects core files and databases economically. Conversely, a revenue-critical e-commerce store may justify higher dedicated per-site pricing if its specific real-time recovery tools, support SLAs, or extra bundled features match business downtime risk—just verify those exact features directly on vendor pages first.",
+        "Notice the subtle footnote about BlogVault versus ManageWP's 100-site bundle: even at just 10 sites, BlogVault regular list ($82.50/mo amortized) exceeds ManageWP's $75.00/mo 100-site bundle price. Before assuming an agency can buy a 100-site bundle for 10 or 38 sites, confirm eligibility, billing minimums, and whether unused slots carry restrictions directly with ManageWP."
+      ],
+      "bullets": [
+        "At 100 sites on regular renewal rates, monthly spend spans $75.00 (ManageWP 100-site bundle), $825.00 (BlogVault list), $2,900.00 (Jetpack VaultPress), and $4,900.00 (Jetpack higher bundle).",
+        "ManageWP's $75/mo 100-site bundle drops effective unit cost from $2.00 to $0.75 per site—62.5 percent lower—and crosses below single-site billing at 38 sites (confirm eligibility).",
+        "BlogVault's list price ($99/yr, $8.25/mo) costs 4.1 times ManageWP's $2/site add-on before bulk bundles, yet remains 71.6 percent cheaper than Jetpack VaultPress regular ($29/mo).",
+        "Avoid putting low-margin client brochure sites on $29–$49/mo regular renewals unless the client pays directly or reimburses backup costs as a separate hosting line item.",
+        "Always confirm real-time backup frequency, offsite storage location, retention days, and restore caps directly on each WordPress vendor's pricing page."
+      ],
+      "table": {
+        "headers": [
+          "Sites",
+          "ManageWP ($2/site)",
+          "ManageWP 100-Bundle",
+          "BlogVault Promo ($49.50/yr)",
+          "BlogVault List ($99/yr)",
+          "Jetpack Promo ($20.30)",
+          "Jetpack Regular ($29.00)",
+          "Jetpack Higher Reg ($49.00)"
+        ],
+        "rows": [
+          [
+            "1 site",
+            "$2.00",
+            "$75.00 (bundle)",
+            "$4.13",
+            "$8.25",
+            "$20.30",
+            "$29.00",
+            "$49.00"
+          ],
+          [
+            "5 sites",
+            "$10.00",
+            "$75.00 (bundle)",
+            "$20.63",
+            "$41.25",
+            "$101.50",
+            "$145.00",
+            "$245.00"
+          ],
+          [
+            "10 sites",
+            "$20.00",
+            "$75.00 (bundle)",
+            "$41.25",
+            "$82.50",
+            "$203.00",
+            "$290.00",
+            "$490.00"
+          ],
+          [
+            "20 sites",
+            "$40.00",
+            "$75.00 (bundle)",
+            "$82.50",
+            "$165.00",
+            "$406.00",
+            "$580.00",
+            "$980.00"
+          ],
+          [
+            "25 sites",
+            "$50.00",
+            "$75.00 (bundle)",
+            "$103.13",
+            "$206.25",
+            "$507.50",
+            "$725.00",
+            "$1,225.00"
+          ],
+          [
+            "50 sites",
+            "$100.00",
+            "$75.00 ($1.50/site)",
+            "$206.25",
+            "$412.50",
+            "$1,015.00",
+            "$1,450.00",
+            "$2,450.00"
+          ],
+          [
+            "100 sites",
+            "$200.00",
+            "$75.00 ($0.75/site)",
+            "$412.50",
+            "$825.00",
+            "$2,030.00",
+            "$2,900.00",
+            "$4,900.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Promotional-to-Renewal Jump Analysis: Year 1 vs 3-Year Spend",
+      "paragraphs": [
+        "First-year promotions distort SaaS and WordPress budgets more sharply than almost any other software category. When an agency sets client maintenance retainers using discounted year-one checkout totals, year-two renewals immediately wipe out account margins—sometimes doubling backup spend overnight without a single extra site or feature being added.",
+        "BlogVault demonstrates the sharpest percentage renewal jump among the 7 verified SaaS/WordPress rate cards. Its advertised 50 percent promotional price sits at $49.50 per site per year; upon reverting to its regular list price of $99.00 per site per year, the bill jumps exactly +100.0 percent. For a 1-site owner, that adds $49.50 in Year 2. For a 25-site agency, Year 1 totals $1,237.50, but Years 2 and 3 jump to $2,475.00 each—putting the realistic three-year cumulative bill at $6,187.50 (compared with $7,425.00 if all three years were paid at list). An agency scaling to 100 sites sees Year 1 at $4,950.00 explode to $9,900.00 annually in Years 2 and 3, totaling $24,750.00 over three years.",
+        "Jetpack VaultPress posts a smaller percentage jump (+42.9 percent), yet a far larger dollar surge because its base rate starts much higher. Standalone VaultPress Backup rises from $20.30/mo ($243.60/yr) in Year 1 to $29.00/mo ($348.00/yr) in Year 2 and beyond—adding $104.40 per site every year. At 10 sites, the annual bill jumps $1,044.00 in Year 2 (three-year total $9,396.00). At 100 sites, Year 1 costs $24,360.00 while Years 2 and 3 jump to $34,800.00 per year—an extra $10,440.00 every renewal year, pushing three-year spend to $93,960.00. Its higher bundle jumps by the identical +42.9 percent, from $34.30/mo ($411.60/yr) to $49.00/mo ($588.00/yr), totaling $158,760.00 over three years for 100 sites.",
+        "Pro Backup has no deceptive year-one intro cliff in its verified records, yet it penalizes month-to-month convenience by nearly a quarter of the invoice. Starter rises from $25 to $31 (+24.0 percent, costing $216 extra over 36 months), Growing rises from $38 to $47 (+23.7 percent, costing $324 extra over 36 months), and Enterprise rises from $69 to $86 (+24.6 percent, costing $612 extra over 36 months). Putting Pro Backup on an annual approval cycle saves almost three full months of payments every year.",
+        "There is an important difference between single-site owners and agencies when negotiating renewal shocks. Single-site buyers often accept year-two jumps quietly because migrating backup plugins feels tedious. Agencies managing 10 to 100 sites have real bargaining power: ask vendors before Year 1 ends whether multi-site agency bundles, multi-year price locks, or volume discounts eliminate list-rate renewal cliffs. Equally important, write renewal pass-through clauses into client care-plan contracts so client retainers adjust alongside vendor list pricing.",
+        "Table 5 isolates exact Year 1, Year 2, Year 3, and 3-year totals so procurement teams can paste real recurring baselines directly into multi-year forecasts instead of trusting promotional landing-page banners."
+      ],
+      "bullets": [
+        "BlogVault jumps +100.0% from its 50% promo ($49.50/yr) to list ($99.00/yr)—turning 100 sites from $4,950 in Year 1 into $9,900/yr in Years 2 and 3.",
+        "Jetpack VaultPress jumps +42.9% ($20.30 to $29.00/mo), adding $104.40/site/yr—or $10,440/yr at 100 sites.",
+        "Jetpack's higher bundle also jumps +42.9% ($34.30 to $49.00/mo), adding $176.40/site/yr—pushing 100 sites to $158,760 over three years.",
+        "Pro Backup monthly billing adds +23.7% to +24.6% across its three tiers, totaling $216 to $612 in extra spend over 36 months.",
+        "Record every promo expiry date on a shared procurement calendar 60 days ahead of renewal so teams have time to renegotiate or migrate cleanly."
+      ],
+      "table": {
+        "headers": [
+          "Plan & Portfolio Size",
+          "Year 1 (Promo / Ann)",
+          "Year 2 (List / Mo)",
+          "Year 3 (List / Mo)",
+          "Jump (%)",
+          "3-Yr Actual Total",
+          "3-Yr All-List Ref"
+        ],
+        "rows": [
+          [
+            "BlogVault (1 site)",
+            "$49.50",
+            "$99.00",
+            "$99.00",
+            "+100.0%",
+            "$247.50",
+            "$297.00"
+          ],
+          [
+            "BlogVault (10 sites)",
+            "$495.00",
+            "$990.00",
+            "$990.00",
+            "+100.0%",
+            "$2,475.00",
+            "$2,970.00"
+          ],
+          [
+            "BlogVault (25 sites)",
+            "$1,237.50",
+            "$2,475.00",
+            "$2,475.00",
+            "+100.0%",
+            "$6,187.50",
+            "$7,425.00"
+          ],
+          [
+            "BlogVault (100 sites)",
+            "$4,950.00",
+            "$9,900.00",
+            "$9,900.00",
+            "+100.0%",
+            "$24,750.00",
+            "$29,700.00"
+          ],
+          [
+            "Jetpack VaultPress (1 site)",
+            "$243.60",
+            "$348.00",
+            "$348.00",
+            "+42.9%",
+            "$939.60",
+            "$1,044.00"
+          ],
+          [
+            "Jetpack VaultPress (10 sites)",
+            "$2,436.00",
+            "$3,480.00",
+            "$3,480.00",
+            "+42.9%",
+            "$9,396.00",
+            "$10,440.00"
+          ],
+          [
+            "Jetpack VaultPress (100 sites)",
+            "$24,360.00",
+            "$34,800.00",
+            "$34,800.00",
+            "+42.9%",
+            "$93,960.00",
+            "$104,400.00"
+          ],
+          [
+            "Jetpack Higher (100 sites)",
+            "$41,160.00",
+            "$58,800.00",
+            "$58,800.00",
+            "+42.9%",
+            "$158,760.00",
+            "$176,400.00"
+          ],
+          [
+            "Pro Backup Starter (ann vs mo)",
+            "$300.00",
+            "$372.00 (if mo)",
+            "$372.00 (if mo)",
+            "+24.0%",
+            "$900.00 (all ann)",
+            "$1,116.00 (all mo)"
+          ],
+          [
+            "Pro Backup Growing (ann vs mo)",
+            "$456.00",
+            "$564.00 (if mo)",
+            "$564.00 (if mo)",
+            "+23.7%",
+            "$1,368.00 (all ann)",
+            "$1,692.00 (all mo)"
+          ],
+          [
+            "Pro Backup Ent (ann vs mo)",
+            "$828.00",
+            "$1,032.00 (if mo)",
+            "$1,032.00 (if mo)",
+            "+24.6%",
+            "$2,484.00 (all ann)",
+            "$3,096.00 (all mo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Modular Job and Storage Add-Ons: SimpleBackups Scaling Math",
+      "paragraphs": [
+        "Not every SaaS or web team thinks in employee seats or WordPress plugins. DevOps-leaning agencies, micro-SaaS operators, and small application teams often back up a mix of hosted databases, cloud servers, and app volumes using modular job-and-storage plans. SimpleBackups stands out among the 7 verified rate cards for publishing clear add-on unit prices: from $10 per month for +5 backup jobs, from $10 per month for +50 GB of SimpleStorage, and +$25 per month for +250 GB of larger database storage.",
+        "First, separate the cost of scheduling automation (+5 jobs) from the cost of storing data (+50 GB or +250 GB). Buying extra job capacity at $10 per 5 jobs works out to a flat $2.00 per backup job per month. Adding 10 extra jobs costs +$20/mo ($240/yr); adding 25 extra jobs costs +$50/mo ($600/yr); adding 100 extra jobs costs +$200/mo ($2,400/yr). Note clearly that these published prices represent add-on increments—buyers must confirm the underlying base subscription tier and how many jobs or gigabytes come bundled in the base plan directly on SimpleBackups' live pricing page.",
+        "Second, watch the dramatic effective-TB gap inside managed app storage add-ons versus raw object storage. Stacking +50 GB SimpleStorage packs at $10 per pack equals $0.20 per GB per month, or an effective $200.00 per TB per month. Upgrading to the +250 GB database storage add-on at +$25 per pack cuts that rate in half to $0.10 per GB per month, or an effective $100.00 per TB per month once a full 250 GB pack is utilized. Compare both figures against Wasabi Hot Cloud Storage's verified raw rate of $7.99 per TB per month: 1 TB of raw Wasabi object storage costs $7.99/mo, whereas 1 TB bought via four +250 GB SimpleBackups database storage packs costs $100.00/mo—12.5 times more—and twenty +50 GB packs cost $200.00/mo—25 times more.",
+        "Why do modular SaaS platforms charge $100 to $200 per TB effective for bundled managed storage? Because buyers pay for zero-setup convenience on small payloads under 100 GB, where spending $10/mo avoids configuring external IAM policies, bucket permissions, monitoring scripts, and separate vendor invoices. For a 50 GB database archive, $10/mo versus $0.40/mo on Wasabi is a trivial $9.60 convenience premium. At 1 TB (1,000 GB), however, that same convenience premium expands to $92.01 to $192.01 every single month ($1,104 to $2,304 per year)—making bring-your-own object storage well worth an hour of initial configuration if supported by your chosen plan.",
+        "Notice also the step-function waste on larger add-on packs. If a workload needs only 60 GB inside +250 GB database packs, one $25 pack leaves 190 GB unused and pushes effective cost up to $416.67 per TB for that month. Always match pack size to actual compressed archive growth and verify retention cleanup schedules so old snapshots do not push you into the next billing step prematurely."
+      ],
+      "bullets": [
+        "SimpleBackups job packs (+5 jobs for +$10/mo) scale linearly at $2.00 per additional backup job per month (add-on only; confirm base plan pricing separately).",
+        "Stacking +50 GB SimpleStorage add-ons ($10/mo) equals $0.20/GB/mo ($200/TB/mo effective)—convenient under 100 GB, steep at 500 GB+.",
+        "The larger +250 GB database storage add-on (+$25/mo) halves unit cost to $0.10/GB/mo ($100/TB/mo effective when filled).",
+        "At 1,000 GB (1 TB), raw Wasabi object storage lists at $7.99/mo versus $100/mo (+250 GB packs) or $200/mo (+50 GB packs)—a $1,104 to $2,304 annual difference.",
+        "Confirm whether SimpleBackups permits connecting bring-your-own S3-compatible storage (such as Wasabi) on your target subscription tier before purchasing storage add-on packs."
+      ],
+      "table": {
+        "headers": [
+          "Capacity / Job Increment",
+          "+5 Jobs Add-on ($10/pack)",
+          "+50 GB SimpleStorage ($10)",
+          "Eff. $/TB (+50 GB)",
+          "+250 GB DB Add-on ($25)",
+          "Eff. $/TB (+250 GB)",
+          "Raw Wasabi Ref ($7.99/TB)"
+        ],
+        "rows": [
+          [
+            "5 jobs / 50 GB",
+            "+$10.00/mo (1 pack)",
+            "+$10.00/mo (1 pack)",
+            "$200.00/TB",
+            "+$25.00/mo (1 pack)",
+            "$500.00/TB",
+            "$0.40/mo"
+          ],
+          [
+            "10 jobs / 100 GB",
+            "+$20.00/mo (2 packs)",
+            "+$20.00/mo (2 packs)",
+            "$200.00/TB",
+            "+$25.00/mo (1 pack)",
+            "$250.00/TB",
+            "$0.80/mo"
+          ],
+          [
+            "25 jobs / 250 GB",
+            "+$50.00/mo (5 packs)",
+            "+$50.00/mo (5 packs)",
+            "$200.00/TB",
+            "+$25.00/mo (1 pack)",
+            "$100.00/TB",
+            "$2.00/mo"
+          ],
+          [
+            "50 jobs / 500 GB",
+            "+$100.00/mo (10 packs)",
+            "+$100.00/mo (10 packs)",
+            "$200.00/TB",
+            "+$50.00/mo (2 packs)",
+            "$100.00/TB",
+            "$4.00/mo"
+          ],
+          [
+            "75 jobs / 750 GB",
+            "+$150.00/mo (15 packs)",
+            "+$150.00/mo (15 packs)",
+            "$200.00/TB",
+            "+$75.00/mo (3 packs)",
+            "$100.00/TB",
+            "$5.99/mo"
+          ],
+          [
+            "100 jobs / 1,000 GB (1 TB)",
+            "+$200.00/mo (20 packs)",
+            "+$200.00/mo (20 packs)",
+            "$200.00/TB",
+            "+$100.00/mo (4 packs)",
+            "$100.00/TB",
+            "$7.99/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Combined Portfolio Budgeting Scenarios for Agencies and SMBs",
+      "paragraphs": [
+        "Very few companies buy just one backup tool. A modern creative studio runs 10 Google Workspace or Microsoft 365 seats, maintains 5 client WordPress sites, and schedules database or app backup jobs for internal staging tools. A 200-seat remote company has massive SaaS seat exposure alongside only 10 marketing websites. Conversely, a WordPress care-plan agency may employ only 10 staff while protecting 100 client domains.",
+        "Table 7 builds seven realistic annual portfolio totals using steady-state regular list prices (zero introductory promo distortion!) so finance directors can see where money actually goes across each business archetype. Three clear pairings show the full budget range: Lean (ManageWP + CloudAlly $5.50/seat), Balanced Mid-Market (BlogVault list $99/yr + Rewind $5.20/seat subject to $30/mo base floor), and Premium List (Jetpack VaultPress regular $29/mo + CloudAlly $5.50/seat). Optional SimpleBackups job add-ons (+$10/mo per +5 jobs) are broken out separately so you can toggle them based on database needs.",
+        "Look at the stark difference driven by business shape. In the WordPress Agency scenario (100 client sites, 10 staff seats), ManageWP's $75/mo 100-site bundle ($900/yr) plus 10 CloudAlly MSP seats ($660/yr) totals just $1,560.00 per year—less than $130 per month. Switching the 100 sites to BlogVault list ($9,900/yr) plus Rewind 10 seats ($624/yr) pushes annual spend to $10,524.00. Switching to Jetpack VaultPress regular ($34,800/yr) plus CloudAlly pushes annual spend to $35,460.00—a $33,900 annual difference for the exact same agency headcount and domain count.",
+        "Now flip the ratio to the Remote Organization scenario (10 websites, 200 staff seats). Here sites stop driving the bill and SaaS seats take over completely. ManageWP + CloudAlly ($13,440.00/yr) and BlogVault list + Rewind ($13,470.00/yr) land within $30 of each other for the entire year! Even jumping to Jetpack VaultPress regular adds $3,240/yr ($16,680.00/yr), far smaller proportionally than the seat spend itself ($12,480 to $13,200/yr). That contrast proves a simple rule: optimize the dominant cost driver first.",
+        "Agencies managing client websites should also separate internal overhead from billable client infrastructure. Tracking ManageWP, BlogVault, or Jetpack licenses per client domain lets you bake steady-state list renewal costs—not promotional Year 1 discounts—directly into annual hosting and maintenance retainers. For internal staff SaaS seats, audit inactive accounts quarterly so departing contractors do not linger on auto-billing rosters."
+      ],
+      "bullets": [
+        "Site-heavy WordPress agencies (100 sites, 10 seats) swing from $1,560/yr (ManageWP bundle + CloudAlly) to $35,460/yr (Jetpack regular + CloudAlly)—optimize site pricing first.",
+        "Seat-heavy remote organizations (10 sites, 200 seats) pay $12,480–$13,200/yr just for SaaS seats, so site tool selection moves the total bill much less than seat-policy discipline.",
+        "In the Core SMB profile (5 sites, 50 seats), ManageWP + CloudAlly ($3,420/yr) and BlogVault + Rewind ($3,615/yr) land within $195/yr of each other.",
+        "Adding modular job packs (SimpleBackups +$10/mo per +5 jobs) adds $120/yr to $1,200/yr depending on workload count; confirm underlying base plan fees separately.",
+        "To model endpoints, TB storage, SaaS seats, and all 169 verified catalog entries together offline, CopyLoon offers a $12 one-time Pro Excel workbook (Inputs, Model, Categories, OpenSource, Catalog)."
+      ],
+      "table": {
+        "headers": [
+          "Portfolio Scenario (Sites · Seats)",
+          "Lean Annual (ManageWP + CA $5.50)",
+          "Balanced Annual (BV List + Rewind)",
+          "Premium Annual (JP Reg + CA $5.50)",
+          "Optional Job Add-on (SB +$10/5 jobs)",
+          "Dominant Cost Driver"
+        ],
+        "rows": [
+          [
+            "Solo WP + SaaS (1 site · 5 seats)",
+            "$354.00",
+            "$459.00 (incl. $30/mo RW floor)",
+            "$678.00",
+            "+$120/yr (5 jobs)",
+            "Seats / base floor"
+          ],
+          [
+            "Boutique Studio (5 sites · 10 seats)",
+            "$780.00",
+            "$1,119.00",
+            "$2,400.00",
+            "+$120/yr (5 jobs)",
+            "Balanced / JP site rate"
+          ],
+          [
+            "Early Startup (3 sites · 15 seats)",
+            "$1,062.00",
+            "$1,233.00",
+            "$2,034.00",
+            "+$240/yr (10 jobs)",
+            "SaaS seats (15)"
+          ],
+          [
+            "Core SMB (5 sites · 50 seats)",
+            "$3,420.00",
+            "$3,615.00",
+            "$5,040.00",
+            "+$480/yr (20 jobs)",
+            "SaaS seats (50)"
+          ],
+          [
+            "Web Agency (25 sites · 20 seats)",
+            "$1,920.00",
+            "$3,723.00",
+            "$10,020.00",
+            "+$600/yr (25 jobs)",
+            "Client sites (25)"
+          ],
+          [
+            "WP Agency (100 sites · 10 seats)",
+            "$1,560.00",
+            "$10,524.00",
+            "$35,460.00",
+            "+$1,200/yr (50 jobs)",
+            "Client sites (100-bundle)"
+          ],
+          [
+            "Remote Org (10 sites · 200 seats)",
+            "$13,440.00",
+            "$13,470.00",
+            "$16,680.00",
+            "+$720/yr (30 jobs)",
+            "SaaS seats (200)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Quote-Only SaaS Platforms, Archived OSS Caution & RFP Checklist",
+      "paragraphs": [
+        "While the 7 verified rate cards give clear public benchmarks for SMBs and agencies, 26 of the 34 platforms inside CopyLoon's saas-m365-backup category require custom enterprise quotes. Specialist Salesforce protection platforms (Own, Gearset Backup, Odaseva, GRAX), dedicated M365 and Google Workspace suites (Keepit, AvePoint Cloud Backup, Dropsuite, Spanning Backup, Backupify, Afi.ai, Spin.AI, Hornetsecurity 365 Backup, Barracuda Cloud-to-Cloud, Commvault Cloud, Kaseya 365 Backup, HYCU R-Cloud), developer/data tools (GitProtect, Skyvia Backup), NAS-bundled apps (Synology Active Backup, QNAP Boxafe), and WordPress freemium plugins (UpdraftPlus) do not publish uniform USD seat math comparable across all tiers. Zero estimated prices are invented for those platforms here.",
+        "One open-source caveat deserves urgent highlighting for technical buyers searching GitHub for free Microsoft 365 backup software: Corso (alcionai/corso, Apache-2.0, 190 stars) is explicitly marked ARCHIVED as of October 11, 2024 in CopyLoon's December 25, 2026 audit. Deploying an archived backup repository against an actively changing cloud API like Microsoft Graph exposes organizations to silent sync breakage, unpatched vulnerabilities, and failed restores during real incidents. Treat archived tools strictly as historical code references—not active production backup controls.",
+        "When issuing RFPs to quote-only M365, Google Workspace, or Salesforce vendors, anchor your price discovery on the verified $5.20 to $8.00 per-seat public benchmark range established in Section 2. Ask every vendor why its quote sits above or below that band: independent storage cloud vs hyperscaler vault, unlimited vs capped retention, included shared mailbox and Teams/Slack coverage, immutable object lock, regional data residency, eDiscovery search tools, and sandbox-seeding or metadata restore features for Salesforce.",
+        "Equally essential is avoiding false assumptions about shared-responsibility and compliance paperwork. This document is an informational software pricing reference only—not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. If your industry requires regional data sovereignty, immutable WORM retention, signed BAAs, or guaranteed restore bandwidth, verify those clauses directly in signed vendor agreements before procurement sign-off.",
+        "Finally, test exports and offboarding rules during evaluation. Ask how your organization retrieves mailbox, Drive, or Salesforce records in open portable formats (such as PST, EML, MBOX, CSV, or ZIP) if you cancel a subscription after three years—and whether bulk export carries hidden fees or rate throttling. Knowing your exit path up front keeps year-three renewal negotiations balanced."
+      ],
+      "bullets": [
+        "Do NOT deploy archived open-source M365 repository Corso (alcionai/corso, 190 stars, Apache-2.0, last pushed 2024-10-11 [ARCHIVED]) for live production backups.",
+        "Require every quote-only M365/Workspace vendor to specify whether shared mailboxes, Teams/Chat channels, archive users, and departed employees incur separate seat charges.",
+        "For Salesforce backup tools (Own, Gearset Backup, Odaseva, GRAX), verify whether pricing scales by Salesforce user licenses, total stored GB/TB, or sandbox-seeding add-ons.",
+        "For hardware-bundled SaaS backups (Synology Active Backup, QNAP Boxafe), calculate NAS hardware, disk redundancy, offsite replication, and power/ops labor separately.",
+        "Request written annual renewal uplift caps, retention limits after contract cancellation, and bulk data export format guarantees before signing multi-year contracts."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Quote-Only / Archived)",
+          "Primary Focus",
+          "Official URL",
+          "Key Procurement Verification Question"
+        ],
+        "rows": [
+          [
+            "Keepit",
+            "M365 / Workspace / SaaS",
+            "https://www.keepit.com",
+            "Confirm per-seat pricing, included storage cap, and independent cloud region options"
+          ],
+          [
+            "AvePoint Cloud Backup",
+            "M365 / Workspace / Salesforce",
+            "https://www.avepoint.com",
+            "Confirm user license tiers, storage fair-use limits, and renewal uplift caps"
+          ],
+          [
+            "Dropsuite",
+            "M365 / Google Workspace",
+            "https://dropsuite.com",
+            "Separate backup-only vs archiving/compliance tiers and departed-user billing rules"
+          ],
+          [
+            "Spanning Backup",
+            "M365 / Workspace / Salesforce",
+            "https://spanning.com",
+            "Confirm annual commitment minimum, storage ceiling, and cross-user restore scope"
+          ],
+          [
+            "Backupify",
+            "M365 / Google Workspace",
+            "https://www.backupify.com",
+            "Verify retention period, MSP contract lock duration, and shared-drive billing"
+          ],
+          [
+            "Own (Salesforce Backup)",
+            "Salesforce / SaaS data",
+            "https://www.owndata.com",
+            "Clarify license count vs data volume billing, sandbox seeding, and archiving add-ons"
+          ],
+          [
+            "Gearset Backup",
+            "Salesforce metadata & data",
+            "https://gearset.com",
+            "Separate backup subscription from DevOps deployment seats and retention terms"
+          ],
+          [
+            "Odaseva",
+            "Enterprise Salesforce",
+            "https://www.odaseva.com",
+            "Request breakdown for high-volume orgs, compliance add-ons, and residency options"
+          ],
+          [
+            "GRAX",
+            "Salesforce historical data",
+            "https://www.grax.com",
+            "Confirm self-hosted cloud storage billing vs software license fees and export format"
+          ],
+          [
+            "Afi.ai",
+            "M365 / Google Workspace",
+            "https://afi.ai",
+            "Confirm AI/search add-on separation, archived seat discount, and immutable policy"
+          ],
+          [
+            "Spin.AI",
+            "SaaS backup & security",
+            "https://spin.ai",
+            "Itemize backup-only pricing vs ransomware monitoring and risk assessment modules"
+          ],
+          [
+            "SysCloud",
+            "M365 / Workspace / Schools",
+            "https://www.syscloud.com",
+            "Verify storage-per-user caps, education vs commercial tier pricing, and retention"
+          ],
+          [
+            "GitProtect",
+            "Git repos / DevOps / SaaS",
+            "https://gitprotect.io",
+            "Check per-user vs per-repo licensing and bring-your-own storage discounts"
+          ],
+          [
+            "Barracuda Cloud-to-Cloud",
+            "Microsoft 365",
+            "https://www.barracuda.com/products/data-protection",
+            "Confirm seat minimum, pooled storage terms, and multi-year renewal caps"
+          ],
+          [
+            "Hornetsecurity 365 Backup",
+            "Microsoft 365",
+            "https://www.hornetsecurity.com/en/services/365-total-backup/",
+            "Separate standalone backup vs broader security suite tiers and endpoint count"
+          ],
+          [
+            "Commvault Cloud",
+            "Enterprise SaaS & hybrid",
+            "https://www.commvault.com/cloud",
+            "Separate SaaS seat pricing from VM/storage TB metering and immutability add-ons"
+          ],
+          [
+            "HYCU R-Cloud",
+            "Multi-SaaS backup",
+            "https://www.hycu.com/products/r-cloud",
+            "Clarify per-app subscription fees vs external cloud vault storage billed separately"
+          ],
+          [
+            "Kaseya 365 Backup",
+            "MSP M365 bundle",
+            "https://www.kaseya.com",
+            "Verify contract length, seat bundling rules, and standalone cancellation rights"
+          ],
+          [
+            "Synology Active Backup",
+            "NAS-hosted M365/Workspace",
+            "https://www.synology.com",
+            "Price NAS chassis, drives, offsite backup target, and hardware warranty separately"
+          ],
+          [
+            "QNAP Boxafe",
+            "NAS-hosted M365/Workspace",
+            "https://www.qnap.com",
+            "Separate NAS hardware costs, license count thresholds, and offsite copy storage"
+          ],
+          [
+            "UpdraftPlus",
+            "WordPress plugin",
+            "https://updraftplus.com",
+            "Compare free plugin limits vs paid multi-site/remote storage tiers directly on site"
+          ],
+          [
+            "Corso (alcionai/corso)",
+            "M365 OSS [ARCHIVED]",
+            "https://github.com/alcionai/corso",
+            "Apache-2.0, 190 stars, pushed 2024-10-11 [ARCHIVED] — do not use in production"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Microsoft 365 or SaaS backup typically cost per seat in 2026?",
+      "a": "Across CopyLoon's verified public per-seat USD rate cards, baseline SaaS protection averages $5.20 per user per month on Rewind (subject to a $30 to $52 published monthly starting base) and starts at $5.50 per seat per month on CloudAlly's MSP monthly bundle, with CloudAlly's alternate bundle listed at $8.00 per seat per month. Larger enterprises above roughly 400 seats also intersect Rewind's $25,000+ annual commitment option."
+    },
+    {
+      "q": "Why does 5 seats on Rewind cost more than 5 times $5.20 per month?",
+      "a": "Rewind lists an average of $5.20 per user per month across SaaS tiers, yet its published plans carry a starting base of $30 to $52 per month. Pure linear math gives $26.00 for 5 seats, which falls below that published floor. Small teams under 10 seats should confirm the exact plan minimum directly on Rewind's pricing page and compare against flat-tier options such as Pro Backup Starter ($25/mo annual, $31/mo monthly)."
+    },
+    {
+      "q": "When is a flat team tier like Pro Backup cheaper than per-seat pricing?",
+      "a": "Pro Backup Starter billed annually ($25/mo) undercuts Rewind's published $30–$52 base immediately and beats linear $5.20/seat (Rewind) and $5.50/seat (CloudAlly MSP) math starting at 5 seats. Growing Teams annual ($38/mo) beats CloudAlly MSP at 7 seats and Rewind at 8 seats, while Enterprise compliance annual ($69/mo) beats CloudAlly MSP at 13 seats and Rewind at 14 seats. Always confirm included seat ceilings, storage limits, and supported apps directly inside each Pro Backup tier."
+    },
+    {
+      "q": "What is the cheapest verified option for a WordPress agency managing 100 sites?",
+      "a": "ManageWP publishes a 100-site automated cloud backup bundle at $75.00 per month ($0.75 per site effective), down 62.5 percent from its single-site $2.00/mo add-on rate. At the same 100-site count, regular list renewals cost $825.00/mo amortized on BlogVault ($99/site/yr), $2,900.00/mo on Jetpack VaultPress ($29/site/mo), and $4,900.00/mo on Jetpack's higher bundle ($49/site/mo). Verify feature depth, restore workflows, and bundle eligibility directly with each vendor."
+    },
+    {
+      "q": "At how many websites does ManageWP's $75/month 100-site bundle beat $2/site pricing?",
+      "a": "At 37 sites, single-site ManageWP backup add-ons cost $74.00 per month. At 38 sites, single-site add-ons reach $76.00 per month, crossing above the $75.00 per month 100-site bundle price. Agencies between 38 and 100 sites should confirm bundle eligibility directly with ManageWP so they do not overpay on individual add-on pricing."
+    },
+    {
+      "q": "How big are the promo-to-renewal jumps on BlogVault and Jetpack VaultPress?",
+      "a": "BlogVault advertises a 50 percent promotional rate of $49.50 per site per year that jumps +100.0 percent to $99.00 per site per year upon renewal—taking 25 sites from $1,237.50 in Year 1 to $2,475.00/yr in Years 2 and 3. Jetpack VaultPress jumps +42.9 percent from $20.30/mo promo to $29.00/mo regular renewal (and its higher bundle jumps +42.9 percent from $34.30/mo to $49.00/mo), adding $10,440/yr to $17,640/yr on 100 sites."
+    },
+    {
+      "q": "Is paying monthly for Pro Backup significantly more expensive than annual billing?",
+      "a": "Yes. Monthly billing adds +24.0 percent on Starter ($31 vs $25), +23.7 percent on Growing Teams ($47 vs $38), and +24.6 percent on Enterprise compliance ($86 vs $69). Over three years, staying on monthly billing adds $216 on Starter, $324 on Growing Teams, and $612 on Enterprise—nearly three extra months of spend every year for identical coverage."
+    },
+    {
+      "q": "Why do SimpleBackups storage add-ons cost $100 to $200 per TB effective compared with Wasabi?",
+      "a": "SimpleBackups prices modular add-on packs at $10/mo per +50 GB SimpleStorage ($200/TB/mo effective) and +$25/mo per +250 GB database storage ($100/TB/mo effective when fully used), plus $10/mo per +5 backup jobs. That pricing favors convenience on small sub-100 GB payloads, whereas raw Wasabi Hot Cloud Storage targets ($7.99/TB/mo) avoid bundled margins at 500 GB to 1 TB+. Confirm base subscription fees and bring-your-own object storage support directly with SimpleBackups."
+    },
+    {
+      "q": "Should my team use the open-source Corso repository to back up Microsoft 365 for free?",
+      "a": "No. In CopyLoon's December 25, 2026 SPDX audit, Corso (alcionai/corso, Apache-2.0, 190 GitHub stars) is marked ARCHIVED with its last push dated October 11, 2024. Archived backup tools do not receive security patches or Microsoft Graph API fixes, creating unacceptable silent failure risk for live production mailboxes. Use actively maintained commercial vendors or quote-only enterprise platforms instead."
+    },
+    {
+      "q": "Do these SaaS backup prices include compliance certifications or ransomware recovery SLAs?",
+      "a": "No. CopyLoon guides provide informational software pricing references only—not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. Verify immutable retention rules, departed-user billing policies, export formats, egress fees, and formal security contracts directly with each shortlisted vendor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rewind Pricing",
+      "url": "https://rewind.com/pricing/"
+    },
+    {
+      "label": "Pro Backup Pricing",
+      "url": "https://probackup.io/pricing"
+    },
+    {
+      "label": "CloudAlly Pricing",
+      "url": "https://www.cloudally.com/pricing/"
+    },
+    {
+      "label": "BlogVault Pricing",
+      "url": "https://blogvault.net/pricing/"
+    },
+    {
+      "label": "Jetpack Pricing",
+      "url": "https://jetpack.com/pricing/"
+    },
+    {
+      "label": "ManageWP Pricing",
+      "url": "https://managewp.com/pricing"
+    },
+    {
+      "label": "SimpleBackups Pricing",
+      "url": "https://simplebackups.com/pricing"
+    },
+    {
+      "label": "Wasabi Cloud Storage Pricing (reference)",
+      "url": "https://wasabi.com/pricing"
+    },
+    {
+      "label": "Corso (GitHub, Apache-2.0, ARCHIVED)",
+      "url": "https://github.com/alcionai/corso"
+    }
+  ]
+}

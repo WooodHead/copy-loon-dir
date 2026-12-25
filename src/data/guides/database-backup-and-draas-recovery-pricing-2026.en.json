@@ -1,0 +1,399 @@
+{
+  "slug": "database-backup-and-draas-recovery-pricing-2026",
+  "title": "Database Backup and DRaaS Recovery Pricing Audit (2026)",
+  "subtitle": "Verified USD rate cards for database backup utilities and object storage targets, full catalog coverage of 25 quote-tier database tools and 26 disaster recovery platforms, and algebraic DRaaS cost formulas for procurement teams.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. Confirm retention caps, egress fees, and contracts directly with vendors.",
+  "sections": [
+    {
+      "heading": "1. Market Snapshot: 37 Database Backup and 26 Disaster Recovery Platforms",
+      "paragraphs": [
+        "Database backup and disaster recovery represent the two least transparent pricing segments in the CopyLoon 2026 benchmark dataset. As of the December 25, 2026 verification snapshot, CopyLoon tracks 169 backup, recovery, and replication platforms across five categories. Of those 169 platforms, only 13 publish commercial USD rate cards, 2 operate freemium models with published paid tiers, 20 are verified clean-SPDX open-source GitHub repositories, and 134 require custom sales quotes. Combined, only 35 of 169 platforms provide either a verified USD rate card or a verified clean-SPDX open-source license, leaving 79.3 percent of the market behind quote walls.",
+        "That opacity intensifies sharply as workloads move from laptops toward transactional databases and full-site failover. Within database-backup (37 platforms total), only 2 vendors publish verified USD pricing: SQLBackupAndFTP under a freemium model and Ottomatik under a commercial flat-tier subscription. Ten database-backup records are verified clean-SPDX open-source projects, and 25 remain quote-tier platforms. Within disaster-recovery (26 platforms total), zero vendors publish verified standalone USD rate cards for complete DRaaS orchestration. Exactly 1 project, FOG Project, is counted in the verified clean-SPDX open-source group, while the remaining 25 disaster-recovery platforms require custom quotes.",
+        "Comparing these figures against endpoint-backup, saas-m365-backup, and server-cloud-backup clarifies why procurement teams struggle to build realistic recovery budgets. Endpoint and workspace SaaS backup vendors commonly price per user, per seat, or per workstation, because storage variance stays relatively bounded across office employees. By contrast, database and disaster recovery spend scales with database transaction rate, write-ahead log (WAL) volume, cross-region replication bandwidth, standby compute hours, and recovery time objectives (RTO). Those variables depend heavily on customer architecture, pushing hyperscalers, enterprise replication vendors, and managed DRaaS providers toward negotiated or consumption-based quotes rather than single sticker prices.",
+        "This audit separates verified numbers from unknown vendor quotes. Every dollar figure cited for software subscriptions and storage targets comes directly from verified vendor pricing pages checked on December 25, 2026. For quote-tier database engines and DRaaS providers, this guide names the verified catalog platforms and decomposes the contractual cost drivers buyers must request in writing, without fabricating unverified price estimates."
+      ],
+      "bullets": [
+        "CopyLoon total verified catalog (2026-12-25): 169 platforms across five backup and recovery categories.",
+        "Overall pricing-model split: 13 commercial rate cards, 2 freemium rate cards, 20 clean-SPDX open-source repositories, and 134 quote-tier entries.",
+        "Database backup transparency: 2 priced vendors (1 commercial, 1 freemium), 10 clean-SPDX OSS repositories, and 25 quote-tier platforms (67.6 percent quote-only).",
+        "Disaster recovery transparency: 0 priced commercial or freemium vendors, 1 clean-SPDX OSS repository, and 25 quote-tier platforms (96.2 percent quote-only).",
+        "Companion object storage reference: Wasabi Hot Cloud Storage ($7.99/TB/month) sits in server-cloud-backup in the catalog and serves as the primary verified pay-as-you-go cloud target across database backup architectures.",
+        "Audit scope warning: Pricing data reflects publicly posted list or promotional rates on December 25, 2026 and does not include taxes, managed service onboarding fees, or custom enterprise master service agreements."
+      ],
+      "table": {
+        "headers": [
+          "Catalog Category",
+          "Total Platforms",
+          "Commercial (USD)",
+          "Freemium (USD)",
+          "Verified Clean-SPDX OSS",
+          "Quote-Tier Only",
+          "Quote Share"
+        ],
+        "rows": [
+          ["database-backup", "37", "1", "1", "10", "25", "67.6%"],
+          ["disaster-recovery", "26", "0", "0", "1", "25", "96.2%"],
+          ["endpoint-backup", "37", "4", "0", "7", "26", "70.3%"],
+          ["saas-m365-backup", "34", "6", "1", "1", "26", "76.5%"],
+          ["server-cloud-backup", "35", "2", "0", "1", "32", "91.4%"],
+          ["All Categories Combined", "169", "13", "2", "20", "134", "79.3%"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Verified Database Backup Rate Cards: SQLBackupAndFTP, Ottomatik, and SimpleBackups",
+      "paragraphs": [
+        "Among all database-focused software tools in CopyLoon's December 25, 2026 snapshot, two catalog entries inside database-backup publish concrete USD pricing: SQLBackupAndFTP and Ottomatik. A third verified rate card, SimpleBackups, is cataloged inside saas-m365-backup because it spans web and database automation, yet its published add-on pricing specifically prices database backup job capacity and database storage bundles. Comet Backup and Wasabi Hot Cloud Storage sit in server-cloud-backup and provide essential cost anchors when engineering teams separate backup orchestration from object storage capacity.",
+        "SQLBackupAndFTP targets teams managing Microsoft SQL Server, MySQL, PostgreSQL, and related relational databases that want a straightforward desktop or Windows-hosted scheduler rather than writing custom maintenance scripts. Its verified pricing page exposes a free tier alongside a Professional subscription for 1 database listed at $20, a 5-license pack starting from $100, and optional perpetual license tiers listed at Lite $28, Standard $48, and Pro $68. Because vendor subscription renewal terms, version upgrade policies, and backup job limits can shift between annual subscriptions and perpetual editions, buyers should confirm the exact billing period, database engine coverage, and support entitlement directly on the vendor pricing page before standardizing across a server fleet.",
+        "Ottomatik takes a cloud-orchestrated, flat-tier approach rather than charging per database instance. Rather than deploying a Windows desktop agent, teams connect servers and databases to a hosted scheduler that executes automated dumps and ships archives to configured storage targets. Ottomatik publishes three verified flat tiers: Lite at $14 per month for 3 automated backup jobs, Professional at $79 per month, and Agency at $199 per month covering up to 250 backup assets. That tier structure rewards consolidation: once a team exceeds a handful of backup jobs, moving to a flat tier can dramatically reduce the marginal orchestration cost per database compared with strictly linear per-database licensing, provided the tier asset ceiling and storage destination meet retention policies.",
+        "SimpleBackups adds modular building blocks for teams that prefer granular add-ons instead of jumping between large fixed tiers. Its verified pricing page lists modular backup add-ons starting from $10 per month for either +5 backup jobs or +50 GB of bundled SimpleStorage, plus a larger database storage add-on priced at +$25 per month for +250 GB. Comparing those modular add-on prices directly against standalone cloud object storage reveals why unbundling storage from scheduling is one of the fastest ways to cut multi-terabyte database backup invoices."
+      ],
+      "bullets": [
+        "SQLBackupAndFTP (freemium, database-backup): Free tier available; Professional 1 database subscription listed at $20 in the CopyLoon rate card, 5-license pack from $100, and optional perpetual tiers at Lite $28, Standard $48, and Pro $68.",
+        "Ottomatik (commercial, database-backup): Flat-tier pricing with Lite at $14/month (3 automated backup jobs), Professional at $79/month, and Agency at $199/month (up to 250 backup assets).",
+        "SimpleBackups (commercial, saas-m365-backup catalog group with DB add-ons): Modular add-ons from $10/month (+5 backup jobs or +50 GB SimpleStorage) and larger DB storage add-on +$25/month (+250 GB).",
+        "Comet Backup (commercial, server-cloud-backup benchmark): Cloud console starts at $49/month plus from $2/endpoint/month; promotional storage lock-in listed at $6.99/TB/month; self-hosted console option starts from $99/month.",
+        "Wasabi Hot Cloud Storage (commercial, server-cloud-backup storage target): Pay-as-you-go backup target starting at $7.99/TB/month with zero separate egress fee; verify minimum storage duration policy before selecting for short-lived daily dumps.",
+        "Procurement distinction: Orchestration software prices jobs, databases, or endpoints, whereas storage targets price retained terabytes after compression, deduplication, and retention multiplication."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Catalog Slug)",
+          "Catalog Category",
+          "Model and Billing Unit",
+          "Verified Entry Rate",
+          "Published Higher Tiers or Add-Ons",
+          "Storage Inclusion Note"
+        ],
+        "rows": [
+          ["SQLBackupAndFTP (sqlbackupandftp)", "database-backup", "Freemium, per_endpoint", "Free tier; Pro 1 DB $20", "5-license pack from $100; perpetual Lite $28, Standard $48, Pro $68", "Bring-your-own destination storage; confirm billing cycle and engine limits"],
+          ["Ottomatik (ottowork)", "database-backup", "Commercial, flat_tier", "Lite $14/mo (3 jobs)", "Professional $79/mo; Agency $199/mo (up to 250 assets)", "Orchestration scheduler; pair with target cloud storage"],
+          ["SimpleBackups (simplebackups)", "saas-m365-backup", "Commercial, flat_tier", "$10/mo add-on", "+5 backup jobs or +50 GB ($10/mo); +250 GB DB storage (+$25/mo)", "Bundled SimpleStorage add-ons or external target storage"],
+          ["Comet Backup (cometbackup)", "server-cloud-backup", "Commercial, base_plus_endpoint", "$49/mo base + $2/endpoint/mo", "Self-hosted from $99/mo; promo storage $6.99/TB/mo", "Optional promotional storage lock-in or bring-your-own S3"],
+          ["Wasabi (wasabi-cloud)", "server-cloud-backup", "Commercial, per_tb", "$7.99/TB/mo", "Pay-as-you-go scaling by retained TB", "Zero separate egress fee; check minimum storage duration policy"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Object Storage Target Economics: Wasabi vs Bundled Storage Add-Ons",
+      "paragraphs": [
+        "Most real-world database backup invoices split into two distinct layers: the scheduling software that captures dumps or transaction logs, and the durable cloud storage target that stores weeks, months, or years of snapshots. Separating those layers exposes stark per-terabyte price differences across CopyLoon's verified rate cards. On a normalized monthly unit basis, SimpleBackups' +50 GB add-on at $10 per month equates to $0.20 per GB per month, or $200.00 per decimal terabyte (1,000 GB) per month. Its larger +250 GB database storage add-on at +$25 per month halves that unit rate to $0.10 per GB per month, or $100.00 per decimal terabyte per month.",
+        "By contrast, Wasabi Hot Cloud Storage publishes a pay-as-you-go backup target starting at $7.99 per TB per month with zero separate egress fee. At 1 TB of retained backup data, Wasabi costs $7.99 per month ($95.88 per year). At 10 TB, Wasabi totals $79.90 per month ($958.80 per year). At 100 TB, Wasabi totals $799.00 per month ($9,588.00 per year). Even accounting for the distinction between small bundled convenience storage and raw S3-compatible object storage, the gap is greater than 12x between $100 per decimal TB (SimpleBackups +250 GB DB storage add-on rate) and $7.99 per TB (Wasabi). Bundled storage makes operational sense for small databases under 250 GB where zero-configuration simplicity outweighs unit cost. Once retention climbs past 1 TB, pointing backup schedulers directly to dedicated object storage dramatically lowers annual recurring expense.",
+        "Comet Backup's published rate card illustrates an intermediate bundled-target model aimed at managed service providers (MSPs) and multi-server IT departments. Its cloud console starts at $49 per month plus from $2 per endpoint per month, with promotional storage lock-in listed at $6.99 per TB per month. While $6.99 per TB sits $1.00 per TB below Wasabi's $7.99 per TB rate, buyers must include the $49 monthly platform base and $2 per endpoint fee. For 5 endpoints holding 2 TB total, Comet Backup calculates to $72.98 per month ($875.76 per year) versus $15.98 per month ($191.76 per year) for 2 TB of raw Wasabi capacity alone (before adding any backup engine subscription). For 50 endpoints holding 25 TB, Comet Backup calculates to $323.75 per month ($3,885.00 per year) versus $199.75 per month ($2,397.00 per year) for raw Wasabi storage.",
+        "No object storage rate comparison is complete without inspecting minimum storage duration policies. Wasabi advertises zero separate egress fees, which simplifies restore-drill budgeting because downloading a 10 TB database archive for a recovery test does not trigger surprise per-gigabyte transfer charges. However, teams rotating short-lived daily database dumps must verify Wasabi's minimum storage duration policy directly with the vendor before choosing aggressive daily deletion schedules. Deleting backups earlier than a provider's minimum billed retention period can leave organizations paying for deleted bytes until the retention clock expires, erasing theoretical savings over longer-retained snapshots."
+      ],
+      "bullets": [
+        "Unit-cost conversion (decimal 1 TB = 1,000 GB): SimpleBackups +50 GB ($10/mo) equals $0.20/GB/mo ($200.00/TB/mo); +250 GB DB storage ($25/mo) equals $0.10/GB/mo ($100.00/TB/mo).",
+        "Wasabi standalone scaling: Linear at $7.99/TB/mo ($95.88/TB/year) with zero separate egress fee reported on the verified pricing page.",
+        "Comet Backup promotional storage lock-in: $6.99/TB/mo requires pairing with the $49/mo cloud console base plus from $2/endpoint/mo (or self-hosted console from $99/mo).",
+        "Endpoint-class reference note: IDrive's verified 5 TB Team/Personal tier lists at $11.99/mo ($2.40/TB/mo; year-1 promo $6.99/mo) and 10 TB at $17.99/mo, though buyers must confirm S3 API compatibility and database-dump suitability before substituting consumer/team sync tiers for immutable server object storage.",
+        "Restore-drill advantage of zero separate egress: Testing full-database restores monthly becomes predictable when object storage does not levy variable outbound transfer fees.",
+        "Retention math warning: Total billed terabytes equal compressed active data plus incremental daily changes plus retained weekly/monthly full snapshots multiplied across any minimum storage duration window."
+      ],
+      "table": {
+        "headers": [
+          "Retained Capacity",
+          "Wasabi Monthly ($7.99/TB)",
+          "Wasabi Annual",
+          "Comet Storage Only ($6.99/TB Promo)",
+          "Comet Total: 10 Endpoints",
+          "Comet Total: 50 Endpoints"
+        ],
+        "rows": [
+          ["1 TB", "$7.99", "$95.88", "$6.99", "$75.99/mo", "$155.99/mo"],
+          ["2 TB", "$15.98", "$191.76", "$13.98", "$82.98/mo", "$162.98/mo"],
+          ["5 TB", "$39.95", "$479.40", "$34.95", "$103.95/mo", "$183.95/mo"],
+          ["10 TB", "$79.90", "$958.80", "$69.90", "$138.90/mo", "$218.90/mo"],
+          ["25 TB", "$199.75", "$2,397.00", "$174.75", "$243.75/mo", "$323.75/mo"],
+          ["50 TB", "$399.50", "$4,794.00", "$349.50", "$418.50/mo", "$498.50/mo"],
+          ["100 TB", "$799.00", "$9,588.00", "$699.00", "$768.00/mo", "$848.00/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "4. Licensing Unit Math: Per-Database Subscriptions, Flat Tiers, and Perpetual Options",
+      "paragraphs": [
+        "Choosing between per-database licensing, flat job tiers, and optional perpetual licenses requires modeling actual fleet growth rather than comparing entry sticker prices. A single-database startup sees SQLBackupAndFTP's free tier or $20 Professional 1-database listing alongside Ottomatik's $14 per month Lite tier (3 jobs) and SimpleBackups' $10 per month modular add-on. At 1 database, annual spend differences are trivial. By 10, 25, or 50 databases, the billing unit dictates whether orchestration spend grows linearly or plateaus.",
+        "Under the CopyLoon verified rate card, SQLBackupAndFTP maps its Professional 1-database subscription at $20 in the monthlyRate and annualMonthly columns, with a 5-license pack starting from $100 and optional perpetual tiers listed at Lite $28, Standard $48, and Pro $68. Assuming linear per-database scaling at $20 per database per month for illustrative budgeting, 5 databases reach $100 per month ($1,200 per year), 10 databases reach $200 per month ($2,400 per year), and 25 databases reach $500 per month ($6,000 per year). Under the optional perpetual Pro tier listed at $68 per license, 1 database equals $68 one-time, 5 databases equal $340 one-time, 10 databases equal $680 one-time, and 25 databases equal $1,700 one-time. Readers must confirm directly on the SQLBackupAndFTP pricing page whether listed subscription prices reflect monthly or annual billing cycles, whether the 5-license pack applies per server or per database, and what maintenance or major-version upgrade fees apply to perpetual licenses.",
+        "Ottomatik illustrates why flat tiers alter fleet unit economics dramatically. Its Lite plan covers 3 automated backup jobs for $14 per month ($4.67 per job per month, or $168 per year). Its Professional tier is listed at $79 per month ($948 per year), and its Agency tier is listed at $199 per month ($2,388 per year) covering up to 250 backup assets. If an agency or SaaS operator actually fills the 250-asset Agency tier, the effective orchestration rate drops to $0.80 per asset per month before storage charges. Even at 50 assets on the Agency plan, effective cost is $3.98 per asset per month. Teams must still verify job limits, frequency caps, and database engine compatibility on Professional and Agency tiers before assuming every database qualifies as a single asset.",
+        "Adding Wasabi storage ($7.99/TB/month) directly beneath each orchestration scenario creates realistic combined software-plus-storage baseline budgets. Notice how orchestration dominates at high database counts with small schemas, whereas object storage dominates once database archives exceed 10 TB to 25 TB. For example, 50 compact SaaS databases totaling 2 TB cost just $15.98 per month in Wasabi storage, making the choice of backup scheduler ($199/month flat tier vs linear per-DB licensing) the primary lever. Conversely, a single 50 TB analytical warehouse uses $399.50 per month in Wasabi storage regardless of whether the dump script is free or commercial."
+      ],
+      "bullets": [
+        "Note on SQLBackupAndFTP billing verification: CopyLoon normalizes the published $20 Professional 1-DB entry and $100 5-license pack alongside perpetual Lite ($28), Standard ($48), and Pro ($68) tiers; confirm exact renewal interval and perpetual upgrade maintenance directly with the vendor.",
+        "Ottomatik effective cost per job/asset: $4.67/job/mo on Lite (3 jobs at $14/mo); $0.80/asset/mo on Agency at full 250-asset utilization ($199/mo).",
+        "Crossover heuristic: Flat tiers outperform linear per-DB subscriptions once total database counts exceed 4 to 10 active instances, depending on tier caps.",
+        "Storage-dominant crossover: At 25 TB retained on Wasabi ($199.75/mo), raw cloud object storage already matches the entire monthly fee of Ottomatik's 250-asset Agency plan.",
+        "Hybrid MSP alternative: Comet Backup at $49/mo base + $2/endpoint/mo keeps per-endpoint fees modest while layering $6.99/TB/mo promotional storage, making it competitive when backing up servers alongside databases.",
+        "Excluded labor cost: Commercial schedulers do not include internal DBA time required to verify schema migrations, rotation scripts, credentials, or periodic restore tests."
+      ],
+      "table": {
+        "headers": [
+          "Fleet Scenario",
+          "SQLBackupAndFTP (Linear $20/DB Benchmark)",
+          "SQLBackupAndFTP (Perpetual Pro $68 One-Time)",
+          "Ottomatik Flat Tier",
+          "Wasabi Storage Add-On ($7.99/TB/mo)",
+          "Ottomatik + Wasabi Monthly Total"
+        ],
+        "rows": [
+          ["1 DB, 1 TB retained", "$20/mo ($240/yr)", "$68 one-time", "Lite: $14/mo", "$7.99/mo", "$21.99/mo"],
+          ["3 DBs, 2 TB retained", "$60/mo ($720/yr)", "$204 one-time", "Lite: $14/mo", "$15.98/mo", "$29.98/mo"],
+          ["5 DBs, 5 TB retained", "$100/mo ($1,200/yr)", "$340 one-time", "Pro: $79/mo (verify job cap)", "$39.95/mo", "$118.95/mo"],
+          ["10 DBs, 10 TB retained", "$200/mo ($2,400/yr)", "$680 one-time", "Pro: $79/mo (verify job cap)", "$79.90/mo", "$158.90/mo"],
+          ["25 DBs, 25 TB retained", "$500/mo ($6,000/yr)", "$1,700 one-time", "Agency: $199/mo (up to 250 assets)", "$199.75/mo", "$398.75/mo"],
+          ["50 DBs, 50 TB retained", "$1,000/mo ($12,000/yr)", "$3,400 one-time", "Agency: $199/mo (up to 250 assets)", "$399.50/mo", "$598.50/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "5. Quote-Tier Managed Databases and Enterprise Backup Suites (25 Catalog Platforms)",
+      "paragraphs": [
+        "Beyond the 2 priced database-backup utilities and 10 verified clean-SPDX open-source repositories, CopyLoon's database-backup category lists 25 quote-tier platforms. None of these 25 entries carry a verified flat USD rate card in the December 25, 2026 CopyLoon snapshot, so this audit strictly avoids inventing vendor prices. Instead, cataloging all 25 entries by technical category highlights the distinct contract structures buyers face when negotiating renewals or migrating from self-hosted scripts to managed database services.",
+        "Four quote-tier entries focus heavily on commercial Microsoft SQL Server and multi-engine enterprise backup software: SQLBak, Redgate SQL Backup, Quest LiteSpeed SQL, and IDERA SQL Safe Backup. Enterprises running licensed SQL Server estates typically evaluate these tools on CPU core, instance, or server-pack licensing, paired with annual maintenance, compression ratios, encrypted backup targets, and centralized monitoring dashboards. Three additional commercial scheduler platforms—Databasus, Severalnines Backup Ninja, and SnapShooter—offer hosted backup automation or fleet backup orchestration where quotes vary by server count, retention windows, and support tiers.",
+        "Another 14 entries are managed database cloud providers where backup and point-in-time recovery (PITR) are bundled directly into or bolted onto database hosting bills. Managed PostgreSQL and SQL-centric providers include Neon, Supabase, Crunchy Data, Timescale, EDB Postgres AI, Aiven, DigitalOcean Managed DB, and the PostgresBackup reference record (linked to postgresql.org). Distributed SQL, MySQL, NoSQL, and analytical cloud providers include PlanetScale, MongoDB Atlas Backup, Redis Enterprise, CockroachDB, YugabyteDB, and MariaDB Enterprise. Because backup fees on managed database platforms often scale as a percentage of provisioned storage, per-GB snapshot retention, or PITR log-window duration, a team comparing managed cloud DB pricing against self-hosted backup tools must separate compute hosting from incremental backup retention charges.",
+        "Finally, 4 open-source-origin database backup projects currently remain inside the quote-tier bucket rather than the 20 verified clean-SPDX open-source repositories: pgBackRest (pgbackrest/pgbackrest), WAL-G (wal-g/wal-g), Percona XtraBackup (percona/percona-xtrabackup), and clickhouse-backup (Altinity/clickhouse-backup). Their placement reflects CopyLoon's verification rule requiring a confirmed clean-SPDX metadata record before promoting a repository into the audited OSS tally. Organizations evaluating them can still inspect their upstream GitHub repositories directly while budgeting internal DBA maintenance and S3-compatible object storage."
+      ],
+      "bullets": [
+        "No fabricated pricing: CopyLoon assigns rate=null to all 25 quote-tier database-backup entries as of 2026-12-25; confirm exact pricing directly via vendor quotes or calculators.",
+        "Commercial SQL Server specialists (4): SQLBak, Redgate SQL Backup, Quest LiteSpeed SQL, and IDERA SQL Safe Backup.",
+        "Multi-engine backup automation platforms (3): Databasus, Severalnines Backup Ninja, and SnapShooter.",
+        "Managed PostgreSQL and cloud relational services (8): Neon, Supabase, Crunchy Data, Timescale, EDB Postgres AI, Aiven, DigitalOcean Managed DB, and PostgresBackup reference.",
+        "Distributed SQL, MySQL, NoSQL, and in-memory platforms (6): PlanetScale, MongoDB Atlas Backup, Redis Enterprise, CockroachDB, YugabyteDB, and MariaDB Enterprise.",
+        "GitHub OSS-origin entries not yet promoted to the 20 clean-SPDX OSS list (4): pgBackRest, WAL-G, Percona XtraBackup, and clickhouse-backup."
+      ],
+      "table": {
+        "headers": [
+          "Platform Name (Catalog Slug)",
+          "Sub-Group",
+          "Official Reference URL",
+          "Catalog Model",
+          "Key Billing Dimensions to Confirm in Quote"
+        ],
+        "rows": [
+          ["SQLBak (sqlbak)", "Backup Scheduler", "https://sqlbak.com", "quote", "Databases/servers covered, retention window, cloud destination"],
+          ["Redgate SQL Backup (redgate-sqlbackup)", "SQL Server Enterprise", "https://www.red-gate.com", "quote", "Per-server/core license, annual maintenance, support tier"],
+          ["Quest LiteSpeed SQL (quest-litespeed)", "SQL Server Enterprise", "https://www.quest.com/products/litespeed-for-sql-server/", "quote", "Instance count, compression/encryption options, multi-year terms"],
+          ["IDERA SQL Safe Backup (idera-sqlsafe)", "SQL Server Enterprise", "https://www.idera.com", "quote", "Managed SQL instances, virtualized cluster rights, renewal caps"],
+          ["Databasus (databasus)", "Backup Scheduler", "https://databasus.com", "quote", "Engine coverage, automated restore verification, job count"],
+          ["Severalnines Backup Ninja (backup-ninja)", "Backup Scheduler", "https://severalnines.com", "quote", "Protected DB nodes, encryption, retention scheduling"],
+          ["SnapShooter (snapshooter)", "Backup Scheduler", "https://snapshooter.com", "quote", "Scheduled job limits, cloud snapshot APIs, S3 target options"],
+          ["Neon (neon-branch)", "Managed PostgreSQL", "https://neon.tech", "quote", "Branch storage, PITR history retention window, restore compute"],
+          ["Supabase (supabase-pitr)", "Managed PostgreSQL", "https://supabase.com", "quote", "Daily backup retention vs PITR add-on duration, database GB"],
+          ["Crunchy Data (crunchy-data)", "Managed PostgreSQL", "https://www.crunchydata.com", "quote", "HA cluster nodes, WAL archiving window, compliance controls"],
+          ["Timescale (timescale-bk)", "Managed PostgreSQL", "https://www.timescale.com", "quote", "Compressed vs uncompressed TB, PITR retention, read replicas"],
+          ["EDB Postgres AI (edb-postgres)", "Managed PostgreSQL", "https://www.enterprisedb.com", "quote", "Enterprise core/vCPU licensing, Barman/HA integration, SLA"],
+          ["Aiven (aiven-bk)", "Managed Cloud DB", "https://aiven.io", "quote", "Service tier sizing, backup history days, cross-cloud restore"],
+          ["DigitalOcean Managed DB (digitalocean-db)", "Managed Cloud DB", "https://www.digitalocean.com", "quote", "Cluster node tier, automatic daily backup window, standby nodes"],
+          ["PostgresBackup (dumplify)", "PostgreSQL Reference", "https://www.postgresql.org", "quote", "Self-managed pg_dump/WAL archiving; compute and storage only"],
+          ["PlanetScale (planetscale-bk)", "Managed MySQL", "https://planetscale.com", "quote", "Branching/backup schedule, storage GB, restore throughput"],
+          ["MongoDB Atlas Backup (mongodb-atlas)", "Managed NoSQL", "https://www.mongodb.com", "quote", "Continuous cloud backup vs snapshot frequency, cross-region copy"],
+          ["Redis Enterprise (redis-rdb)", "In-Memory / Cache", "https://redis.io", "quote", "Shard RAM sizing, RDB/AOF persistence storage, multi-region CRDB"],
+          ["CockroachDB (cockroach-bk)", "Distributed SQL", "https://www.cockroachlabs.com", "quote", "Managed cluster RU/storage, incremental backup schedule, egress"],
+          ["YugabyteDB (yugabyte-bk)", "Distributed SQL", "https://www.yugabyte.com", "quote", "Distributed tablet backup volume, PITR window, cross-region DR"],
+          ["MariaDB Enterprise (medusa-mysql)", "Enterprise MySQL/MariaDB", "https://mariadb.com", "quote", "Enterprise subscription nodes, physical backup tooling, support"],
+          ["pgBackRest (pgbackrest-oss)", "OSS-Origin (Pending SPDX Audit)", "https://github.com/pgbackrest/pgbackrest", "quote", "Verify upstream license text, DBA ops labor, S3 object storage"],
+          ["WAL-G (walg-oss)", "OSS-Origin (Pending SPDX Audit)", "https://github.com/wal-g/wal-g", "quote", "Verify upstream license text, WAL throughput, cloud storage"],
+          ["Percona XtraBackup (percona-xb-oss)", "OSS-Origin (Pending SPDX Audit)", "https://github.com/percona/percona-xtrabackup", "quote", "Verify upstream license text, hot MySQL backup IOPS, storage"],
+          ["clickhouse-backup (clickhouse-bk-oss)", "OSS-Origin (Pending SPDX Audit)", "https://github.com/Altinity/clickhouse-backup", "quote", "Verify upstream license text, columnar part size, target egress"]
+        ]
+      }
+    },
+    {
+      "heading": "6. Disaster Recovery and DRaaS Catalog Landscape (26 Verified Platforms)",
+      "paragraphs": [
+        "Backup protects historical data copies; disaster recovery (DR) and Disaster Recovery as a Service (DRaaS) orchestrate rapid failover of running virtual machines, databases, networks, and identities into a secondary site or cloud region. That operational leap explains why CopyLoon's disaster-recovery category contains 26 platforms, of which 25 are custom-quote vendors and exactly 1—FOG Project (FOGProject/fogproject, GPL-3.0, 1,731 stars, last pushed December 25, 2026)—is a verified clean-SPDX open-source repository focused on computer cloning and imaging rather than cloud DRaaS.",
+        "Grouping the 25 quote-tier disaster-recovery providers by architecture clarifies who competes for which workload. Three hyperscaler platforms—AWS Elastic Disaster Recovery, Azure Site Recovery, and IBM Cloud DR—pair native cloud replication engines with on-demand compute failover inside their respective cloud regions. Seven replication and orchestration software platforms—Zerto, VMware Live Recovery, OpenText Availability, Quest Double-Take, SIOS Technology, RackWare, and RiverMeadow—license continuous or snapshot-based replication software across hybrid data centers, hypervisors, and multi-cloud targets.",
+        "Nine managed DRaaS providers deliver bundled target infrastructure, runbook engineering, and managed failover testing: 11:11 Systems DRaaS, TierPoint, RapidScale, Assured Data Protection, Datto Cloud Continuity, Green House Data (Lunavi), phoenixNAP DRaaS, OTAVA, and US Signal. Five storage-array and cyber-resilience platforms—Cobalt Iron, Elastio, CrashPlan Resilience, Infinidat, and Pure Storage—emphasize ransomware detection, immutable snapshots, isolated recovery vaults, or high-speed storage-layer replication. Finally, Clonezilla appears in the quote bucket as a disk-cloning project pending clean-SPDX verification alongside FOG Project in the verified OSS group.",
+        "Critically, bare-metal imaging tools such as FOG Project and Clonezilla do not substitute for continuous multi-region DRaaS. Imaging works well for provisioning fleets of workstations, lab machines, or stateless servers on local networks, whereas regulated production workloads requiring minute-level RPO and tested failover across geographic regions typically require continuous replication software, hyperscaler DR services, or managed DRaaS contracts."
+      ],
+      "bullets": [
+        "Zero standalone USD DRaaS rate cards: All 25 commercial and cloud DR platforms in CopyLoon's disaster-recovery category require custom quotes or multi-variable cloud calculators.",
+        "Hyperscaler native DR (3): AWS Elastic Disaster Recovery, Azure Site Recovery, and IBM Cloud DR.",
+        "Replication and orchestration software (7): Zerto, VMware Live Recovery, OpenText Availability, Quest Double-Take, SIOS Technology, RackWare, and RiverMeadow.",
+        "Managed DRaaS providers (9): 11:11 Systems DRaaS, TierPoint, RapidScale, Assured Data Protection, Datto Cloud Continuity, Green House Data (Lunavi), phoenixNAP DRaaS, OTAVA, and US Signal.",
+        "Cyber-resilience and storage replication (5): Cobalt Iron, Elastio, CrashPlan Resilience, Infinidat, and Pure Storage.",
+        "Disk cloning and bare-metal imaging (2): FOG Project (verified OSS, GPL-3.0, 1,731 stars, pushed 2026-12-25) and Clonezilla (quote-tier record pending SPDX audit)."
+      ],
+      "table": {
+        "headers": [
+          "Platform Name (Catalog Slug)",
+          "Architecture Group",
+          "Official URL",
+          "Catalog Model",
+          "Primary Recovery Scope"
+        ],
+        "rows": [
+          ["AWS Elastic Disaster Recovery (drvaas-aws)", "Hyperscaler Native DR", "https://aws.amazon.com/disaster-recovery/", "quote", "Block-level continuous replication to AWS staging and recovery EC2"],
+          ["Azure Site Recovery (azure-site-rec)", "Hyperscaler Native DR", "https://azure.microsoft.com/en-us/products/site-recovery", "quote", "VM/physical replication and orchestrated failover into Azure"],
+          ["IBM Cloud DR (ibm-resiliency)", "Hyperscaler Native DR", "https://www.ibm.com/cloud", "quote", "Enterprise resiliency orchestration and IBM Cloud failover targets"],
+          ["Zerto (zerto)", "Replication Software", "https://www.zerto.com", "quote", "Continuous data protection, journal rollback, VM/cloud orchestration"],
+          ["VMware Live Recovery (vmware-srm)", "Replication Software", "https://www.vmware.com", "quote", "Hypervisor-integrated site recovery and ransomware recovery workflows"],
+          ["OpenText Availability (carbonite-avail)", "Replication Software", "https://www.opentext.com", "quote", "Real-time byte-level replication for high availability and failover"],
+          ["Quest Double-Take (doubletake)", "Replication Software", "https://www.quest.com/solutions/data-protection/", "quote", "Cross-platform server replication and migration orchestration"],
+          ["SIOS Technology (sios-lifekeeper)", "Replication Software", "https://us.sios.com", "quote", "Application-aware high availability clustering and failover"],
+          ["RackWare (rackware)", "Replication Software", "https://www.rackwareinc.com", "quote", "Hybrid-cloud workload mobility, replication, and DR automation"],
+          ["RiverMeadow (rivermeadow)", "Replication Software", "https://www.rivermeadow.com", "quote", "Workload migration and multi-cloud DR orchestration"],
+          ["11:11 Systems DRaaS (sungard-as)", "Managed DRaaS", "https://1111systems.com", "quote", "Managed cloud target infrastructure, runbooks, and failover tests"],
+          ["TierPoint (tierpoint-dr)", "Managed DRaaS", "https://www.tierpoint.com", "quote", "Regional data center hosting with managed DRaaS and colocation"],
+          ["RapidScale (rapidscale-dr)", "Managed DRaaS", "https://rapidscale.net", "quote", "Managed failover cloud, onboarding, and recovery testing"],
+          ["Assured Data Protection (cyberhaven-dr)", "Managed DRaaS", "https://www.assured-dp.com", "quote", "Managed backup, immutable recovery, and DRaaS delivery"],
+          ["Datto Cloud Continuity (coro-dr)", "Managed DRaaS", "https://www.datto.com/products/continuity/", "quote", "MSP-oriented continuity appliances and cloud virtualization failover"],
+          ["Green House Data (iland-secure)", "Managed DRaaS", "https://www.lunavi.com", "quote", "Managed infrastructure hosting and cloud disaster recovery"],
+          ["phoenixNAP DRaaS (phoenixnap)", "Managed DRaaS", "https://phoenixnap.com", "quote", "Dedicated and cloud target infrastructure for regional DRaaS"],
+          ["OTAVA (otava-dr)", "Managed DRaaS", "https://www.otava.com", "quote", "Compliance-focused managed cloud and DRaaS contracts"],
+          ["US Signal (us-signal)", "Managed DRaaS", "https://ussignal.com", "quote", "Private cloud, network connectivity, and managed DRaaS"],
+          ["Cobalt Iron (cobalt-iron)", "Cyber Resilience / Storage", "https://cobaltiron.com", "quote", "Enterprise SaaS backup analytics and cyber-resilient vaulting"],
+          ["Elastio (elastio)", "Cyber Resilience / Storage", "https://www.elastio.com", "quote", "Cloud backup integrity scanning and ransomware detection"],
+          ["CrashPlan Resilience (fenixpyre)", "Cyber Resilience / Storage", "https://www.crashplan.com/solutions/ransomware-recovery/", "quote", "Ransomware recovery workflows layered on endpoint resilience"],
+          ["Infinidat (infinidat)", "Cyber Resilience / Storage", "https://www.infinidat.com", "quote", "Enterprise storage arrays with immutable snapshots and fast recovery"],
+          ["Pure Storage (pure-storage)", "Cyber Resilience / Storage", "https://www.purestorage.com", "quote", "All-flash storage replication and snapshot-based rapid restore"],
+          ["Clonezilla (clonezilla-oss)", "Cloning (Pending SPDX Audit)", "https://clonezilla.org", "quote", "Disk imaging and partition cloning; no continuous DR orchestration"],
+          ["FOG Project (fogproject-oss)", "Cloning (Verified OSS)", "https://github.com/FOGProject/fogproject", "oss", "GPL-3.0, 1,731 stars, pushed 2026-12-25; imaging and fleet cloning"]
+        ]
+      }
+    },
+    {
+      "heading": "7. Quote-Tier DRaaS Cost Driver Decomposition: Formulas Without Fake Vendor Prices",
+      "paragraphs": [
+        "When sales teams issue a disaster recovery quote, the single headline monthly number hides seven independent cost lines. Comparing two quotes without separating those lines leads to severe budget overruns—especially after a real outage or mandatory annual audit test when dormant compute and outbound bandwidth suddenly turn active. Rather than substituting unverified hypothetical vendor prices, procurement teams should force every vendor quote into the standardized algebraic model below using customer-specific quantities.",
+        "The first multiplier is Recovery Point Objective (RPO), which sets the maximum acceptable data loss measured in time. Daily snapshots keep replication traffic and snapshot storage small. Sub-minute continuous data protection (CDP) or streaming WAL replication continuously writes journal blocks to the secondary region, driving up storage write operations, journal retention GB, and cross-region network transfer. The second multiplier is Recovery Time Objective (RTO), which determines whether the secondary site stays powered off (cold/backup-only), runs minimal staging servers (pilot light), keeps scaled-down replicas running continuously (warm standby), or mirrors full production capacity 24 hours a day (hot active-active). Standby compute dominates total DRaaS spend whenever RTO falls under 15 to 60 minutes.",
+        "The third frequently missed multiplier is failover testing and burst compute. Many managed DRaaS contracts include 1 or 2 scheduled test failovers per year in an isolated sandbox network, then bill hourly production-equivalent rates for extra rehearsals, extended test windows, or real disaster declarations. Fourth, egress and re-hydration fees appear both when replicating changes out of a primary cloud and when failing back from a recovery cloud to the primary site—often the largest unexpected invoice line after a prolonged outage. Finally, cyber-insurance and audit stakeholders often request immutable object locks, air-gapped vaulting, and dedicated network links (VPN/private interconnect), each carrying separate contractual line items.",
+        "In database-specific DR, log amplification adds a hidden multiplier beyond raw table size. A 2 TB relational database processing heavy UPDATE workloads may keep only 2 TB on primary disk yet generate substantial daily redo, binlog, or WAL archives during peak business hours. Quoting only on static disk size underestimates continuous replication storage and cross-region bandwidth."
+      ],
+      "bullets": [
+        "Total Monthly DRaaS Budget Formula: Monthly_DR = License_Fee + Staging_Storage + Journal_Retention + Standby_Compute + Network_Egress + Test_Amortization + Compliance_Addons.",
+        "Replication License Line: N_protected multiplied by vendor per-VM, per-server, per-socket, or per-TB monthly license rate.",
+        "Warm vs Hot Standby Ratio: Standby_Compute equals provisioned target vCPU/RAM/IOPS multiplied by standby utilization ratio (near 0 for cold, partial fraction for warm standby, 1.0 for active-active) multiplied by 730 hours per month.",
+        "Database Journal/WAL Multiplier: Journal_Retention equals Static_DB_TB plus (Daily_Churn_Rate multiplied by Active_DB_TB multiplied by Journal_Retention_Days), priced against target storage unit rate (for example, benchmarked against Wasabi $7.99/TB/mo when compatible).",
+        "Failback Egress Risk: Outbound bandwidth during real recovery and failback equals Full_Dataset_GB plus Delta_Since_Failover_GB multiplied by target provider outbound transfer rate (note $0 separate egress only where explicitly guaranteed, as on Wasabi).",
+        "Rehearsal Amortization: Test_Amortization equals (Tests_Per_Year multiplied by [Burst_Compute_Hours multiplied by Burst_Rate + Vendor_Runbook_Fee]) divided by 12."
+      ],
+      "table": {
+        "headers": [
+          "Quote Line Item",
+          "Symbolic Formula (No Invented Prices)",
+          "Primary Architectural Driver",
+          "Low-Cost Tier Behavior",
+          "High-Cost Tier Behavior",
+          "Contract Question for Vendor"
+        ],
+        "rows": [
+          ["Replication / Orchestration License", "N_assets x Unit_License_Rate", "Protected VMs, DB instances, CPU sockets, or TB", "Per-instance backup agent or flat job tier", "Continuous CDP/DRaaS per-VM or per-socket license", "Does license count powered-off VMs, replicas, and DR test clones?"],
+          ["Base Recovery Storage", "Retained_TB x Storage_Unit_Rate", "Compressed size x full/incremental retention count", "Cold object target (reference: Wasabi $7.99/TB/mo)", "Tier-1 NVMe/all-flash SAN or synchronous mirrored storage", "What is the minimum storage duration and early-deletion billing rule?"],
+          ["Journal / WAL / PITR Storage", "Static_TB + (Daily_Churn x Days)", "Write-heavy DB transactions and PITR window", "Nightly dump with 24h RPO", "Seconds-level CDP journal or multi-week WAL retention", "Are snapshot metadata and journal blocks billed separately from base GB?"],
+          ["Standby Target Compute", "Target_vCPU_RAM x Utilization x 730h", "Target RTO and database warm-cache requirements", "Cold (0% running until restore); pilot light minimal DB", "Warm standby (partial scale) or hot active-active (100%)", "Are reserved/committed discounts mandatory for guaranteed failover capacity?"],
+          ["Replication and Failback Egress", "(Initial_GB + Delta_GB + Failback_GB) x Egress_Rate", "Cross-region bandwidth and real outage recovery", "Single-region backup or zero-separate-egress object store", "Cross-cloud active replication and multi-TB failback transfer", "Are egress charges waived for scheduled DR drills and emergency failback?"],
+          ["Failover Testing and Runbooks", "(Annual_Tests x [Burst_Cost + Engineer_Fee]) / 12", "Audit frequency (1x, 2x, 4x/year) and automation depth", "Self-service sandbox restore drills", "Vendor-led live failover certification with documented RTO", "How many test hours and rehearsals per year are included without overage?"],
+          ["Cyber-Resilience / Immutability", "Vault_TB x Vault_Surcharge + Scan_Fee", "Ransomware defense and insurance underwriting terms", "Standard S3 credentials with bucket versioning", "Object-lock air-gapped vault plus malware scanning per TB", "Does Object Lock block accidental admin deletion and what is recovery latency?"],
+          ["Network, DNS, and Public IP", "Fixed_Link_Fee + Failover_IP_Fee", "VPN, direct interconnect, BGP/DNS failover cutover", "Manual DNS TTL update over public internet", "Dedicated private circuit and pre-allocated static IP ranges", "Are target public IPs, firewalls, and load balancers included during burst?"]
+        ]
+      }
+    },
+    {
+      "heading": "8. Buyer RFP Checklist, Self-Hosted OSS Alternatives, and Total Cost Evaluation",
+      "paragraphs": [
+        "Every finance and infrastructure team reviewing a database backup or DRaaS renewal should run a parallel self-hosted baseline calculation before signing a multi-year quote. CopyLoon's verified open-source audit catalogs 10 clean-SPDX database-backup repositories plus FOG Project in disaster-recovery—all zero-license-fee tools that teams can pair with predictable cloud object storage such as Wasabi ($7.99/TB/month). High-activity examples include Vitess (vitessio/vitess, Apache-2.0, 21,463 stars, pushed 2026-12-24) for horizontal MySQL clustering, rqlite (rqlite/rqlite, MIT, 18,034 stars, pushed 2026-12-25) for fault-tolerant SQLite, Litestream (benbjohnson/litestream, Apache-2.0, 14,863 stars, pushed 2026-12-23) for streaming SQLite replication, CloudNativePG (cloudnative-pg/cloudnative-pg, Apache-2.0, 9,774 stars, pushed 2026-12-25) for Kubernetes PostgreSQL, postgresus (RostislavDugin/postgresus, Apache-2.0, 9,512 stars, pushed 2026-12-24) for PostgreSQL PITR with restore verification, Barman (EnterpriseDB/barman, GPL-3.0, 3,292 stars, pushed 2026-12-14), mydumper (mydumper/mydumper, GPL-3.0, 3,264 stars, pushed 2026-12-22), gobackup (gobackup/gobackup, MIT, 3,100 stars, pushed 2026-12-08), and Percona Backup for MongoDB (percona/percona-backup-mongodb, Apache-2.0, 344 stars, pushed 2026-12-23). Avoid deploying archived LiteFS (superfly/litefs, Apache-2.0, 4,925 stars, pushed 2026-10-30, [ARCHIVED]) for greenfield projects.",
+        "Pairing these verified OSS database engines with commercial storage produces an objective walk-away benchmark for RFP negotiations. If an enterprise backup quote charges far above the sum of raw object storage plus estimated internal DBA maintenance hours, the vendor must justify that premium through verifiable RTO guarantees, managed 24/7 response SLAs, immutable vault isolation, automated restore verification, or reduced compliance audit effort. Note that commercial pricing references cannot substitute for cyber-insurance underwriting reviews, HIPAA/SOC2/GDPR certification, or binding contractual SLAs.",
+        "Procurement teams building internal board spreadsheets can also export the full verified catalog directly through CopyLoon's $12 one-time Pro Excel workbook, which organizes 5 structured sheets: Inputs, Model, Categories, OpenSource, and Catalog. Vendors publishing verified transparent pricing pages or wishing to highlight updated rate cards in the directory may submit a $29 one-time vendor featured listing (48-hour review, verified badge, and dofollow link). Regardless of which commercial, hybrid, or open-source path wins the RFP, close every contract review with written confirmation across the eight verification gates below."
+      ],
+      "bullets": [
+        "Verify billing unit exactness: Confirm whether list rates apply per database, per server, per CPU socket, per host RAM/storage GB, or per automated job—and document overage rates in writing.",
+        "Confirm annual renewal escalation caps: Promotional first-year rates across backup tools can reset sharply at renewal; lock multi-year uplift limits before migration.",
+        "Audit egress and failback charges: Distinguish steady-state replication ingress from restore-drill egress and post-outage failback transfer.",
+        "Validate minimum storage duration policies: Short-lived daily dumps on object storage with minimum retention windows create phantom billed terabytes.",
+        "Separate SLA response time from recovery completion time: A 15-minute support ticket acknowledgment is not a 15-minute database RTO guarantee.",
+        "Require automated restore verification: Backups that have never been mounted, decrypted, and queried inside an isolated test environment do not protect against silent corruption.",
+        "Check exit portability: Confirm whether snapshots export to open formats (plain SQL, pg_dump, tar, S3-compatible blobs) or remain trapped in proprietary vendor vaults after cancellation.",
+        "Review archive status of OSS dependencies: Confirm upstream commit freshness before embedding any open-source replication layer (flagging archived superfly/litefs explicitly)."
+      ],
+      "table": {
+        "headers": [
+          "RFP Verification Gate",
+          "What to Request in Writing",
+          "Common Pricing Surprise",
+          "Recommended Benchmark / Reference",
+          "Sign-Off Owner"
+        ],
+        "rows": [
+          ["1. Unit & Tier Cap", "Exact count of DBs, jobs, VMs, or TB covered per tier", "Per-job caps forcing jump to 5x higher tier mid-year", "Ottomatik flat tiers vs SQLBackupAndFTP per-DB pack", "IT Procurement"],
+          ["2. Storage & Retention", "Bundled storage TB, compression rules, min storage duration", "Deleting daily dumps early still bills full min window", "Wasabi $7.99/TB/mo standalone object target", "Storage / FinOps"],
+          ["3. Egress & Failback", "Per-GB outbound fee table for drills, restores, failback", "Zero ingress masking costly emergency failback bills", "Confirm explicit $0 separate egress or cap in MSA", "FinOps / Cloud Ops"],
+          ["4. Standby Compute", "Guaranteed target vCPU/RAM availability during region outage", "Shared burst pools unavailable during major cloud event", "Separate cold, pilot-light, warm, and hot line items", "Infrastructure Lead"],
+          ["5. Failover Rehearsal", "Included live DR tests/year, sandbox hours, vendor support", "Extra rehearsal hours billed at unbudgeted burst rates", "Minimum 1-2 documented full restore drills annually", "DBA / Site Reliability"],
+          ["6. Immutability & Access", "Object Lock support, MFA delete protection, separate credentials", "Compromised production IAM deleting primary and backups", "Verify independent backup account and retention lock", "Security / Compliance"],
+          ["7. Format Portability", "Export procedure and decryption key custody on exit", "Proprietary vault format requiring license to restore old data", "Test plain export or clean-SPDX OSS restore path", "Database Architect"],
+          ["8. Legal & SLA Scope", "Exact credit remedies, exclusions, and compliance addenda", "Assuming pricing sheet implies HIPAA/SOC2/insurance pass", "Legal counsel review; no SLA implied by list price", "Legal / Risk"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do 25 of 26 disaster recovery platforms in CopyLoon require custom quotes instead of posting USD rate cards?",
+      "a": "Disaster recovery spend scales across multiple customer-specific dimensions rather than a single seat count: protected VM and database count, continuous journal write rate (RPO), target standby compute capacity (RTO), cross-region bandwidth, compliance vaulting, and annual failover-test hours. Hyperscalers, replication vendors, and managed DRaaS providers therefore rely on custom quotes or multi-variable consumption calculators rather than flat published monthly rates."
+    },
+    {
+      "q": "How should buyers interpret SQLBackupAndFTP's $20 Professional listing versus its perpetual license tiers?",
+      "a": "In CopyLoon's December 25, 2026 verified snapshot, SQLBackupAndFTP exposes a free tier, a Professional 1-database subscription listed at $20, a 5-license pack starting from $100, and optional perpetual tiers at Lite $28, Standard $48, and Pro $68. Because renewal cadence, server-versus-database counting, and major-version upgrade maintenance vary between subscription and perpetual purchases, buyers must verify the exact billing period and maintenance policy directly at sqlbackupandftp.com/pricing before budgeting multi-year fleet renewals."
+    },
+    {
+      "q": "When does Ottomatik's flat-tier pricing beat linear per-database backup licensing?",
+      "a": "Ottomatik charges $14 per month for Lite (3 automated backup jobs), $79 per month for Professional, and $199 per month for Agency (up to 250 backup assets). For a single database, a free tier or $14 Lite plan stays inexpensive. Once a team runs more than roughly 4 to 10 databases, flat job/asset tiers generally undercut linear $20-per-database monthly scaling—provided Ottomatik's tier job limits, database engines, and backup frequency rules cover every production workload."
+    },
+    {
+      "q": "Why is Wasabi ($7.99/TB/mo) cheaper than bundled backup storage add-ons, and what is the catch?",
+      "a": "Wasabi operates dedicated S3-compatible object storage starting at $7.99/TB/month with zero separate egress fee. By comparison, SimpleBackups' bundled storage add-ons equal $0.20/GB/month (+50 GB for $10/month, or $200 per decimal TB) and $0.10/GB/month (+250 GB DB storage for $25/month, or $100 per decimal TB). The trade-off is setup complexity and policy awareness: teams using Wasabi must configure their own bucket policies, credentials, and backup tool integration, and must check Wasabi's minimum storage duration policy so short-lived daily dumps do not trigger unexpected early-deletion charges."
+    },
+    {
+      "q": "Can Comet Backup replace a dedicated database backup tool when managing both servers and databases?",
+      "a": "Comet Backup starts at $49 per month for the cloud console plus from $2 per endpoint per month, with promotional storage lock-in listed at $6.99/TB/month (or self-hosted from $99/month). For MSPs or IT teams protecting mixed fleets of physical servers, virtual machines, files, and supported databases inside one console, Comet Backup provides transparent server-plus-storage pricing. Teams needing specialized PostgreSQL PITR, MongoDB sharded backups, or MySQL hot physical backups may still pair Comet or dedicated OSS tools like Barman, postgresus, or Percona Backup for MongoDB."
+    },
+    {
+      "q": "How do RPO and RTO change a DRaaS quote even when total database size stays identical?",
+      "a": "Lowering RPO from 24 hours to seconds increases continuous replication software licensing, daily journal or WAL storage retention, and cross-region network bandwidth. Lowering RTO from multi-hour cold restore to minutes moves the secondary site from powered-off storage to warm standby or hot active-active compute running 730 hours per month. Two 5 TB databases can therefore receive vastly different DRaaS quotes depending purely on RPO/RTO targets and transaction write churn."
+    },
+    {
+      "q": "Why are pgBackRest, WAL-G, Percona XtraBackup, clickhouse-backup, and Clonezilla in the quote tier instead of the 20 verified OSS repositories?",
+      "a": "CopyLoon's December 25, 2026 audit counts only the 20 GitHub repositories whose clean-SPDX license, star count, push date, and archive flag are verified in the active OSS dataset (totaling 316,808 stars). Those five well-known open-source-origin projects remain visible inside the catalog directory under quote status pending clean-SPDX verification so the headline OSS totals remain strictly reproducible and conservative."
+    },
+    {
+      "q": "What hidden costs appear during disaster recovery failover tests and real failback?",
+      "a": "Typical hidden lines include hourly burst compute fees when booting production-sized VMs during rehearsals, vendor professional services charges for running more than 1 or 2 annual tests, outbound network egress when copying gigabytes or terabytes back to the primary site during failback, temporary public IP and load-balancer allocations, and minimum storage duration charges when retiring temporary recovery snapshots."
+    },
+    {
+      "q": "Are archived repositories like superfly/litefs safe to choose for a new database backup architecture?",
+      "a": "No new production deployment should depend on an archived repository without an internal fork-maintenance budget. In CopyLoon's verified OSS audit, superfly/litefs (Apache-2.0, 4,925 stars) was last pushed on 2026-10-30 and is flagged [ARCHIVED]. Teams building SQLite backup or replication workflows should evaluate actively maintained alternatives such as Litestream (benbjohnson/litestream, Apache-2.0, 14,863 stars, pushed 2026-12-23) for streaming backups or rqlite (rqlite/rqlite, MIT, 18,034 stars, pushed 2026-12-25) for Raft-replicated fault-tolerant SQLite."
+    },
+    {
+      "q": "Does published backup pricing or an ISO/SOC2 mention guarantee ransomware recovery or cyber-insurance approval?",
+      "a": "No. This guide is an informational software pricing reference only. Published rate cards and catalog listings do not constitute cyber-insurance underwriting approval, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. Organizations must confirm immutability controls, isolated credential custody, recovery drill results, and legally binding SLA terms directly with vendors, qualified auditors, and cyber-insurance brokers."
+    }
+  ],
+  "sources": [
+    { "label": "SQLBackupAndFTP Official Pricing", "url": "https://sqlbackupandftp.com/pricing" },
+    { "label": "Ottomatik Official Pricing", "url": "https://ottomatik.io/pricing" },
+    { "label": "SimpleBackups Official Pricing", "url": "https://simplebackups.com/pricing" },
+    { "label": "Wasabi Hot Cloud Storage Pricing", "url": "https://wasabi.com/pricing" },
+    { "label": "Comet Backup Official Pricing", "url": "https://cometbackup.com/pricing" },
+    { "label": "IDrive Official Pricing", "url": "https://www.idrive.com/pricing" },
+    { "label": "AWS Elastic Disaster Recovery", "url": "https://aws.amazon.com/disaster-recovery/" },
+    { "label": "Azure Site Recovery", "url": "https://azure.microsoft.com/en-us/products/site-recovery" },
+    { "label": "IBM Cloud Disaster Recovery", "url": "https://www.ibm.com/cloud" },
+    { "label": "Zerto Disaster Recovery", "url": "https://www.zerto.com" },
+    { "label": "VMware Live Recovery", "url": "https://www.vmware.com" },
+    { "label": "11:11 Systems DRaaS", "url": "https://1111systems.com" },
+    { "label": "Elastio Cyber Resilience", "url": "https://www.elastio.com" },
+    { "label": "Pure Storage", "url": "https://www.purestorage.com" },
+    { "label": "Redgate SQL Backup", "url": "https://www.red-gate.com" },
+    { "label": "Quest LiteSpeed for SQL Server", "url": "https://www.quest.com/products/litespeed-for-sql-server/" },
+    { "label": "Neon", "url": "https://neon.tech" },
+    { "label": "Supabase", "url": "https://supabase.com" },
+    { "label": "MongoDB Atlas Backup", "url": "https://www.mongodb.com" },
+    { "label": "CockroachDB", "url": "https://www.cockroachlabs.com" },
+    { "label": "FOG Project GitHub Repository", "url": "https://github.com/FOGProject/fogproject" },
+    { "label": "CloudNativePG GitHub Repository", "url": "https://github.com/cloudnative-pg/cloudnative-pg" },
+    { "label": "Litestream GitHub Repository", "url": "https://github.com/benbjohnson/litestream" },
+    { "label": "postgresus GitHub Repository", "url": "https://github.com/RostislavDugin/postgresus" }
+  ]
+}

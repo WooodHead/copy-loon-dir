@@ -1,0 +1,949 @@
+{
+  "slug": "endpoint-and-server-backup-pricing-2026",
+  "title": "2026 Endpoint, Server & Cloud Storage Backup Pricing Guide",
+  "subtitle": "How to compare per-device unlimited workstations, pooled capacity plans, MSP consoles, and object storage targets across 1 to 500 devices and 1 to 100 TB without falling for renewal traps.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. Confirm retention caps, egress fees, and contracts directly with vendors.",
+  "sections": [
+    {
+      "heading": "1. 2026 Market Overview and Verified Rate-Card Structure",
+      "paragraphs": [
+        "Backup pricing looks deceptively simple when every vendor puts one headline figure at the top of a pricing page. In practice, buyers choosing endpoint, server, and cloud storage protection run into four different billing structures that behave completely differently as headcount and data volume grow. A plan that looks cheap for one laptop can cost thousands of dollars more than a competing architecture once a team reaches 50 workstations or 100 terabytes.",
+        "Across CopyLoon's 169 tracked backup and recovery platforms verified on December 25, 2026, only 13 vendors publish commercial USD rate cards directly on public pages, alongside 2 freemium platforms, 20 clean-SPDX open-source repositories totaling 316,808 GitHub stars, and 134 quote-only enterprise products. Inside the endpoint-backup category of 37 platforms and the server-cloud-backup category of 35 platforms, six commercial rate cards establish the public pricing benchmarks that every IT buyer, finance reviewer, and managed service provider can verify without booking a sales call.",
+        "Those six verified benchmarks are Backblaze Computer Backup, IDrive, CrashPlan, Sync.com, Comet Backup, and Wasabi. Rather than treating them as identical products, procurement teams should first classify each vendor by what drives the monthly invoice: the number of protected devices, the number of user seats, the total terabytes stored, or a fixed console fee combined with per-endpoint and per-terabyte charges. That single distinction explains most budget surprises over a three-year renewal cycle.",
+        "Just as important is separating bundled backup software from raw storage targets. Backblaze, IDrive, CrashPlan, Sync.com, and Comet Backup include software workflows or cloud management consoles designed to move files off endpoints or servers on a schedule. Wasabi, by contrast, publishes pay-as-you-go Hot Cloud Storage starting at $7.99 per TB per month with zero separate egress fee. Comparing $7.99 per TB directly against an all-in workstation plan produces a misleading ranking unless you also account for the backup client software, restore automation, and monitoring effort required to operate raw object storage safely.",
+        "This guide models every verified rate card strictly from published December 25, 2026 vendor figures. Whenever a vendor publishes both a promotional introductory rate and a regular list price, or both annual and monthly billing cycles, both figures appear side by side so you can separate year-one discounts from ongoing operating spend. For the 134 quote-only platforms in the broader market, no estimated prices are invented; instead, Section 8 maps key enterprise alternatives and provides concrete vendor request questions.",
+        "Buyers who also need to evaluate SaaS suites such as Microsoft 365, Google Workspace, Salesforce, or WordPress hosting should pair this endpoint and server budget with a separate per-seat and per-site calculation, since endpoint backup agents do not automatically protect cloud-native SaaS records. Keeping workstation, server, object storage, and SaaS line items in separate budget buckets prevents double-paying for overlapping capacity while closing real coverage gaps."
+      ],
+      "bullets": [
+        "Per-endpoint unlimited plans (Backblaze Computer Backup and CrashPlan) tie cost to device count rather than storage volume, making them predictable for media-heavy or unstructured laptop fleets.",
+        "Per-seat collaborative backup plans (Sync.com) charge per user account with meaningful annual billing discounts of 25 percent off the monthly list price, or a 33.3 percent penalty if paid month to month.",
+        "Pooled capacity plans (IDrive) price by storage tier such as 5 TB or 10 TB, lowering unit cost dramatically when many light devices share one capacity bucket, though promotional year-one discounts reset sharply on renewal.",
+        "MSP console plus variable plans (Comet Backup) combine a $49 monthly cloud console base with per-endpoint and per-terabyte charges, creating higher fixed overhead below roughly 11 to 13 devices and major unit savings above that crossover.",
+        "Raw object storage targets (Wasabi) charge strictly per terabyte starting at $7.99 per TB per month with zero separate egress fee, shifting backup scheduling, deduplication, and alerting duties to a separate commercial or open-source client.",
+        "Every figure in this guide excludes applicable taxes, optional professional services, custom compliance add-ons, and physical hardware. Always confirm minimum storage duration rules, device eligibility, and server versus workstation definitions directly on the vendor pricing page before issuing a purchase order."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Category",
+          "Billing Unit",
+          "Published Plan",
+          "Annual Rate (per mo)",
+          "Monthly Rate (per mo)",
+          "Verified Scope & Key Terms"
+        ],
+        "rows": [
+          [
+            "Backblaze Computer Backup",
+            "Endpoint backup",
+            "Per endpoint",
+            "Personal / Business Backup",
+            "$8.25",
+            "$9.00",
+            "$99/yr per computer ($8.25/mo amortized) or $9/mo monthly; unlimited backed-up data per workstation"
+          ],
+          [
+            "IDrive",
+            "Endpoint backup",
+            "Per TB (pooled)",
+            "Personal / Team (5 TB tier)",
+            "$2.40/TB ref",
+            "$2.40/TB ref",
+            "5 TB list $11.99/mo ($2.40/TB/mo; $6.99/mo yr-1 promo); 10 TB $17.99/mo; Business 500 GB $13.99 promo / $19.99 list"
+          ],
+          [
+            "CrashPlan",
+            "Endpoint backup",
+            "Per endpoint",
+            "Professional (Laptops)",
+            "$7.33",
+            "$7.33",
+            "$88/yr ($7.33/mo) or $158 every 2 yrs ($6.58/mo amortized); Server tier listed at $15.75/mo ($189/yr)"
+          ],
+          [
+            "Sync.com",
+            "Endpoint backup",
+            "Per seat",
+            "Teams Standard",
+            "$6.00",
+            "$8.00",
+            "Teams Standard $6/user/mo annual ($8 monthly); Teams+ Unlimited $9/user/mo annual ($12 monthly)"
+          ],
+          [
+            "Comet Backup",
+            "Server & cloud",
+            "Base + endpoint + TB",
+            "Professional Cloud",
+            "$49 base + $2/ep + $6.99/TB",
+            "$49 base + $2/ep + $6.99/TB",
+            "Cloud console from $49/mo plus from $2/endpoint/mo; promotional storage rate $6.99/TB/mo; self-hosted from $99/mo"
+          ],
+          [
+            "Wasabi",
+            "Server & cloud",
+            "Per TB",
+            "Hot Cloud Storage",
+            "$7.99/TB",
+            "$7.99/TB",
+            "Pay-as-you-go object storage starting at $7.99/TB/mo; zero separate egress fee; confirm minimum storage duration policy"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Per-Device and Per-Seat Fleet Scaling From 1 to 500 Devices",
+      "paragraphs": [
+        "When a company expands from a single freelance laptop to a 500-device fleet, linear per-device subscriptions multiply directly with headcount. There is no built-in volume drop in the public list rates for Backblaze Computer Backup, CrashPlan, or Sync.com. That linearity makes budgeting easy for CFOs who want a flat cost per new hire, yet it also produces steep monthly invoices once an organization crosses 25, 50, or 100 endpoints.",
+        "At the solo workstation level, Sync.com Teams Standard billed annually starts at $6.00 per user per month, CrashPlan Professional billed annually sits at $7.33 per user per month (dropping to $6.58 per month when prepaid every two years at $158), and Backblaze Computer Backup annual sits at $8.25 per computer per month ($99 per year). For one laptop, the spread between the cheapest annual per-seat tier and Backblaze annual is just $2.25 per month, or $27 per year—rarely worth compromising on workflow fit or unlimited workstation capacity.",
+        "By 100 devices, that small monthly unit spread turns into serious budget money. One hundred devices on Sync.com Teams Standard annual cost $600.00 per month ($7,200 per year), compared with $733.00 per month ($8,796 per year) on CrashPlan one-year billing, $658.33 per month amortized ($7,900 per year) on CrashPlan two-year billing, and $825.00 per month ($9,900 per year) on Backblaze annual. Meanwhile, 100 devices paid month to month on Sync.com Teams+ Unlimited reach $1,200.00 per month ($14,400 per year)—nearly double the annual Standard rate for the exact same seat count.",
+        "Server workloads require special care when reading per-device rate cards. CrashPlan explicitly distinguishes laptops from servers, publishing its Server tier at $15.75 per server per month billed annually ($189 per year), more than double its $7.33 laptop rate. A fleet mixing 20 laptops and 5 servers on CrashPlan does not cost 25 times $7.33 ($183.25); it costs $146.60 plus $78.75, totaling $225.35 per month. Always verify whether desktop backup subscriptions permit server operating systems, network-attached storage mounts, or virtual machine volumes before comparing headline prices.",
+        "Comet Backup illustrates the opposite scaling curve. Because Comet charges a $49.00 monthly cloud console base plus from $2.00 per endpoint per month before counting storage, its software-only line item looks expensive for 1 device ($51.00 per month) or 5 devices ($59.00 per month). At 10 devices it reaches $69.00 per month, already undercutting CrashPlan laptop annual ($73.30) and Backblaze annual ($82.50) before adding storage. By 500 devices, Comet's software and console fee reaches $1,049.00 per month—saving $2,616.00 to $3,451.00 every single month compared with per-device list rates before terabyte storage charges are added.",
+        "Keep in mind that the software-only column for Comet Backup intentionally excludes storage so you can isolate device-count scaling from terabyte scaling. Sections 3, 4, and 5 put those two cost components back together to show realistic all-in budgets across different data density profiles. Comparing software-only fees against all-in unlimited workstation plans without adding storage would distort the true comparison."
+      ],
+      "bullets": [
+        "Linear per-device pricing keeps small deployments (1 to 10 devices) inexpensive and removes any need to manage a dedicated backup server or storage pool.",
+        "CrashPlan's two-year prepayment ($158 every 2 years) lowers effective monthly spend from $7.33 to $6.58 per laptop, saving $0.75 per device per month, though it commits capital 24 months upfront.",
+        "Backblaze's $9.00 monthly option adds only $0.75 per device per month (+9.1 percent) over the $8.25 amortized annual rate, a far smaller monthly penalty than Sync.com's +33.3 percent monthly surcharge.",
+        "CrashPlan's Server tier ($15.75 per server per month annual) carries a 114.9 percent premium over its Professional laptop tier ($7.33), so mixed laptop-and-server fleets must price each device class separately.",
+        "At 500 devices, the annual difference between Sync.com Teams+ Unlimited monthly ($72,000/yr) and CrashPlan laptop two-year amortized ($39,500/yr) exceeds $32,500 every year."
+      ],
+      "table": {
+        "headers": [
+          "Devices / Seats",
+          "Backblaze Annual ($8.25)",
+          "Backblaze Monthly ($9.00)",
+          "CrashPlan 1-Yr ($7.33)",
+          "CrashPlan 2-Yr ($6.58)",
+          "CrashPlan Server ($15.75)",
+          "Sync Std Annual ($6.00)",
+          "Sync+ Unl Monthly ($12.00)",
+          "Comet Cloud excl. TB ($49 + $2/ep)"
+        ],
+        "rows": [
+          [
+            "1",
+            "$8.25",
+            "$9.00",
+            "$7.33",
+            "$6.58",
+            "$15.75",
+            "$6.00",
+            "$12.00",
+            "$51.00"
+          ],
+          [
+            "5",
+            "$41.25",
+            "$45.00",
+            "$36.65",
+            "$32.92",
+            "$78.75",
+            "$30.00",
+            "$60.00",
+            "$59.00"
+          ],
+          [
+            "10",
+            "$82.50",
+            "$90.00",
+            "$73.30",
+            "$65.83",
+            "$157.50",
+            "$60.00",
+            "$120.00",
+            "$69.00"
+          ],
+          [
+            "25",
+            "$206.25",
+            "$225.00",
+            "$183.25",
+            "$164.58",
+            "$393.75",
+            "$150.00",
+            "$300.00",
+            "$99.00"
+          ],
+          [
+            "50",
+            "$412.50",
+            "$450.00",
+            "$366.50",
+            "$329.17",
+            "$787.50",
+            "$300.00",
+            "$600.00",
+            "$149.00"
+          ],
+          [
+            "100",
+            "$825.00",
+            "$900.00",
+            "$733.00",
+            "$658.33",
+            "$1,575.00",
+            "$600.00",
+            "$1,200.00",
+            "$249.00"
+          ],
+          [
+            "500",
+            "$4,125.00",
+            "$4,500.00",
+            "$3,665.00",
+            "$3,291.67",
+            "$7,875.00",
+            "$3,000.00",
+            "$6,000.00",
+            "$1,049.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Pooled Capacity and Raw Object Target Scaling From 1 to 100 TB",
+      "paragraphs": [
+        "Storage-billed pricing flips the cost equation completely. Organizations with modest headcount but heavy files—such as video editors, architectural practices, research labs, or server archive teams—often discover that device count is irrelevant compared with raw terabytes stored. Three of the six verified rate cards expose explicit per-terabyte math: IDrive, Comet Backup's promotional storage add-on, and Wasabi Hot Cloud Storage.",
+        "IDrive publishes stepped pooled capacity tiers rather than infinitely elastic per-gigabyte billing. Its verified 5 TB Personal/Team list tier costs $11.99 per month, which normalizes to $2.40 per TB per month (the reference unit rate shown in CopyLoon's catalog). Its verified 10 TB tier is listed at $17.99 per month, cutting the effective unit cost to $1.80 per TB per month—a 25.0 percent unit discount compared with 5 TB list pricing. Buyers should be careful not to extrapolate IDrive's linear $2.40 reference blindly to 50 TB or 100 TB without checking the live IDrive plan menu, because published stepped tiers carry specific caps, device limits, and renewal rules that can differ sharply from personal tiers. For example, IDrive's verified Business 500 GB tier lists at $19.99 per month ($13.99 promotional), which works out to $39.98 per TB per month at list—over 16 times the normalized 5 TB Personal/Team rate.",
+        "Wasabi Hot Cloud Storage uses clean pay-as-you-go object storage pricing starting at $7.99 per TB per month, with zero separate egress fee. At 1 TB, Wasabi costs $7.99 per month; at 10 TB, $79.90; at 50 TB, $399.50; and at 100 TB, $799.00. Because Wasabi explicitly eliminates separate egress fees, teams that anticipate frequent full-image restores, routine recovery drills, or migrating archives to a new platform avoid the unpredictable download surcharges that often derail hyperscaler object storage budgets. However, buyers must verify Wasabi's minimum storage duration policy before storing fast-churning snapshots or temporary staging data, since deleting objects early can trigger billing for the remaining minimum period.",
+        "Comet Backup lists promotional storage pricing at $6.99 per TB per month alongside its cloud console base fee ($49 per month) and per-endpoint charges (from $2 per endpoint per month). On pure storage alone, $6.99 per TB saves exactly $1.00 per TB per month compared with Wasabi's $7.99 rate. That $1.00 spread matters once storage crosses 49 TB: at 50 TB, Comet's $49 console base plus $349.50 in promotional storage ($398.50) edges out standalone Wasabi storage ($399.50) before counting endpoints, and at 100 TB the storage-only savings reach $100.00 per month—partially offsetting endpoint fees. Still, confirm with Comet Backup whether the $6.99 rate requires a promotional commitment period or specific billing terms.",
+        "For workloads that sit below 10 TB and need simple client software with minimal setup, IDrive's published 5 TB ($11.99/mo list) and 10 TB ($17.99/mo list) tiers remain far less expensive on raw capacity than either Wasabi or Comet promotional storage. Conversely, once IT teams need S3-compatible object targets for virtual machines, database dumps, Kubernetes repositories, or immutable backup workflows managed through open-source tools like Restic, Kopia, or Rclone, Wasabi's predictable pay-as-you-go billing becomes the standard yardstick.",
+        "When reading the table below, pay close attention to the difference between verified published plan prices and linear reference calculations. Only IDrive's 5 TB ($11.99/mo) and 10 TB ($17.99/mo) tiers are verified flat plan prices; every other row in the IDrive reference column multiplies TB by $2.40 solely as a normalized catalog benchmark. Confirm exact tier pricing for 20 TB, 40 TB, 50 TB, and 100 TB directly with IDrive before committing to a multi-year budget."
+      ],
+      "bullets": [
+        "IDrive 5 TB list ($11.99/mo) works out to $2.40/TB/mo; stepping up to the verified 10 TB tier ($17.99/mo) drops effective unit cost to $1.80/TB/mo.",
+        "IDrive Business 500 GB ($19.99/mo list, $13.99/mo promo) equals $39.98/TB/mo at list, proving why business-tier entitlements must never be modeled using Personal/Team per-TB averages.",
+        "Wasabi scales strictly linearly at $7.99/TB/mo across 1 to 100 TB with zero separate egress fee, making restore-heavy budgets predictable.",
+        "Comet Backup's $6.99/TB/mo promotional storage saves $1.00/TB/mo versus Wasabi, totaling $50/mo saved at 50 TB and $100/mo saved at 100 TB.",
+        "At 100 TB, raw Wasabi storage costs $799.00/mo ($9,588/yr), versus $699.00/mo ($8,388/yr) for Comet promotional storage alone (excluding Comet's $49 base and endpoint fees)."
+      ],
+      "table": {
+        "headers": [
+          "Capacity (TB)",
+          "IDrive Linear Ref ($2.40/TB)",
+          "IDrive Verified Tier Note",
+          "Wasabi Hot Cloud ($7.99/TB)",
+          "Comet Storage Only ($6.99/TB)",
+          "Comet Base + Storage ($49 + $6.99/TB)"
+        ],
+        "rows": [
+          [
+            "1 TB",
+            "$2.40",
+            "Use 5 TB list tier ($11.99/mo)",
+            "$7.99",
+            "$6.99",
+            "$55.99"
+          ],
+          [
+            "2 TB",
+            "$4.80",
+            "Use 5 TB list tier ($11.99/mo)",
+            "$15.98",
+            "$13.98",
+            "$62.98"
+          ],
+          [
+            "5 TB",
+            "$12.00",
+            "Verified 5 TB list: $11.99/mo",
+            "$39.95",
+            "$34.95",
+            "$83.95"
+          ],
+          [
+            "10 TB",
+            "$24.00",
+            "Verified 10 TB list: $17.99/mo",
+            "$79.90",
+            "$69.90",
+            "$118.90"
+          ],
+          [
+            "20 TB",
+            "$48.00",
+            "Confirm live tier quote with vendor",
+            "$159.80",
+            "$139.80",
+            "$188.80"
+          ],
+          [
+            "40 TB",
+            "$96.00",
+            "Confirm live tier quote with vendor",
+            "$319.60",
+            "$279.60",
+            "$328.60"
+          ],
+          [
+            "50 TB",
+            "$120.00",
+            "Confirm live tier quote with vendor",
+            "$399.50",
+            "$349.50",
+            "$398.50"
+          ],
+          [
+            "100 TB",
+            "$240.00",
+            "Confirm live tier quote with vendor",
+            "$799.00",
+            "$699.00",
+            "$748.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Combined Total-Cost Scenarios Across Real Fleet Profiles",
+      "paragraphs": [
+        "Real IT environments never scale only devices or only terabytes. A solo photographer carries one workstation with 1 TB of RAW files. A seed-stage startup has 10 laptops generating 3 TB total. A growth-stage managed service provider manages 150 client endpoints consuming 40 TB across shared archives, and a large MSP reaches 500 endpoints and 100 TB. Evaluating both dimensions simultaneously reveals dramatic rank reversals that single-metric comparisons miss.",
+        "In small deployments up to 10 devices and 3 TB, pure per-endpoint and per-seat products win decisively on simplicity and monthly spend. A solo workstation costs $6.00 per month on Sync.com Teams Standard annual, $7.33 on CrashPlan laptop annual, or $8.25 on Backblaze annual—far below Comet Backup cloud ($57.99 per month with 1 TB of promotional storage) because the $49 console base consumes 84.5 percent of the bill. Even for a 5-device tiny studio with 2 TB, Backblaze ($41.25) and CrashPlan ($36.65) cost roughly half of Comet Cloud ($72.98).",
+        "The startup benchmark at 10 devices and 3 TB marks the inflection threshold. Backblaze annual ($82.50/mo) and Comet Cloud with promotional storage ($89.97/mo) sit within $7.47 of each other, while CrashPlan ($73.30) and Sync.com Teams Standard ($60.00) still lead among bundled plans. By the core SMB profile of 25 devices and 5 TB, however, the ranking completely flips: Comet Cloud drops to $133.95/mo (or $138.95/mo paired with Wasabi storage), beating Sync.com Teams Standard ($150.00), CrashPlan ($183.25), and Backblaze ($206.25). That is a $72.30 monthly saving ($867.60 per year) relative to Backblaze at just 25 endpoints.",
+        "As fleets expand further into agency and MSP territory, the gap widens rapidly. At 50 devices and 10 TB, Comet Cloud ($218.90/mo) cuts spend by 46.9 percent relative to Backblaze ($412.50/mo) and 40.3 percent relative to CrashPlan ($366.50/mo). At 150 devices and 40 TB, Comet Cloud ($628.60/mo) saves $608.90 every month ($7,306.80/yr) compared with Backblaze ($1,237.50/mo). And at 500 devices and 100 TB, Comet Cloud ($1,748.00/mo) beats Backblaze ($4,125.00/mo) by $2,377.00 per month—$28,524.00 per year—while maintaining multi-tenant MSP console control.",
+        "Two caveats keep these comparisons honest. First, Wasabi standalone storage ($7.99/TB) and IDrive linear reference ($2.40/TB) appear in the table to show storage-only cost anchors, not drop-in equivalents to an unlimited workstation fleet tool with zero ops overhead. Pairing Wasabi with free open-source backup clients like Restic, Kopia, or Borgmatic achieves $0 in software license spend, yet IT staff still absorb deployment, key management, scheduling, and restore-test labor. Second, Backblaze Computer Backup allows unlimited backed-up data per workstation, so if one media artist holds 20 TB on a single attached workstation drive (within vendor terms), Backblaze at $8.25/mo vastly beats paying $159.80/mo for 20 TB on Wasabi or $139.80/mo on Comet storage.",
+        "That means every buyer should calculate both endpoints per TB and TB per endpoint before picking a pricing model. High-device, low-data fleets (offices, clinics, accounting firms, schools) gravitate toward pooled storage or base-plus-endpoint MSP consoles. Low-device, extreme-data workstations (video studios, CAD operators) get strong value from unlimited per-computer plans where storage is effectively bundled into a flat annual fee."
+      ],
+      "bullets": [
+        "Below 10 devices, Backblaze ($8.25), CrashPlan ($7.33), and Sync.com Teams Standard ($6.00) avoid fixed console fees and deliver the lowest managed total cost.",
+        "At 25 devices and 5 TB (core SMB benchmark), Comet Cloud ($133.95/mo with $6.99/TB storage) undercuts Backblaze ($206.25), CrashPlan ($183.25), and Sync.com ($150.00).",
+        "At 500 devices and 100 TB, the annual gap between Comet Cloud ($20,976/yr) and Backblaze ($49,500/yr) reaches $28,524/yr—enough to fund dedicated storage engineering or offsite copies.",
+        "Raw Wasabi storage at 5 TB costs $39.95/mo ($479.40/yr), leaving $94/mo of headroom below Comet Cloud ($133.95/mo) to judge whether self-managed open-source tooling saves net labor cost.",
+        "Always double-check whether your workload is workstation-heavy or server-heavy: external-drive policies, mapped network share exclusions, and OS licensing differ sharply across vendors."
+      ],
+      "table": {
+        "headers": [
+          "Scenario (Devices · TB)",
+          "Backblaze Ann ($8.25/ep)",
+          "CrashPlan Ann ($7.33/ep)",
+          "Sync Std Ann ($6.00/seat)",
+          "Comet + $6.99/TB",
+          "Comet + Wasabi ($7.99/TB)",
+          "IDrive Ref ($2.40/TB)",
+          "Wasabi Raw Target ($7.99/TB)"
+        ],
+        "rows": [
+          [
+            "Solo (1 dev · 1 TB)",
+            "$8.25",
+            "$7.33",
+            "$6.00",
+            "$57.99",
+            "$58.99",
+            "$2.40",
+            "$7.99"
+          ],
+          [
+            "Tiny studio (5 dev · 2 TB)",
+            "$41.25",
+            "$36.65",
+            "$30.00",
+            "$72.98",
+            "$74.98",
+            "$4.80",
+            "$15.98"
+          ],
+          [
+            "Startup (10 dev · 3 TB)",
+            "$82.50",
+            "$73.30",
+            "$60.00",
+            "$89.97",
+            "$92.97",
+            "$7.20",
+            "$23.97"
+          ],
+          [
+            "Core SMB (25 dev · 5 TB)",
+            "$206.25",
+            "$183.25",
+            "$150.00",
+            "$133.95",
+            "$138.95",
+            "$12.00",
+            "$39.95"
+          ],
+          [
+            "Agency (50 dev · 10 TB)",
+            "$412.50",
+            "$366.50",
+            "$300.00",
+            "$218.90",
+            "$228.90",
+            "$24.00",
+            "$79.90"
+          ],
+          [
+            "Starter MSP (40 dev · 12 TB)",
+            "$330.00",
+            "$293.20",
+            "$240.00",
+            "$212.88",
+            "$224.88",
+            "$28.80",
+            "$95.88"
+          ],
+          [
+            "Growth MSP (150 dev · 40 TB)",
+            "$1,237.50",
+            "$1,099.50",
+            "$900.00",
+            "$628.60",
+            "$668.60",
+            "$96.00",
+            "$319.60"
+          ],
+          [
+            "Large MSP (500 dev · 100 TB)",
+            "$4,125.00",
+            "$3,665.00",
+            "$3,000.00",
+            "$1,748.00",
+            "$1,848.00",
+            "$240.00",
+            "$799.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. MSP Console Economics: Finding Exact Break-Even and Margin Points",
+      "paragraphs": [
+        "Managed service providers evaluate backup platforms differently from single-company IT teams. Every dollar of unit software and storage cost erodes gross margin on recurring client contracts. To model realistic MSP fleet density, assume an average of 0.2 TB (200 GB) of deduplicated cloud backup data per managed endpoint. Under that density assumption, each additional endpoint added to Comet Backup Professional Cloud carries a marginal monthly cost of $3.40 using Comet's promotional storage ($2.00 endpoint + $1.398 storage) or $3.60 using Wasabi ($2.00 endpoint + $1.598 storage).",
+        "Solving for exact break-even against pure per-device competitors reveals clear adoption thresholds. Against Backblaze Computer Backup annual ($8.25/device), Comet Cloud + $6.99/TB saves $4.85 per marginal device; dividing the $49 console base by $4.85 yields an exact break-even of 10.1 devices, meaning Comet becomes cheaper starting at 11 endpoints. Against CrashPlan laptop annual ($7.33/device), the marginal saving is $3.93 per device, placing break-even at 12.5 devices (Comet wins at 13 endpoints). Against Sync.com Teams Standard annual ($6.00/seat), Comet wins starting at 19 endpoints. Switching Comet's backend storage to Wasabi ($7.99/TB) shifts break-even only slightly—still winning at 11 devices against Backblaze and 14 devices against CrashPlan.",
+        "What truly excites scaling MSPs is the dramatic fall in blended cost per protected device as the $49 monthly console base spreads across more endpoints. At 10 devices (2 TB), Comet Cloud + $6.99/TB costs $8.30 per device per month—barely different from Backblaze. At 25 devices (5 TB), blended cost drops to $5.36 per device. At 100 devices (20 TB), it reaches $3.89 per device. At 500 devices (100 TB), it approaches its marginal floor at $3.50 per device—leaving ample margin headroom if an MSP resells managed backup at $10 to $20 per endpoint per month.",
+        "Comet Backup also publishes a self-hosted console starting from $99 per month, exactly $50 per month ($600 per year) above the $49 cloud-hosted console starting fee. Self-hosting appeals to MSPs that require direct control over console location, private network routing, or existing server hardware—or teams evaluating whether self-hosted licensing changes endpoint bundling terms. However, buyers must verify directly with Comet Backup what exact per-endpoint fees apply on the self-hosted plan and weigh the $50 base premium against virtual machine hosting, OS patching, certificate renewals, and uptime monitoring labor.",
+        "Storage density sensitivity matters just as much as device count. Suppose your average client consumes 1 TB per endpoint instead of 0.2 TB. At 1 TB per device, Comet's marginal monthly cost jumps to $8.99 per endpoint ($2.00 + $6.99), which is $0.74 MORE expensive than Backblaze's unlimited $8.25 annual rate. In that high-density case, Comet never breaks even against Backblaze regardless of fleet size. This calculation proves why MSPs should segment standard office workstations (low TB, strong Comet margin) from data-heavy media PCs or archive servers (high TB, verify compression, retention limits, or unlimited plans) before quoting fixed per-seat client bundles."
+      ],
+      "bullets": [
+        "At 0.2 TB per device, Comet Cloud's blended cost falls from $8.30/device at 10 endpoints down to $3.50/device at 500 endpoints—a 57.8 percent unit cost reduction driven purely by amortizing the $49 console fee.",
+        "Break-even against Backblaze ($8.25) occurs at 11 devices; against CrashPlan laptop annual ($7.33) at 13 devices; against Sync.com Teams Standard ($6.00) at 19 devices.",
+        "Pairing Comet Cloud ($49 + $2/ep) with Wasabi ($7.99/TB) costs just $0.20 more per endpoint per month than Comet's $6.99/TB promotional storage at 0.2 TB/device, while gaining zero separate egress fees on an independent storage vendor.",
+        "If average storage reaches 1 TB per device, Comet's marginal rate ($8.99/device) exceeds Backblaze unlimited ($8.25/device)—so monitor client TB growth continuously rather than locking fixed client pricing forever.",
+        "Self-hosted Comet starts at $99/mo ($50/mo above Cloud); confirm endpoint/storage differences and internal ops hours before choosing self-hosted over vendor-hosted cloud."
+      ],
+      "table": {
+        "headers": [
+          "Fleet Size (at 0.2 TB/dev)",
+          "Total TB",
+          "Comet + $6.99/TB Total",
+          "Comet Blended $/Device",
+          "Comet + Wasabi Total",
+          "Wasabi Blended $/Device",
+          "Backblaze Ann ($8.25)",
+          "CrashPlan Ann ($7.33)"
+        ],
+        "rows": [
+          [
+            "10 devices",
+            "2.0 TB",
+            "$82.98",
+            "$8.30",
+            "$84.98",
+            "$8.50",
+            "$82.50",
+            "$73.30"
+          ],
+          [
+            "25 devices",
+            "5.0 TB",
+            "$133.95",
+            "$5.36",
+            "$138.95",
+            "$5.56",
+            "$206.25",
+            "$183.25"
+          ],
+          [
+            "40 devices",
+            "8.0 TB",
+            "$184.92",
+            "$4.62",
+            "$192.92",
+            "$4.82",
+            "$330.00",
+            "$293.20"
+          ],
+          [
+            "50 devices",
+            "10.0 TB",
+            "$218.90",
+            "$4.38",
+            "$228.90",
+            "$4.58",
+            "$412.50",
+            "$366.50"
+          ],
+          [
+            "100 devices",
+            "20.0 TB",
+            "$388.80",
+            "$3.89",
+            "$408.80",
+            "$4.09",
+            "$825.00",
+            "$733.00"
+          ],
+          [
+            "150 devices",
+            "30.0 TB",
+            "$558.70",
+            "$3.72",
+            "$588.70",
+            "$3.92",
+            "$1,237.50",
+            "$1,099.50"
+          ],
+          [
+            "250 devices",
+            "50.0 TB",
+            "$898.50",
+            "$3.59",
+            "$948.50",
+            "$3.79",
+            "$2,062.50",
+            "$1,832.50"
+          ],
+          [
+            "500 devices",
+            "100.0 TB",
+            "$1,748.00",
+            "$3.50",
+            "$1,848.00",
+            "$3.70",
+            "$4,125.00",
+            "$3,665.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Annual Prepayment Discounts and Promotional Renewal Traps",
+      "paragraphs": [
+        "First-year promotional pricing is one of the largest sources of unexpected budget variance in backup procurement. IT managers often copy a discounted introductory number into an annual forecast, win finance approval, and then face a 43 to 72 percent invoice spike twelve months later when auto-renewal reverts to regular list price. Modeling both year-one promotional spend and three-year cumulative spend eliminates that surprise before signing.",
+        "IDrive illustrates the steepest verified promotional jump among endpoint and storage rate cards. Its 5 TB Personal/Team plan advertises a year-one promo of $6.99 per month ($83.88 for year one), then renews at the regular list rate of $11.99 per month ($143.88 per year)—a 71.5 percent increase (+$60.00 per year). Across three years, a buyer pays $371.64 rather than the $251.64 implied by tripling the promo price. IDrive's Business 500 GB plan shows the same dynamic: $13.99 per month promo jumping 42.9 percent to $19.99 per month list (+$72.00 per year), totaling $647.64 over three years.",
+        "Billing cycle penalties create a second stealth cost when teams leave accounts on monthly credit-card billing after an initial pilot. Sync.com imposes the sharpest verified monthly surcharge among these six vendors: Teams Standard rises from $6.00 to $8.00 per user per month (+33.3 percent), and Teams+ Unlimited rises from $9.00 to $12.00 per user per month (+33.3 percent). For a 25-seat team over three years, staying on monthly billing adds $1,800.00 in pure surcharge on Teams Standard ($7,200 versus $5,400) and $2,700.00 on Teams+ Unlimited ($10,800 versus $8,100) without adding a single extra feature or byte of capacity.",
+        "By comparison, Backblaze Computer Backup keeps its monthly flexibility surcharge modest. Moving 25 workstations from $99/year ($8.25/mo amortized) to $9.00/mo monthly raises total three-year spend from $7,425.00 to $8,100.00—a $675.00 difference (+9.1 percent). That modest spread makes monthly billing reasonable during mergers, seasonal hiring waves, or short project deployments where seat counts swing frequently.",
+        "CrashPlan rewards multi-year prepayment rather than penalizing month-to-month flexibility. Its verified laptop rate sits at $88/year ($7.33/mo) on annual billing and drops to $158 every two years ($6.58/mo amortized). Over an equivalent three-year run rate for 25 laptops, the two-year amortized rate equals $5,925.00 versus $6,600.00 on annual billing, saving $675.00 (10.2 percent). Before taking any two-year deal, finance teams should weigh cash-flow commitment, employee turnover refund policies, and whether your endpoint fleet could consolidate onto an MSP console before month 24.",
+        "Comet Backup's published $6.99/TB/mo storage rate is explicitly labeled promotional on CopyLoon's verified record. Procurement reviewers should ask Comet Backup in writing how long the promotional storage rate applies, whether existing storage buckets reprice at renewal, and what notice period precedes any rate adjustment. Treating promotional rates as guaranteed forever turns a disciplined three-year budget into a guessing game."
+      ],
+      "bullets": [
+        "IDrive 5 TB jumps +71.5 percent from year-one promo ($6.99/mo) to list ($11.99/mo); IDrive Business 500 GB jumps +42.9 percent ($13.99 to $19.99/mo).",
+        "Sync.com monthly billing carries a +33.3 percent penalty over annual billing on both Teams Standard ($8 vs $6) and Teams+ Unlimited ($12 vs $9).",
+        "Backblaze monthly billing costs +9.1 percent more than annual ($9.00 vs $8.25 amortized)—a small premium for seasonal teams needing seat flexibility.",
+        "CrashPlan two-year prepayment ($158/2 yrs) trims annual spend by 10.2 percent compared with one-year billing ($88/yr), saving $27 per laptop over three normalized years.",
+        "Always build procurement approval sheets around steady-state list renewal rates (Year 2 and Year 3), treating Year 1 discounts strictly as one-time cash bonuses."
+      ],
+      "table": {
+        "headers": [
+          "Plan / Billing Comparison",
+          "Promo or Lower Rate",
+          "Renewal or Higher Rate",
+          "Unit Jump (%)",
+          "3-Yr Total (Lower Path)",
+          "3-Yr Total (Higher Path)",
+          "3-Yr Extra Cost"
+        ],
+        "rows": [
+          [
+            "IDrive 5 TB (1 pool, promo yr-1 vs list)",
+            "$6.99/mo yr-1",
+            "$11.99/mo yr-2+",
+            "+71.5%",
+            "$371.64 (yr1 promo+list)",
+            "$431.64 (all list)",
+            "$60.00 saved yr-1"
+          ],
+          [
+            "IDrive Biz 500 GB (1 pool, promo yr-1 vs list)",
+            "$13.99/mo yr-1",
+            "$19.99/mo yr-2+",
+            "+42.9%",
+            "$647.64 (yr1 promo+list)",
+            "$719.64 (all list)",
+            "$72.00 saved yr-1"
+          ],
+          [
+            "Backblaze (25 dev, annual vs monthly)",
+            "$8.25/mo ($99/yr)",
+            "$9.00/mo",
+            "+9.1%",
+            "$7,425.00",
+            "$8,100.00",
+            "+$675.00 monthly"
+          ],
+          [
+            "CrashPlan Laptop (25 dev, 2-yr vs 1-yr)",
+            "$6.58/mo ($158/2yr)",
+            "$7.33/mo ($88/yr)",
+            "+11.4%",
+            "$5,925.00 (norm 3yr)",
+            "$6,600.00",
+            "+$675.00 annual"
+          ],
+          [
+            "Sync.com Teams Std (25 seats, ann vs mo)",
+            "$6.00/seat/mo",
+            "$8.00/seat/mo",
+            "+33.3%",
+            "$5,400.00",
+            "$7,200.00",
+            "+$1,800.00 monthly"
+          ],
+          [
+            "Sync.com Teams+ Unl (25 seats, ann vs mo)",
+            "$9.00/seat/mo",
+            "$12.00/seat/mo",
+            "+33.3%",
+            "$8,100.00",
+            "$10,800.00",
+            "+$2,700.00 monthly"
+          ],
+          [
+            "Comet Cloud (25 dev, 5 TB, 36 mo)",
+            "$133.95/mo promo TB",
+            "Confirm post-promo TB",
+            "Verify terms",
+            "$4,822.20",
+            "Verify post-promo",
+            "Ask vendor in writing"
+          ],
+          [
+            "Wasabi Hot Cloud (5 TB, 36 mo)",
+            "$39.95/mo ($7.99/TB)",
+            "$39.95/mo list",
+            "0% list jump",
+            "$1,438.20",
+            "$1,438.20",
+            "Check min. duration"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Total-Cost Hidden Factors and Verified Open-Source Pairings",
+      "paragraphs": [
+        "Headline subscription prices never tell the full operational story. Two backup bills with the exact same dollar figure can produce wildly different outcomes when ransomware hits, when an auditor requests retention evidence, or when a finance controller checks why a storage bill stayed flat after deleting half an archive. Before finalizing any endpoint or server contract, score every vendor on five non-price cost factors: software bundling, minimum storage duration policies, egress and restore fees, device-class exclusions, and open-source companion viability.",
+        "First, confirm what happens when you delete or overwrite data. Wasabi explicitly advertises zero separate egress fee starting at $7.99 per TB per month, yet its verified rate card notes an essential caveat: check the minimum storage duration policy directly with the vendor. If your workloads churn snapshots daily, deleted objects that remain billable until a minimum storage window expires can temporarily inflate your effective TB footprint well above current live repository size.",
+        "Second, measure egress and restore workflow friction. A vendor with zero separate egress fee lets teams run periodic full-restore drills without budget pushback. By contrast, when evaluating quote-only hyperscalers or enterprise appliances, always ask for an itemized simulation of restoring 100 percent of your production data within 24 hours—covering outbound bandwidth, API request counts, early-deletion charges, and courier drive fees if applicable.",
+        "Third, evaluate pairing low-cost raw storage targets with clean-SPDX open-source backup clients. Across CopyLoon's 20 verified clean-SPDX repositories (totaling 316,808 GitHub stars as of December 25, 2026), several actively maintained tools eliminate commercial endpoint or server backup license fees entirely. Syncthing (92,102 stars, MPL-2.0) handles peer-to-peer file sync; Rclone (61,937 stars, MIT) handles cloud storage transport; Restic (38,186 stars, BSD-2-Clause), Kopia (15,177 stars, Apache-2.0), and Rustic (3,558 stars, Apache-2.0) deliver deduplicated snapshot repositories; Borgmatic (2,385 stars, GPL-3.0) and Vorta (2,553 stars, GPL-3.0) manage CLI and desktop workflows; and FOG Project (1,731 stars, GPL-3.0) addresses bare-metal imaging.",
+        "Using open-source clients with Wasabi at $7.99/TB/mo turns a 5 TB Core SMB repository into a $39.95/mo external invoice versus $133.95/mo on Comet Cloud or $206.25/mo on Backblaze. That saves $1,128 to $1,996 per year in vendor spend—which only represents a net saving if your team already runs Linux automation, monitors backup logs, rotates encryption keys safely, and tests restores regularly. Remember also that permissive licenses (MIT, BSD-2-Clause, Apache-2.0) impose fewer redistribution obligations for commercial MSP packaging than copyleft licenses (GPL-3.0, MPL-2.0); consult qualified legal counsel before bundling GPL tools into proprietary commercial appliances.",
+        "Finally, separate sync from true immutable backup. Tools such as Syncthing or shared cloud folders excel at keeping files current across laptops, yet syncing a ransomware-encrypted file overwrites healthy copies on every connected peer unless versioned snapshots and offline or immutable retention rules sit behind the folder. Never let a sync subscription replace versioned point-in-time recovery without confirming retention behavior directly with the vendor."
+      ],
+      "bullets": [
+        "Zero software license cost does not mean zero operating cost: budget engineering hours for monitoring failed jobs, certificate expiry, repository integrity checks, and quarterly restore drills.",
+        "Verify minimum storage duration rules on Wasabi and all S3-compatible targets before scheduling short-lived temporary backups that churn rapidly.",
+        "Distinguish permissive SPDX licenses (MIT, BSD-2-Clause, Apache-2.0) from copyleft licenses (GPL-3.0, MPL-2.0) when deploying tools inside managed commercial client environments.",
+        "Keep versioned point-in-time snapshots separate from continuous folder synchronization so deleted or encrypted files cannot erase every copy simultaneously.",
+        "For procurement teams comparing spreadsheets internally, CopyLoon also offers an optional $12 one-time Pro Excel workbook with 5 sheets (Inputs, Model, Categories, OpenSource, Catalog) covering all 169 verified platforms."
+      ],
+      "table": {
+        "headers": [
+          "Tool / Pairing Option",
+          "Type & SPDX License",
+          "Verified Stars (2026-12-25)",
+          "Software Cost",
+          "Latest Push",
+          "Key Role & Procurement Verification"
+        ],
+        "rows": [
+          [
+            "Syncthing (syncthing/syncthing)",
+            "OSS · MPL-2.0",
+            "92,102",
+            "$0 license",
+            "2026-12-23",
+            "Peer-to-peer sync; pair with versioned snapshots for true backup recovery"
+          ],
+          [
+            "Rclone (rclone/rclone)",
+            "OSS · MIT",
+            "61,937",
+            "$0 license",
+            "2026-12-21",
+            "Cloud object transport to targets like Wasabi; add schedule & alert monitoring"
+          ],
+          [
+            "Restic (restic/restic)",
+            "OSS · BSD-2-Clause",
+            "38,186",
+            "$0 license",
+            "2026-12-24",
+            "Encrypted deduplicating backups; verify key escrow and retention pruning jobs"
+          ],
+          [
+            "Kopia (kopia/kopia)",
+            "OSS · Apache-2.0",
+            "15,177",
+            "$0 license",
+            "2026-12-23",
+            "Snapshot repository CLI/GUI; confirm policy checks and target durability"
+          ],
+          [
+            "Rustic (rustic-rs/rustic)",
+            "OSS · Apache-2.0",
+            "3,558",
+            "$0 license",
+            "2026-12-19",
+            "Rust-based Restic-compatible backup tool; validate repository compatibility before cutover"
+          ],
+          [
+            "Vorta (borgbase/vorta)",
+            "OSS · GPL-3.0",
+            "2,553",
+            "$0 license",
+            "2026-11-29",
+            "Desktop GUI client for Borg repositories; review GPL terms if redistributing"
+          ],
+          [
+            "Borgmatic (borgmatic-collective/borgmatic)",
+            "OSS · GPL-3.0",
+            "2,385",
+            "$0 license",
+            "2026-12-24",
+            "Declarative CLI config wrapper; schedule verification & failure notifications"
+          ],
+          [
+            "FOG Project (FOGProject/fogproject)",
+            "OSS · GPL-3.0",
+            "1,731",
+            "$0 license",
+            "2026-12-25",
+            "Bare-metal imaging tool; assess network isolation & server maintenance labor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Quote-Only Enterprise Alternatives and Procurement RFP Checklist",
+      "paragraphs": [
+        "The six public USD rate cards cover the self-serve and SMB market well, yet the majority of enterprise backup platforms sit behind custom sales quotes. Across CopyLoon's endpoint-backup (37 total) and server-cloud-backup (35 total) categories, 58 platforms—26 endpoint tools and 32 server/cloud tools—do not publish uniform commercial USD rates suitable for automated linear modeling. No prices are invented or estimated for these vendors in this guide.",
+        "Why do platforms such as Veeam, Acronis Cyber Protect, Druva, Datto SIRIS, Commvault, Arcserve, and hyperscaler services (AWS Backup, Azure Backup, Google Cloud Backup & DR) keep enterprise quotes gated? Their invoices combine multiple variables: protected workloads or virtual machines, physical sockets, front-end terabytes (source data before compression) versus back-end terabytes (stored compressed data), immutability tiers, local appliance hardware, support SLA hours, and regional data-residency requirements. Two 100-server companies can receive dramatically different quotes depending on deduplication ratios, retention length, and compliance paperwork.",
+        "When issuing an RFP to any quote-only vendor, anchor your negotiation using the verified public rate cards from Sections 2 through 5. Knowing that an SMB fleet of 25 devices and 5 TB has a published baseline of $133.95/mo (Comet Cloud) to $206.25/mo (Backblaze), or that 100 TB of zero-egress object storage lists at $799/mo (Wasabi), prevents paying inflated list quotes for commodity storage layers. Make quote-only vendors itemize software license cost, cloud storage cost, appliance depreciation, egress fees, and support renewals on separate lines.",
+        "Equally vital is clarifying responsibility for regulatory and cyber-insurance requirements. This guide is an informational software pricing reference only—not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. If your buyers require a Business Associate Agreement (BAA), immutable object locking, documented Recovery Time Objectives (RTO), or regional sovereignty clauses, obtain signed vendor contracts and security addenda directly from each shortlisted supplier before purchasing.",
+        "Finally, review vendor exit terms before day one. Ask how long backups remain accessible after cancellation, what format exported archives use, whether bulk restore throttles bandwidth, and how many days of advance notice apply to renewal price increases. A vendor offering a low year-one quote with restrictive export formats or high egress fees can end up far costlier to leave than a slightly pricier clear contract.",
+        "Use Table 8 below as a verified catalog map of major quote-only endpoint and server/cloud alternatives, paired with the exact official website and primary pricing question to include in every written vendor RFP. Combining public rate cards for benchmark tension with disciplined written RFPs produces cleaner approvals and far fewer year-two invoice surprises."
+      ],
+      "bullets": [
+        "Always request quotes on identical assumptions: exact device count (laptops vs servers), front-end TB, retention duration, restore drill frequency, and immutable copy count.",
+        "Require itemized renewal caps in writing (maximum annual percentage increase) and separate introductory promo credits from baseline subscription fees.",
+        "Confirm front-end TB versus back-end TB metering rules: front-end billing can be easier to forecast, while back-end billing rewards strong compression and deduplication.",
+        "Verify cyber-insurance questionnaire terms (MFA, RBAC, immutable storage, offline copies) directly against signed vendor documentation rather than marketing brochures.",
+        "Run a timed, non-destructive sample restore during every pilot—both a single deleted file and a full workstation or server image—before moving past the trial window."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Quote-Only)",
+          "Category",
+          "Official URL",
+          "Primary Pricing Question to Put in RFP"
+        ],
+        "rows": [
+          [
+            "Acronis Cyber Protect",
+            "Endpoint backup",
+            "https://www.acronis.com",
+            "Itemize backup-only vs bundled endpoint security add-ons and per-GB cloud tiers"
+          ],
+          [
+            "Carbonite",
+            "Endpoint backup",
+            "https://www.carbonite.com",
+            "Confirm endpoint vs server tier split, annual renewal rates, and retention caps"
+          ],
+          [
+            "Druva",
+            "Endpoint backup",
+            "https://www.druva.com",
+            "Confirm per-user storage allowance, overage rate per TB, and multi-year commitment terms"
+          ],
+          [
+            "Code42",
+            "Endpoint backup",
+            "https://www.code42.com",
+            "Confirm backup scope vs insider-risk licensing and data export rights at exit"
+          ],
+          [
+            "SpiderOak One",
+            "Endpoint backup",
+            "https://spideroak.com",
+            "Confirm device limits per seat, total pooled GB/TB quota, and enterprise BAA availability"
+          ],
+          [
+            "Tresorit",
+            "Endpoint backup",
+            "https://tresorit.com",
+            "Confirm encrypted storage per seat, team admin features, and sync vs backup versioning"
+          ],
+          [
+            "Veeam",
+            "Server & cloud",
+            "https://www.veeam.com",
+            "Request universal instance/workload count pricing separately from cloud object target storage"
+          ],
+          [
+            "NAKIVO",
+            "Server & cloud",
+            "https://www.nakivo.com",
+            "Compare socket vs workload licensing, renewal increase caps, and self-hosted target costs"
+          ],
+          [
+            "Datto SIRIS",
+            "Server & cloud",
+            "https://www.datto.com",
+            "Separate local appliance hardware fee, cloud retention fee, and minimum contract term"
+          ],
+          [
+            "NinjaOne Backup",
+            "Server & cloud",
+            "https://www.ninjaone.com",
+            "Confirm whether backup requires NinjaOne RMM base seats and per-GB overage pricing"
+          ],
+          [
+            "Unitrends",
+            "Server & cloud",
+            "https://www.unitrends.com",
+            "Itemize appliance lease vs cloud replication tiers and DR test hours included annually"
+          ],
+          [
+            "Commvault",
+            "Server & cloud",
+            "https://www.commvault.com",
+            "Define front-end vs back-end TB metering, immutability add-ons, and support tier fees"
+          ],
+          [
+            "Arcserve",
+            "Server & cloud",
+            "https://www.arcserve.com",
+            "Break down software socket/TB licenses, cloud vault storage, and renewal uplift limits"
+          ],
+          [
+            "AWS Backup",
+            "Server & cloud",
+            "https://aws.amazon.com/backup/",
+            "Estimate vault storage, cross-region copy, warm/cold tier transitions, and restore egress"
+          ],
+          [
+            "Azure Backup",
+            "Server & cloud",
+            "https://azure.microsoft.com/en-us/products/backup",
+            "Separate protected instance fees from LRS/GRS vault storage and outbound restore bandwidth"
+          ],
+          [
+            "Google Cloud Backup & DR",
+            "Server & cloud",
+            "https://cloud.google.com/backup-disaster-recovery",
+            "Confirm management fee per workload, vault storage class pricing, and cross-region egress"
+          ],
+          [
+            "Proxmox Backup Server",
+            "Server & cloud",
+            "https://www.proxmox.com",
+            "Separate free software usage from optional enterprise support subscriptions and storage hardware"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which verified endpoint backup plan is cheapest for a single laptop in 2026?",
+      "a": "Among the six verified USD rate cards, Sync.com Teams Standard billed annually is lowest at $6.00 per user per month ($72 per year), followed by CrashPlan laptop two-year prepayment at $6.58 per month amortized ($158 every two years), CrashPlan annual at $7.33 per month ($88 per year), and Backblaze Computer Backup annual at $8.25 per month ($99 per year). Because the annual gap across all four options is small, select based on whether you need unlimited workstation backup (Backblaze) or team collaboration features (Sync.com) and confirm OS and external-drive policies directly with the vendor."
+    },
+    {
+      "q": "When does Comet Backup beat Backblaze and CrashPlan on monthly cost?",
+      "a": "Assuming an average of 0.2 TB (200 GB) of backup storage per endpoint, Comet Backup Professional Cloud ($49 base plus $2 per endpoint plus $6.99 per TB promotional storage) costs $3.40 per marginal endpoint and breaks even against Backblaze annual ($8.25) at 11 devices, against CrashPlan annual ($7.33) at 13 devices, and against Sync.com Teams Standard annual ($6.00) at 19 devices. If average storage per device rises to 1 TB, Comet's marginal rate jumps to $8.99 per endpoint and never undercuts Backblaze's unlimited $8.25 rate."
+    },
+    {
+      "q": "Why does IDrive look far cheaper per TB than Wasabi, and is it a fair comparison?",
+      "a": "IDrive's normalized $2.40 per TB per month comes from dividing its verified 5 TB Personal/Team list price ($11.99 per month) by 5 TB, and its verified 10 TB tier ($17.99 per month) drops further to $1.80 per TB. That pricing beats Wasabi's $7.99 per TB per month on raw capacity for small to mid-sized pooled backups, yet IDrive is a bundled software tier with plan caps, promotional renewal jumps (such as $6.99 to $11.99 on 5 TB), and far pricier Business tiers ($19.99 list for 500 GB, or $39.98 per TB). Wasabi is S3-compatible object storage with zero separate egress fee built for servers, MSP consoles, and open-source clients like Restic or Kopia."
+    },
+    {
+      "q": "What is the biggest renewal trap across these six verified backup vendors?",
+      "a": "Two traps stand out. First, IDrive's introductory year-one discount jumps sharply at renewal: 5 TB rises 71.5 percent from $6.99 to $11.99 per month, and Business 500 GB rises 42.9 percent from $13.99 to $19.99 per month. Second, monthly billing surcharges erode budgets quietly: Sync.com adds a 33.3 percent monthly penalty over annual rates ($8 versus $6 on Teams Standard, $12 versus $9 on Teams+ Unlimited). Always approve multi-year budgets using regular list renewal pricing."
+    },
+    {
+      "q": "Can I use Backblaze Computer Backup ($8.25/mo) to back up Windows or Linux servers?",
+      "a": "Backblaze's verified rate card of $99 per year ($8.25 per month amortized) or $9 per month applies to Personal / Business Computer Backup per workstation. Server operating systems, virtual machines, and database clusters typically require server-licensed plans or object storage backups—for example, CrashPlan publishes a separate Server tier at $15.75 per server per month billed annually ($189 per year), more than double its laptop rate. Always verify OS eligibility directly with each vendor before deploying."
+    },
+    {
+      "q": "Does Wasabi really have zero hidden costs beyond $7.99 per TB per month?",
+      "a": "Wasabi's published Hot Cloud Storage rate starts at $7.99 per TB per month with zero separate egress fee, eliminating download surcharges during restores. However, Wasabi is raw storage—not a turnkey endpoint agent—so you must budget separately for backup client software or management labor. In addition, check Wasabi's minimum storage duration policy directly on its pricing page before using it for high-churn snapshots that are deleted shortly after creation."
+    },
+    {
+      "q": "How do Comet Backup Cloud ($49/mo) and Self-Hosted ($99/mo) compare?",
+      "a": "Comet Backup lists its vendor-hosted Cloud console starting at $49 per month plus from $2 per endpoint per month (and promotional storage at $6.99 per TB per month), while its Self-Hosted console starts from $99 per month—$50 per month ($600 per year) higher in base fee. Self-hosting only makes sense if compliance, network sovereignty, or existing infrastructure outweighs both the extra $50 monthly fee and your internal server maintenance labor. Confirm exact endpoint and storage terms on the self-hosted pricing tier with Comet directly."
+    },
+    {
+      "q": "Are open-source tools like Restic, Kopia, or Syncthing truly free for business backups?",
+      "a": "Their software license cost is $0, verified under clean SPDX licenses such as MIT (Rclone), BSD-2-Clause (Restic), Apache-2.0 (Kopia, Rustic), MPL-2.0 (Syncthing), and GPL-3.0 (Vorta, Borgmatic, FOG Project). However, businesses still pay for cloud target storage (such as Wasabi at $7.99 per TB per month), internal configuration time, key escrow procedures, failure alerting, and regular restore tests. Remember also that Syncthing is peer-to-peer synchronization, not immutable versioned backup by itself."
+    },
+    {
+      "q": "How much should a 500-device MSP budget for endpoint backup software and storage?",
+      "a": "Assuming 100 TB of total stored data (0.2 TB per device), Comet Backup Professional Cloud totals $1,748.00 per month ($20,976 per year) using promotional $6.99 per TB storage, or $1,848.00 per month ($22,176 per year) paired with Wasabi at $7.99 per TB. By comparison, 500 devices at list price cost $3,000.00 per month on Sync.com Teams Standard annual, $3,665.00 on CrashPlan laptop annual, or $4,125.00 on Backblaze annual. Always confirm volume discounts, post-promo storage pricing, and SLA terms in writing at 500-device scale."
+    },
+    {
+      "q": "Can I rely on this pricing guide to satisfy cyber-insurance or HIPAA/SOC2/GDPR audits?",
+      "a": "No. This guide is an informational software pricing reference compiled from public vendor pages verified on December 25, 2026. It is not cyber-insurance underwriting, HIPAA, SOC2, or GDPR compliance certification, and it does not constitute a ransomware recovery SLA guarantee. Request signed contracts, Business Associate Agreements (where applicable), security attestations, retention caps, and egress policies directly from each vendor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Backblaze Cloud Backup Pricing",
+      "url": "https://www.backblaze.com/cloud-backup/pricing"
+    },
+    {
+      "label": "IDrive Pricing",
+      "url": "https://www.idrive.com/pricing"
+    },
+    {
+      "label": "CrashPlan Pricing",
+      "url": "https://www.crashplan.com/pricing/"
+    },
+    {
+      "label": "Sync.com Pricing",
+      "url": "https://www.sync.com/pricing/"
+    },
+    {
+      "label": "Comet Backup Pricing",
+      "url": "https://cometbackup.com/pricing"
+    },
+    {
+      "label": "Wasabi Cloud Storage Pricing",
+      "url": "https://wasabi.com/pricing"
+    },
+    {
+      "label": "Syncthing (GitHub, MPL-2.0)",
+      "url": "https://github.com/syncthing/syncthing"
+    },
+    {
+      "label": "Rclone (GitHub, MIT)",
+      "url": "https://github.com/rclone/rclone"
+    },
+    {
+      "label": "Restic (GitHub, BSD-2-Clause)",
+      "url": "https://github.com/restic/restic"
+    },
+    {
+      "label": "Kopia (GitHub, Apache-2.0)",
+      "url": "https://github.com/kopia/kopia"
+    },
+    {
+      "label": "Rustic (GitHub, Apache-2.0)",
+      "url": "https://github.com/rustic-rs/rustic"
+    },
+    {
+      "label": "Vorta (GitHub, GPL-3.0)",
+      "url": "https://github.com/borgbase/vorta"
+    },
+    {
+      "label": "Borgmatic (GitHub, GPL-3.0)",
+      "url": "https://github.com/borgmatic-collective/borgmatic"
+    },
+    {
+      "label": "FOG Project (GitHub, GPL-3.0)",
+      "url": "https://github.com/FOGProject/fogproject"
+    }
+  ]
+}

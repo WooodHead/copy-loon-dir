@@ -1,0 +1,399 @@
+{
+  "slug": "database-backup-and-draas-recovery-pricing-2026",
+  "title": "数据库备份与灾难恢复（DRaaS）定价核查报告（2026）",
+  "subtitle": "整理已核实的数据库备份工具与对象存储美元报价，完整列出 25 款询价型数据库工具与 26 款灾难恢复产品，并提供不含虚构报价的 DRaaS 询价成本公式与采购核对清单。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "仅供参考的软件定价信息。不构成网络安全保险核保、HIPAA、SOC2、GDPR 合规认证或勒索软件恢复 SLA 保证。请直接向各供应商核实保留上限、传出流量费用及合同条款。",
+  "sections": [
+    {
+      "heading": "1. 市场概览：37 款数据库备份与 26 款灾难恢复产品",
+      "paragraphs": [
+        "在 CopyLoon 2026 年目录数据中，数据库备份与灾难恢复是公开定价比例最低的两个分类。截至 2026 年 12 月 25 日核查日期，CopyLoon 共收录五大分类 169 款备份、恢复与复制产品。其中仅 13 款公布了商业美元价格表，2 款采用含付费方案的免费增值模式，20 款为已核实 SPDX 许可证的 GitHub 开源仓库，其余 134 款均需联系销售获取定制报价。合并计算，只有 35 款产品具备已核实美元价目表或已核实开源许可证，占总数的 20.7%，高达 79.3% 的产品处于询价状态。",
+        "随着保护对象从办公终端升级为核心事务型数据库和整站容灾，价格公开程度进一步下降。在数据库备份分类（共 37 款）中，只有 2 款公布已核实美元价格：采用免费增值模式的 SQLBackupAndFTP，以及采用商业固定档订阅的 Ottomatik。此外有 10 款属于已核实 SPDX 许可证的开源项目，剩下 25 款全部属于询价型产品。在灾难恢复分类（共 26 款）中，没有任何一款商业或云端 DRaaS 供应商公布完整的独立美元价目表，仅 FOG Project 1 款列入已核实开源名单，其余 25 款均需单独询价。",
+        "将这两个分类与终端备份、SaaS 与 M365 备份、服务器与云备份横向比较，可以看出报价方式差异的根本原因。办公电脑和团队办公套件的容量波动相对可控，供应商通常按用户、席位或设备直接标价。数据库与整站容灾的成本却高度依赖事务写入频率、预写日志（WAL）生成量、跨区域网络传输带宽、待命计算资源运行时长以及恢复时间目标（RTO）。这些参数随客户架构剧烈变化，因此云厂商、企业级复制软件商和托管 DRaaS 服务商大多只提供定制报价或按用量估算的计费器。",
+        "本报告严格区分已核实数据与未知厂商报价。所有软件订阅费与存储单价均直接取自 2026 年 12 月 25 日核查的官方定价页面。对于没有公开固定价目表的数据库平台与 DRaaS 服务商，本文逐一列出官方目录信息与合同必查计费项，不编造任何未经核实的厂商报价数字。"
+      ],
+      "bullets": [
+        "CopyLoon 已核实总目录（2026-12-25）：共收录 169 款备份与灾难恢复产品。",
+        "全目录定价模式分布：商业固定公开价 13 款、免费增值公开价 2 款、已核实 SPDX 开源项目 20 款、询价型产品 134 款。",
+        "数据库备份公开情况：2 款有美元公开价（商业 1 款、免费增值 1 款）、10 款为已核实开源项目、25 款需询价（占比 67.6%）。",
+        "灾难恢复公开情况：0 款有商业独立美元公开价、1 款为已核实开源项目（克隆镜像类）、25 款需询价（占比 96.2%）。",
+        "对象存储价格参照：Wasabi Hot Cloud Storage（7.99 美元/TB/月）归入服务器与云备份分类，是数据库异地备份常用的按量计费存储目标。",
+        "核查边界说明：文中美元价格均反映 2026 年 12 月 25 日公开页面标注的目录价或促销价，不含税费、托管实施费与定制企业主协议折扣。"
+      ],
+      "table": {
+        "headers": [
+          "目录分类",
+          "产品总数",
+          "商业公开价（美元）",
+          "免费增值（美元）",
+          "已核实开源项目",
+          "仅询价产品",
+          "询价占比"
+        ],
+        "rows": [
+          ["database-backup（数据库备份）", "37", "1", "1", "10", "25", "67.6%"],
+          ["disaster-recovery（灾难恢复）", "26", "0", "0", "1", "25", "96.2%"],
+          ["endpoint-backup（终端备份）", "37", "4", "0", "7", "26", "70.3%"],
+          ["saas-m365-backup（SaaS 与 M365）", "34", "6", "1", "1", "26", "76.5%"],
+          ["server-cloud-backup（服务器与云）", "35", "2", "0", "1", "32", "91.4%"],
+          ["五大分类合计", "169", "13", "2", "20", "134", "79.3%"]
+        ]
+      }
+    },
+    {
+      "heading": "2. 已核实数据库备份价格表：SQLBackupAndFTP、Ottomatik 与 SimpleBackups",
+      "paragraphs": [
+        "在 CopyLoon 2026 年 12 月 25 日数据库备份分类的 37 款产品中，仅 SQLBackupAndFTP 与 Ottomatik 公布了明确美元价格。第三款相关产品 SimpleBackups 因同时覆盖网站与数据库自动化任务而归类在 SaaS 与 M365 备份分类，但其官方加购项直接针对数据库任务数量与数据库存储空间计费。此外，服务器与云备份分类中的 Comet Backup 与 Wasabi Hot Cloud Storage，也是拆解调度软件与云端存储成本时不可或缺的参考基准。",
+        "SQLBackupAndFTP 面向使用 SQL Server、MySQL、PostgreSQL 等关系型数据库、希望通过图形化调度工具替代自写脚本的团队。其已核实定价页提供免费层级，并列出 Professional 单数据库订阅价格为 20 美元、5 许可组合包起步价 100 美元，同时提供可选的买断制永久授权：Lite 版 28 美元、Standard 版 48 美元、Pro 版 68 美元。由于订阅计费周期、多数据库计数方式以及永久授权后续升级维护费用可能存在差异，采购方在批量部署前务必直接前往厂商官方定价页确认具体条款。",
+        "Ottomatik 采用云端统一调度与固定档位计费，不按单个数据库实例逐一收费。用户将服务器或数据库连接至托管平台后，由其按计划导出备份并上传至指定存储目的地。Ottomatik 公布三档已核实月费：Lite 档 14 美元/月（包含 3 个自动备份任务）、Professional 档 79 美元/月、Agency 档 199 美元/月（最高支持 250 个备份资产）。当团队管理的数据库任务超过少数几个后，固定档位能显著拉低单个任务的平均调度成本，前提是资产上限与支持引擎范围满足实际需求。",
+        "SimpleBackups 则提供模块化加购设计，适合不愿直接跨越到高价整包档位的中小团队。其已核实定价页列出起步 10 美元/月的加购项，可选择增加 5 个备份任务或增加 50 GB 自带 SimpleStorage 存储空间；此外还提供更大的数据库存储加购包，价格为每月加收 25 美元（增加 250 GB）。把这些加购存储单价与独立对象存储横向对比，能直观看到为何在容量超过数百 GB 后将调度软件与存储空间分开采购更划算。"
+      ],
+      "bullets": [
+        "SQLBackupAndFTP（免费增值，数据库备份）：含免费层级；Professional 单数据库订阅标价 20 美元，5 许可包 100 美元起；可选永久授权 Lite 28 美元、Standard 48 美元、Pro 68 美元。",
+        "Ottomatik（商业固定档，数据库备份）：Lite 14 美元/月（3 个自动备份任务），Professional 79 美元/月，Agency 199 美元/月（最多 250 个备份资产）。",
+        "SimpleBackups（商业模块化，归属 SaaS 与 M365 分类）：加购项 10 美元/月起（+5 个任务或 +50 GB 存储），更大数据库存储包 +25 美元/月（+250 GB）。",
+        "Comet Backup（商业混合计费，服务器与云分类参照）：云控制台起步 49 美元/月，另加每个终端 2 美元/月起；锁定促销存储单价 6.99 美元/TB/月（自建控制台 99 美元/月起）。",
+        "Wasabi Hot Cloud Storage（商业按量存储，服务器与云分类参照）：7.99 美元/TB/月起，无独立传出流量费用；用于短期每日轮换快照前需核对最短计费保存期限。",
+        "采购关键区分：备份调度软件通常按任务、数据库实例或终端计费，而云存储目标则按压缩、去重并叠加保留周期后的实际 TB 容量计费。"
+      ],
+      "table": {
+        "headers": [
+          "产品名称（目录标识）",
+          "所属目录分类",
+          "定价模式与计费单位",
+          "已核实起步价格",
+          "其他公开档位与加购项",
+          "存储目标说明"
+        ],
+        "rows": [
+          ["SQLBackupAndFTP（sqlbackupandftp）", "database-backup", "免费增值，按终端/数据库", "免费层；Pro 1 库 20 美元", "5 许可包 100 美元起；买断 Lite 28、Standard 48、Pro 68 美元", "自备目标存储；须核对计费周期与数据库引擎限制"],
+          ["Ottomatik（ottowork）", "database-backup", "商业公开价，固定档位", "Lite 14 美元/月（3 任务）", "Professional 79 美元/月；Agency 199 美元/月（最多 250 资产）", "云端调度工具，需配合目标对象存储使用"],
+          ["SimpleBackups（simplebackups）", "saas-m365-backup", "商业公开价，模块化加购", "10 美元/月加购项", "+5 任务或 +50 GB（10 美元/月）；+250 GB 数据库存储（+25 美元/月）", "可选自带 SimpleStorage 或接入外部对象存储"],
+          ["Comet Backup（cometbackup）", "server-cloud-backup", "商业公开价，基础月费加终端", "49 美元/月 + 2 美元/终端/月", "自建控制台 99 美元/月起；促销存储 6.99 美元/TB/月", "可选促销存储或接入第三方 S3 兼容存储"],
+          ["Wasabi（wasabi-cloud）", "server-cloud-backup", "商业公开价，按 TB 计费", "7.99 美元/TB/月", "按实际保留 TB 线性扩展", "无独立传出流量费；注意核实最短存储期限规则"]
+        ]
+      }
+    },
+    {
+      "heading": "3. 对象存储目标成本分析：Wasabi 与自带加购存储对比",
+      "paragraphs": [
+        "大多数企业的数据库备份账单分为两层：一层是负责定期导出和上传的调度软件，另一层是长期保存全量与增量快照的云端存储。把这两层拆开核算后，不同产品的每 TB 实际单价差距极为悬殊。按十进制 1 TB 等于 1,000 GB 折算，SimpleBackups 的 +50 GB 存储包（10 美元/月）合 0.20 美元/GB/月，即 200.00 美元/TB/月；其更大的 +250 GB 数据库存储包（+25 美元/月）合 0.10 美元/GB/月，即 100.00 美元/TB/月。",
+        "相比之下，Wasabi Hot Cloud Storage 公布的对象存储按量单价起步为 7.99 美元/TB/月，且不单独收取传出流量费。保存 1 TB 数据每月仅 7.99 美元（每年 95.88 美元）；保存 10 TB 每月 79.90 美元（每年 958.80 美元）；保存 100 TB 每月 799.00 美元（每年 9,588.00 美元）。即使考虑到自带小容量存储免去了配置存储桶权限的步骤，每 TB 100.00 美元与 7.99 美元之间依然相差超过 12 倍。容量不足 250 GB 的小型团队可以直接用加购存储图省事，一旦长期保留规模突破 1 TB，将调度工具对接到独立对象存储能立即压低年度开支。",
+        "Comet Backup 展示了一种面向托管服务商（MSP）和多服务器团队的折中组合方案。其云控制台固定起步 49 美元/月，叠加每台终端 2 美元/月起的授权费，配合 6.99 美元/TB/月的促销存储锁定价。虽然 6.99 美元/TB 比 Wasabi 的 7.99 美元低 1 美元，但总账单必须计入平台月租与终端授权费。例如保护 5 台终端并存储 2 TB 时，Comet Backup 合计 72.98 美元/月（每年 875.76 美元），而单纯 2 TB 的 Wasabi 存储为 15.98 美元/月（尚未包含备份软件授权费）。扩大至 50 台终端、25 TB 容量时，Comet Backup 合计 323.75 美元/月（每年 3,885.00 美元），而 25 TB Wasabi 裸存储为 199.75 美元/月（每年 2,397.00 美元）。",
+        "评估对象存储价格时还必须检查最短计费保存期限。Wasabi 免收独立传出流量费，使得每月开展一次整库恢复演练无需担心突如其来的下载账单。但如果团队每天生成大体积全量数据库导出并在数天后立即删除，务必提前核实厂商对最短保存期限的计费规则。提前删除未满最短期限的对象可能导致被删除字节仍持续计费，抵消了压缩保留周期原本能省下的费用。"
+      ],
+      "bullets": [
+        "单位折算（十进制 1 TB = 1,000 GB）：SimpleBackups +50 GB（10 美元/月）折合 200.00 美元/TB/月；+250 GB（25 美元/月）折合 100.00 美元/TB/月。",
+        "Wasabi 线性扩缩：按 7.99 美元/TB/月计算，年化每 TB 95.88 美元，且官方定价页标注无独立传出流量费用。",
+        "Comet Backup 组合规则：6.99 美元/TB/月促销存储须叠加 49 美元/月控制台基价及每终端 2 美元/月起的费用。",
+        "低价容量参照提示：终端分类中的 IDrive 5 TB 个人/团队档目录价 11.99 美元/月（合 2.40 美元/TB/月，首年促销 6.99 美元/月），10 TB 为 17.99 美元/月，但用于服务器数据库导出前须核实接口兼容性与不可变存储要求。",
+        "演练成本可控性：选择无独立传出流量费的对象存储后，定期执行整库拉取与恢复校验的预算更容易提前锁定。",
+        "实际计费容量估算：最终账单容量取决于压缩后全量数据加上每日变更增量，并乘以周备与月备的保留天数及最短计费周期。"
+      ],
+      "table": {
+        "headers": [
+          "保留备份容量",
+          "Wasabi 月费（7.99/TB）",
+          "Wasabi 年费",
+          "Comet 仅促销存储（6.99/TB）",
+          "Comet 含 10 终端月总价",
+          "Comet 含 50 终端月总价"
+        ],
+        "rows": [
+          ["1 TB", "$7.99", "$95.88", "$6.99", "$75.99/月", "$155.99/月"],
+          ["2 TB", "$15.98", "$191.76", "$13.98", "$82.98/月", "$162.98/月"],
+          ["5 TB", "$39.95", "$479.40", "$34.95", "$103.95/月", "$183.95/月"],
+          ["10 TB", "$79.90", "$958.80", "$69.90", "$138.90/月", "$218.90/月"],
+          ["25 TB", "$199.75", "$2,397.00", "$174.75", "$243.75/月", "$323.75/月"],
+          ["50 TB", "$399.50", "$4,794.00", "$349.50", "$418.50/月", "$498.50/月"],
+          ["100 TB", "$799.00", "$9,588.00", "$699.00", "$768.00/月", "$848.00/月"]
+        ]
+      }
+    },
+    {
+      "heading": "4. 授权单位算账：按库订阅、固定档位与买断授权比较",
+      "paragraphs": [
+        "选型阶段只看起步价容易误判真实年费，采购方应结合未来 12 到 24 个月的数据库数量增长来测算。如果只有一个生产数据库，SQLBackupAndFTP 免费层、Professional 单库 20 美元列表价、Ottomatik Lite 14 美元/月（3 个任务）以及 SimpleBackups 10 美元/月加购项之间相差很小。一旦数量上升到 10 个、25 个或 50 个数据库，计费单位就会直接决定软件费用是线性攀升还是封顶持平。",
+        "在 CopyLoon 的已核实记录中，SQLBackupAndFTP 的 Professional 单数据库订阅在月费与年化月费字段均登记为 20 美元，5 许可组合包 100 美元起，同时列出可选买断版 Lite 28 美元、Standard 48 美元、Pro 68 美元。若按每月每库 20 美元做线性测算，5 个数据库为 100 美元/月（1,200 美元/年），10 个数据库为 200 美元/月（2,400 美元/年），25 个数据库为 500 美元/月（6,000 美元/年）。如果改按买断制 Pro 版 68 美元测算，1 库一次性支出 68 美元，5 库 340 美元，10 库 680 美元，25 库 1,700 美元。须再次提醒：实际下单前请直接在厂商官网确认 20 美元订阅的真实扣费周期、5 许可包按服务器还是按数据库计算，以及买断版后续大版本升级是否另行收费。",
+        "Ottomatik 固定档位则呈现出明显的规模效应。Lite 档 14 美元/月覆盖 3 个自动任务，合 4.67 美元/任务/月（年费 168 美元）。Professional 档为 79 美元/月（年费 948 美元）。Agency 档为 199 美元/月（年费 2,388 美元），最高支持 250 个备份资产。如果团队将 Agency 档位用满至 250 个资产，每个资产的月均调度费降至 0.80 美元；即便只用 50 个资产，每资产月费也仅为 3.98 美元。不过在实际套用前，仍需确认各档位的执行频率限制及数据库类型是否均计入单个资产配额。",
+        "将 Wasabi 存储费（7.99 美元/TB/月）叠加到各类场景下方后，可以清晰看到成本重心的转移规律。当数据库数量众多但单个库体积不大时（如 50 个微服务小库合计 2 TB，Wasabi 仅 15.98 美元/月），调度软件的授权方式决定主要支出；相反，当单个分析型数据库备份达到 50 TB 时，仅对象存储就需要 399.50 美元/月，此时存储定价与压缩率远比调度软件月费重要。"
+      ],
+      "bullets": [
+        "SQLBackupAndFTP 计费核实提示：已核实条目记载 Pro 单库 20 美元、5 许可包 100 美元起以及买断 Lite 28 / Standard 48 / Pro 68 美元；请以官网实时结账页显示的续费周期与维护条款为准。",
+        "Ottomatik 单位成本：Lite 满额 3 任务为 4.67 美元/任务/月；Agency 满额 250 资产为 0.80 美元/资产/月。",
+        "成本交叉点经验值：当活跃数据库数量超过 4 至 10 个时，固定档位往往低于按库线性收费。",
+        "存储反超节点：在 25 TB 保留容量下，Wasabi 对象存储月费（199.75 美元）已与 Ottomatik 250 资产 Agency 档月费基本持平。",
+        "综合服务器方案参照：Comet Backup（49 美元/月基价加 2 美元/终端/月起加 6.99 美元/TB/月促销存储）适合同时保护操作系统、虚拟机与数据库的环境。",
+        "未计入的人力投入：商业调度工具仍需内部工程师核查表结构变更、凭据轮换与定期恢复测试。"
+      ],
+      "table": {
+        "headers": [
+          "模拟规模场景",
+          "SQLBackupAndFTP（按每库 20 美元/月估算）",
+          "SQLBackupAndFTP（买断 Pro 68 美元一次性）",
+          "Ottomatik 固定档位",
+          "叠加 Wasabi 存储（7.99/TB/月）",
+          "Ottomatik + Wasabi 月总计"
+        ],
+        "rows": [
+          ["1 库，保留 1 TB", "$20/月（$240/年）", "$68 一次性", "Lite：$14/月", "$7.99/月", "$21.99/月"],
+          ["3 库，保留 2 TB", "$60/月（$720/年）", "$204 一次性", "Lite：$14/月", "$15.98/月", "$29.98/月"],
+          ["5 库，保留 5 TB", "$100/月（$1,200/年）", "$340 一次性", "Pro：$79/月（核实任务上限）", "$39.95/月", "$118.95/月"],
+          ["10 库，保留 10 TB", "$200/月（$2,400/年）", "$680 一次性", "Pro：$79/月（核实任务上限）", "$79.90/月", "$158.90/月"],
+          ["25 库，保留 25 TB", "$500/月（$6,000/年）", "$1,700 一次性", "Agency：$199/月（上限 250）", "$199.75/月", "$398.75/月"],
+          ["50 库，保留 50 TB", "$1,000/月（$12,000/年）", "$3,400 一次性", "Agency：$199/月（上限 250）", "$399.50/月", "$598.50/月"]
+        ]
+      }
+    },
+    {
+      "heading": "5. 询价型托管数据库与企业备份套件清单（25 款目录产品）",
+      "paragraphs": [
+        "除 2 款公开美元定价工具和 10 款已核实开源项目外，CopyLoon 数据库备份分类还收录了 25 款询价型平台。截至 2026 年 12 月 25 日，这 25 款记录在目录中的价格字段均为空值，本文不编造任何猜测价格。将其按产品类型完整归类，可以帮助采购与运维团队提前梳理询价单上必须确认的计费维度。",
+        "其中 4 款专注于商业 SQL Server 及企业级数据库备份管理：SQLBak、Redgate SQL Backup、Quest LiteSpeed SQL 以及 IDERA SQL Safe Backup。运行授权 SQL Server 集群的企业通常会遇到按处理器核心、实例数或服务器包收费的授权模式，同时伴随年度维护费、压缩加密插件与集中监控授权。另有 3 款云端或多引擎备份调度工具——Databasus、Severalnines Backup Ninja 与 SnapShooter——其定制报价多随纳管节点数、保留周期和工单支持级别浮动。",
+        "占比最大的是 14 款托管数据库云服务，备份与时间点恢复（PITR）通常直接内嵌在云账单或作为附加项按 GB 计费。托管 PostgreSQL 与关系型云数据库包括 Neon、Supabase、Crunchy Data、Timescale、EDB Postgres AI、Aiven、DigitalOcean Managed DB 以及 PostgresBackup 参考条目（指向 postgresql.org）。分布式 SQL、MySQL、NoSQL 与内存数据库平台包括 PlanetScale、MongoDB Atlas Backup、Redis Enterprise、CockroachDB、YugabyteDB 与 MariaDB Enterprise。对比托管云服务与自建方案时，应将计算托管费和增量备份保留费拆开看，避免只盯主实例价格而忽略长周期历史快照附加账单。",
+        "其余 4 款虽源于 GitHub 开源生态，但因本轮核查尚未取得已确认的 SPDX 许可元数据，暂时保留在询价分类中，不计入 20 款已核实开源总数与 316,808 星标合计。这 4 款项目是 pgBackRest、WAL-G、Percona XtraBackup 以及 clickhouse-backup。技术团队仍可直接访问其上游仓库审查许可文本，但在预算中应计入内部数据库工程师维护成本与外部对象存储开支。"
+      ],
+      "bullets": [
+        "严格不编造报价：以下 25 款产品在 2026-12-25 CopyLoon 目录中均标记为询价状态，具体费用须直接向官方核实。",
+        "商业 SQL Server 与数据库备份工具（4 款）：SQLBak、Redgate SQL Backup、Quest LiteSpeed SQL、IDERA SQL Safe Backup。",
+        "多引擎备份调度平台（3 款）：Databasus、Severalnines Backup Ninja、SnapShooter。",
+        "托管 PostgreSQL 及参考条目（8 款）：Neon、Supabase、Crunchy Data、Timescale、EDB Postgres AI、Aiven、DigitalOcean Managed DB、PostgresBackup。",
+        "分布式 SQL、MySQL、NoSQL 与内存平台（6 款）：PlanetScale、MongoDB Atlas Backup、Redis Enterprise、CockroachDB、YugabyteDB、MariaDB Enterprise。",
+        "待完成 SPDX 核验的开源来源条目（4 款）：pgBackRest、WAL-G、Percona XtraBackup、clickhouse-backup。"
+      ],
+      "table": {
+        "headers": [
+          "平台名称（目录标识）",
+          "细分类型",
+          "官方参考链接",
+          "目录模式",
+          "询价时必查计费维度"
+        ],
+        "rows": [
+          ["SQLBak（sqlbak）", "备份调度工具", "https://sqlbak.com", "quote", "覆盖数据库数量、保留天数、目标存储类型"],
+          ["Redgate SQL Backup（redgate-sqlbackup）", "SQL Server 企业工具", "https://www.red-gate.com", "quote", "按服务器或核心授权、年度维护费、支持等级"],
+          ["Quest LiteSpeed SQL（quest-litespeed）", "SQL Server 企业工具", "https://www.quest.com/products/litespeed-for-sql-server/", "quote", "实例数量、压缩加密组件、多年合同条款"],
+          ["IDERA SQL Safe Backup（idera-sqlsafe）", "SQL Server 企业工具", "https://www.idera.com", "quote", "纳管 SQL 实例数、虚拟集群规则、续费涨幅上限"],
+          ["Databasus（databasus）", "备份调度工具", "https://databasus.com", "quote", "支持引擎范围、自动恢复校验、任务上限"],
+          ["Severalnines Backup Ninja（backup-ninja）", "备份调度工具", "https://severalnines.com", "quote", "保护节点数、加密存储选项、调度保留策略"],
+          ["SnapShooter（snapshooter）", "备份调度工具", "https://snapshooter.com", "quote", "任务数量上限、云快照接口调用、S3 目标支持"],
+          ["Neon（neon-branch）", "托管 PostgreSQL", "https://neon.tech", "quote", "分支存储容量、PITR 历史保留时长、恢复计算费"],
+          ["Supabase（supabase-pitr）", "托管 PostgreSQL", "https://supabase.com", "quote", "每日备份与 PITR 加购时长、实际数据库 GB 容量"],
+          ["Crunchy Data（crunchy-data）", "托管 PostgreSQL", "https://www.crunchydata.com", "quote", "高可用节点数、WAL 归档周期、合规审计功能"],
+          ["Timescale（timescale-bk）", "托管 PostgreSQL", "https://www.timescale.com", "quote", "压缩前后 TB 计费标准、PITR 周期、只读副本"],
+          ["EDB Postgres AI（edb-postgres）", "托管 PostgreSQL", "https://www.enterprisedb.com", "quote", "企业级核心授权、Barman 集成支持、响应级别"],
+          ["Aiven（aiven-bk）", "托管云数据库", "https://aiven.io", "quote", "实例套餐规格、备份历史天数、跨云恢复选项"],
+          ["DigitalOcean Managed DB（digitalocean-db）", "托管云数据库", "https://www.digitalocean.com", "quote", "集群节点配置、自动日常备份窗口、备节点费用"],
+          ["PostgresBackup（dumplify）", "PostgreSQL 官方参考", "https://www.postgresql.org", "quote", "自管 pg_dump 与 WAL 归档，仅承担服务器与存储费用"],
+          ["PlanetScale（planetscale-bk）", "托管 MySQL", "https://planetscale.com", "quote", "分支与备份计划、存储 GB 计量、恢复吞吐"],
+          ["MongoDB Atlas Backup（mongodb-atlas）", "托管 NoSQL", "https://www.mongodb.com", "quote", "连续云备份与快照频率、跨区域副本复制费用"],
+          ["Redis Enterprise（redis-rdb）", "内存数据库", "https://redis.io", "quote", "分片内存规格、RDB/AOF 持久化存储、跨区域复制"],
+          ["CockroachDB（cockroach-bk）", "分布式 SQL", "https://www.cockroachlabs.com", "quote", "集群资源单元与存储、增量备份频率、传出流量"],
+          ["YugabyteDB（yugabyte-bk）", "分布式 SQL", "https://www.yugabyte.com", "quote", "分布式分片备份容量、PITR 时长、跨区容灾配置"],
+          ["MariaDB Enterprise（medusa-mysql）", "企业 MySQL/MariaDB", "https://mariadb.com", "quote", "企业订阅节点数、物理备份组件与技术支持"],
+          ["pgBackRest（pgbackrest-oss）", "开源来源（待核验 SPDX）", "https://github.com/pgbackrest/pgbackrest", "quote", "自行核实上游许可证文本、运维工时及对象存储"],
+          ["WAL-G（walg-oss）", "开源来源（待核验 SPDX）", "https://github.com/wal-g/wal-g", "quote", "自行核实上游许可证文本、WAL 吞吐与云存储"],
+          ["Percona XtraBackup（percona-xb-oss）", "开源来源（待核验 SPDX）", "https://github.com/percona/percona-xtrabackup", "quote", "自行核实上游许可证文本、热备磁盘读写与存储"],
+          ["clickhouse-backup（clickhouse-bk-oss）", "开源来源（待核验 SPDX）", "https://github.com/Altinity/clickhouse-backup", "quote", "自行核实上游许可证文本、列存分片大小与传出费"]
+        ]
+      }
+    },
+    {
+      "heading": "6. 灾难恢复与 DRaaS 目录全貌（26 款已核实平台）",
+      "paragraphs": [
+        "传统备份解决的是历史数据副本保存问题，而灾难恢复（DR）与灾难恢复即服务（DRaaS）要完成运行中虚拟机、数据库、网络与身份系统的异地快速切换。这一职责差异直接解释了为何 CopyLoon 收录的 26 款灾难恢复产品中有 25 款属于询价型，只有 FOG Project（FOGProject/fogproject，GPL-3.0，1,731 星标，最近推送 2026-12-25）1 款属于已核实 SPDX 许可证的开源项目，而且它主要面向电脑磁盘克隆与装机管理，而非云端整站容灾。",
+        "按技术结构拆分这 25 款询价型平台，可以快速辨认各自适用场景。3 款超大规模云厂商原生容灾服务——AWS Elastic Disaster Recovery、Azure Site Recovery 与 IBM Cloud DR——将块级或虚拟机复制功能直接与自家云区域的按需算力拉动切换结合在一起。7 款复制与切换编排软件——Zerto、VMware Live Recovery、OpenText Availability、Quest Double-Take、SIOS Technology、RackWare 与 RiverMeadow——主打跨数据中心、虚拟化集群和多云环境的连续或快照级复制。",
+        "9 款托管 DRaaS 服务商则把目标机房基础设施、切换手册编写与定期演练打包成托管合同，包括 11:11 Systems DRaaS、TierPoint、RapidScale、Assured Data Protection、Datto Cloud Continuity、Green House Data（Lunavi）、phoenixNAP DRaaS、OTAVA 与 US Signal。5 款网络弹性与存储阵列平台——Cobalt Iron、Elastio、CrashPlan Resilience、Infinidat 与 Pure Storage——侧重勒索软件检测、不可变快照、隔离恢复仓库或全闪存存储复制。最后，Clonezilla 与 FOG Project 共同组成磁盘克隆与裸机镜像组，其中 Clonezilla 因待完成 SPDX 许可元数据核验而保留在询价分类中。",
+        "需要特别区分的是，FOG Project 与 Clonezilla 这类镜像克隆工具并不能替代生产环境的跨区域连续容灾。镜像克隆适合机房装机、办公设备批量恢复或局域网内无状态服务器备份；如果核心业务要求分钟级 RPO、跨城市容灾和经测试验证的切换能力，仍须评估连续复制软件、云厂商原生容灾服务或托管 DRaaS 合同。"
+      ],
+      "bullets": [
+        "无独立商业美元报价表：CopyLoon 灾难恢复分类全部 25 款商业及云平台均为定制询价或变量计费器模式。",
+        "云厂商原生容灾（3 款）：AWS Elastic Disaster Recovery、Azure Site Recovery、IBM Cloud DR。",
+        "复制与切换管理软件（7 款）：Zerto、VMware Live Recovery、OpenText Availability、Quest Double-Take、SIOS Technology、RackWare、RiverMeadow。",
+        "托管 DRaaS 服务商（9 款）：11:11 Systems DRaaS、TierPoint、RapidScale、Assured Data Protection、Datto Cloud Continuity、Green House Data（Lunavi）、phoenixNAP DRaaS、OTAVA、US Signal。",
+        "网络弹性与存储复制（5 款）：Cobalt Iron、Elastio、CrashPlan Resilience、Infinidat、Pure Storage。",
+        "磁盘克隆与裸机镜像（2 款）：FOG Project（已核实开源，GPL-3.0，1,731 星标，推送日期 2026-12-25）与 Clonezilla（待核验 SPDX 暂列询价）。"
+      ],
+      "table": {
+        "headers": [
+          "平台名称（目录标识）",
+          "架构分组",
+          "官方链接",
+          "目录模式",
+          "核心恢复能力"
+        ],
+        "rows": [
+          ["AWS Elastic Disaster Recovery（drvaas-aws）", "云厂商原生容灾", "https://aws.amazon.com/disaster-recovery/", "quote", "块级连续复制至 AWS 暂存区并按需启动恢复实例"],
+          ["Azure Site Recovery（azure-site-rec）", "云厂商原生容灾", "https://azure.microsoft.com/en-us/products/site-recovery", "quote", "虚拟机与物理机复制及 Azure 区域切换管理"],
+          ["IBM Cloud DR（ibm-resiliency）", "云厂商原生容灾", "https://www.ibm.com/cloud", "quote", "企业级灾备流程管理与 IBM 云目标切换"],
+          ["Zerto（zerto）", "复制管理软件", "https://www.zerto.com", "quote", "连续数据保护、日志回滚及多云虚拟机切换"],
+          ["VMware Live Recovery（vmware-srm）", "复制管理软件", "https://www.vmware.com", "quote", "深度集成虚拟化平台的站点恢复与防勒索流程"],
+          ["OpenText Availability（carbonite-avail）", "复制管理软件", "https://www.opentext.com", "quote", "字节级实时复制以支持高可用与异地切换"],
+          ["Quest Double-Take（doubletake）", "复制管理软件", "https://www.quest.com/solutions/data-protection/", "quote", "跨平台服务器复制与迁移切换管理"],
+          ["SIOS Technology（sios-lifekeeper）", "复制管理软件", "https://us.sios.com", "quote", "应用感知的高可用集群与故障切换"],
+          ["RackWare（rackware）", "复制管理软件", "https://www.rackwareinc.com", "quote", "混合云工作负载迁移、复制与自动化灾备"],
+          ["RiverMeadow（rivermeadow）", "复制管理软件", "https://www.rivermeadow.com", "quote", "跨云负载迁移与多云灾备协调"],
+          ["11:11 Systems DRaaS（sungard-as）", "托管 DRaaS", "https://1111systems.com", "quote", "托管目标云资源、切换手册编写与演练支持"],
+          ["TierPoint（tierpoint-dr）", "托管 DRaaS", "https://www.tierpoint.com", "quote", "区域数据中心托管、DRaaS 与机柜协同"],
+          ["RapidScale（rapidscale-dr）", "托管 DRaaS", "https://rapidscale.net", "quote", "托管切换云环境、上线实施与恢复测试"],
+          ["Assured Data Protection（cyberhaven-dr）", "托管 DRaaS", "https://www.assured-dp.com", "quote", "托管备份、不可变恢复及 DRaaS 交付"],
+          ["Datto Cloud Continuity（coro-dr）", "托管 DRaaS", "https://www.datto.com/products/continuity/", "quote", "面向 MSP 的连续性设备与云端虚拟化启动"],
+          ["Green House Data（iland-secure）", "托管 DRaaS", "https://www.lunavi.com", "quote", "托管基础架构与云灾难恢复服务"],
+          ["phoenixNAP DRaaS（phoenixnap）", "托管 DRaaS", "https://phoenixnap.com", "quote", "独享与云目标资源支撑的区域 DRaaS"],
+          ["OTAVA（otava-dr）", "托管 DRaaS", "https://www.otava.com", "quote", "偏重行业合规需求的托管云与 DRaaS 合同"],
+          ["US Signal（us-signal）", "托管 DRaaS", "https://ussignal.com", "quote", "私有云、专用网络接入与托管 DRaaS"],
+          ["Cobalt Iron（cobalt-iron）", "弹性与存储", "https://cobaltiron.com", "quote", "企业级备份数据分析与网络弹性保险库"],
+          ["Elastio（elastio）", "弹性与存储", "https://www.elastio.com", "quote", "云备份完整性扫描与勒索加密检测"],
+          ["CrashPlan Resilience（fenixpyre）", "弹性与存储", "https://www.crashplan.com/solutions/ransomware-recovery/", "quote", "围绕终端弹性的勒索软件恢复流程"],
+          ["Infinidat（infinidat）", "弹性与存储", "https://www.infinidat.com", "quote", "支持不可变快照的企业存储阵列与快速恢复"],
+          ["Pure Storage（pure-storage）", "弹性与存储", "https://www.purestorage.com", "quote", "全闪存存储复制与快照级快速还原"],
+          ["Clonezilla（clonezilla-oss）", "克隆（待核验 SPDX）", "https://clonezilla.org", "quote", "磁盘镜像与分区克隆，不含连续 DR 管理"],
+          ["FOG Project（fogproject-oss）", "克隆（已核实开源）", "https://github.com/FOGProject/fogproject", "oss", "GPL-3.0，1,731 星标，推送 2026-12-25；装机与批量克隆"]
+        ]
+      }
+    },
+    {
+      "heading": "7. 询价型 DRaaS 成本拆解：不含虚构报价的计算公式",
+      "paragraphs": [
+        "供应商给出一份灾备报价时，首页那个醒目的月费数字往往隐藏着七项独立计费因素。如果直接对比两家总价而不拆分细项，很容易在年度审计演练或真正发生故障时遭遇严重超支。本节不使用任何未经核实的假设厂商单价，而是给出一组通用代数公式，方便采购方要求所有候选厂商按同一套表格填报真实单价。",
+        "第一个放大器是恢复点目标（RPO），即业务允许损失的最大数据时间窗口。每日一次快照所需的复制带宽与历史存储都较小；秒级连续数据保护或持续 WAL 日志传输则会不断向异地写入日志块，推高存储写入操作、日志保留容量和跨区流量费。第二个放大器是恢复时间目标（RTO），它决定灾备端保持断电保存（冷备）、只维持最小核心组件（导引灯模式）、持续运行缩容副本（温备），还是全天 730 小时按生产满规格同步运行（热备多活）。只要 RTO 要求进入 15 至 60 分钟区间，待命计算资源往往会成为 DRaaS 账单最大单项。",
+        "第三个常被忽视的成本项是演练与突发算力费。许多托管 DRaaS 合同每年仅包含 1 到 2 次规定时长内的隔离沙盒切换测试，超出次数、延长演练时长或真实宣布灾难后，便按生产规格小时费率计费。第四项是传出流量与回切传输费：从主云复制到灾备云是一笔流量，事故结束后把海量数据从灾备云迁回主站点又是一笔高额传出费。此外，网络安全保险与合规审计常要求开启不可变对象锁、物理隔离金库以及专用网络连接，每一项都会新增独立收费条目。",
+        "针对关系型数据库灾备，还要特别留意日志放大效应。一个静态体积仅 2 TB 的高并发写入数据库，在业务高峰期每天可能产生大量更新日志（WAL、binlog 或 redo log）。如果仅按静态磁盘大小询价，上线后的日志存储与跨区域带宽费用会明显超出预算。"
+      ],
+      "bullets": [
+        "DRaaS 月总预算公式：月总费 = 软件授权费 + 基础恢复存储费 + 日志与 PITR 存储费 + 待命计算费 + 网络传出与回切费 + 演练摊销费 + 合规安全加购费。",
+        "复制授权费：受保护虚拟机、数据库实例或存储 TB 数 × 供应商对应单价。",
+        "待命计算费：目标端预留 vCPU 与内存规格 × 待命开机比例（冷备趋近 0，温备为部分比例，热备为 1.0）× 每月 730 小时。",
+        "数据库日志容量公式：静态数据 TB +（日均变更比例 × 活跃库 TB × 日志保留天数），再乘以目标存储单价（兼容 S3 时可参照 Wasabi 7.99 美元/TB/月作为底价参照）。",
+        "回切传出流量风险：（初始同步 GB + 灾备期间新增 GB + 回切迁移 GB）× 云厂商传出流量单价（仅在合同明确免收独立传出费时方可记为 0）。",
+        "演练成本月摊销：（每年演练次数 × [突发算力小时数 × 小时单价 + 厂商手册支持费]）÷ 12。"
+      ],
+      "table": {
+        "headers": [
+          "报价细项名称",
+          "符号计算公式（不含虚构单价）",
+          "核心影响变量",
+          "低成本档位特征",
+          "高成本档位特征",
+          "需向供应商书面确认的问题"
+        ],
+        "rows": [
+          ["复制与管理授权", "资产数量 × 单位授权月费", "受保护虚拟机、数据库实例、CPU 插槽或 TB", "按库代理或固定任务档位", "按虚拟机或插槽的连续复制授权", "关机虚拟机、副本及演练克隆体是否重复计费"],
+          ["基础恢复存储", "保留 TB × 存储单价", "压缩后体积与全量/增量保留份数", "冷对象存储（参照 Wasabi 7.99/TB/月）", "全闪存阵列或同步镜像存储", "最短计费保存期限与提前删除规则如何执行"],
+          ["日志 / WAL / PITR 存储", "静态 TB +（日变更量 × 天数）", "高写入交易负载与时间点恢复窗口", "每晚导出一次（24 小时 RPO）", "秒级连续日志保护或数周 WAL 留存", "快照元数据与日志块是否与基础 GB 分开计费"],
+          ["待命计算资源", "目标规格 × 在线比例 × 730 小时", "RTO 指标与数据库内存缓存需求", "冷备（故障前 0 开机）或极简导引灯", "温备（部分开机）或热备多活（100%）", "是否须签约预留折扣才保证灾时有足够算力"],
+          ["复制与回切传出流量", "（初始+增量+回切 GB）× 流量单价", "跨区域带宽与真实故障回切传输", "单区域备份或明确免独立传出费存储", "跨云实时复制与多 TB 故障回切传输", "定期演练与紧急回切的传出费用是否豁免"],
+          ["演练与切换手册服务", "（年演练次数 × [算力费+人工费]）÷ 12", "审计频率（1/2/4 次）与自动化程度", "自助隔离沙盒恢复测试", "厂商工程师全程护航并出具 RTO 报告", "合同内包含几次演练及超额小时如何计费"],
+          ["不可变与防勒索功能", "金库 TB × 加价率 + 扫描费", "勒索防御与保险核保要求", "普通存储桶版本控制与访问隔离", "对象锁隔离金库与每 TB 恶意文件扫描", "管理员账号被盗后对象锁能否阻止提前删除"],
+          ["网络、DNS 与公网 IP", "专线月租 + 切换 IP 费用", "VPN、专线直连及域名/路由切换", "公网传输加人工调整 DNS 缓存时间", "专用私有电路与预分配静态公网 IP 段", "突发启动期间的防火墙与负载均衡是否另计"]
+        ]
+      }
+    },
+    {
+      "heading": "8. 采购招标核对清单、自建开源参照与总拥有成本评估",
+      "paragraphs": [
+        "任何团队在签署多年期数据库备份或 DRaaS 合同前，都应同步建立一份自建开源基准预算用于横向对比。CopyLoon 已核实开源审计共包含 10 款数据库备份项目和 1 款灾难恢复克隆项目，这些软件本身均无许可授权费，可直接配合 Wasabi（7.99 美元/TB/月）等对象存储使用。高活跃度项目包括 Vitess（vitessio/vitess，Apache-2.0，21,463 星标，推送 2026-12-24）、rqlite（rqlite/rqlite，MIT，18,034 星标，推送 2026-12-25）、Litestream（benbjohnson/litestream，Apache-2.0，14,863 星标，推送 2026-12-23）、CloudNativePG（cloudnative-pg/cloudnative-pg，Apache-2.0，9,774 星标，推送 2026-12-25）、postgresus（RostislavDugin/postgresus，Apache-2.0，9,512 星标，推送 2026-12-24）、Barman（EnterpriseDB/barman，GPL-3.0，3,292 星标，推送 2026-12-14）、mydumper（mydumper/mydumper，GPL-3.0，3,264 星标，推送 2026-12-22）、gobackup（gobackup/gobackup，MIT，3,100 星标，推送 2026-12-08）及 Percona Backup for MongoDB（percona/percona-backup-mongodb，Apache-2.0，344 星标，推送 2026-12-23）。新建项目应避开已归档的 LiteFS（superfly/litefs，Apache-2.0，4,925 星标，推送 2026-10-30，[ARCHIVED]）。",
+        "将上述开源引擎加上原始存储费用与内部工程师维护工时，就能得出一条清晰的议价底线。如果商业供应商的报价明显高于这一基准，它必须用可验证的价值来解释溢价，例如具有约束力的 RTO 恢复保证、全天候人工响应、隔离防勒索金库、自动化恢复测试报告或合规审计减负。同时须再次说明，任何公开定价参考均不代表网络安全保险核保通过、HIPAA/SOC2/GDPR 认证或勒索恢复保证。",
+        "需要将全部已核实目录导入内部审批表格的采购团队，可以使用 CopyLoon 提供的 12 美元一次性买断 Pro Excel 工作簿，内含 Inputs、Model、Categories、OpenSource 与 Catalog 五张工作表。已公布明确美元定价并希望在目录中展示核实状态的厂商，也可选择 29 美元一次性精选展示位（48 小时审核、已核实徽章与 dofollow 外链）。无论最终选定商业订阅、混合架构还是自建开源方案，签约前请逐项通过下方八项核对关口。"
+      ],
+      "bullets": [
+        "核实计费单位：书面确认报价按数据库、服务器、核心、内存存储 GB 还是任务数计算，并写清超额单价。",
+        "限制续费涨幅：注意首年促销价到期后的恢复涨幅，尽量在多年期主协议中写明续费涨价上限。",
+        "拆分传出与回切费用：明确区分日常复制传入、定期恢复演练下载以及灾难后回切主站点的流量收费。",
+        "核查最短保存期限：对象存储若存在最短计费天数，高频覆盖或删除临时全量备份可能产生额外费用。",
+        "区分响应时间与恢复完成时间：15 分钟内回复工单并不等于 15 分钟内把整个生产数据库恢复上线。",
+        "强制自动恢复验证：从未在隔离环境里解密、挂载并查询校验过的备份无法证明可用。",
+        "评估退出与迁移自由度：确认停止续费后历史备份能否导出为标准开放格式，避免被绑定在私有仓库。",
+        "核查上游开源状态：在生产架构内使用开源工具前先查近期提交日期，排除已归档项目（如 superfly/litefs）。"
+      ],
+      "table": {
+        "headers": [
+          "招标核对项",
+          "须书面索取的证明",
+          "常见隐藏账单风险",
+          "推荐对比参照",
+          "签字确认角色"
+        ],
+        "rows": [
+          ["1. 单位与上限", "每档涵盖的数据库、任务、虚拟机与 TB 准确上限", "少量新增任务触发整档跃升至数倍月费", "Ottomatik 固定档位对比 SQLBackupAndFTP 按库包", "IT 采购"],
+          ["2. 存储与保留", "含容量上限、压缩计算规则与最短保存天数条款", "提前删除每日备份仍按最短保存期扣费", "Wasabi 7.99 美元/TB/月独立对象存储基准", "存储与财务"],
+          ["3. 传出与回切", "演练、整库恢复与紧急回切的每 GB 流量价表", "日常免流量但灾难回切产生巨额传出账单", "合同内书面确认免独立传出费或封顶上限", "云财务运维"],
+          ["4. 待命算力", "区域故障时目标 vCPU 与内存是否保底供给", "公有突发资源池在大范围故障时无法分配", "分别列出冷备、导引灯、温备与热备单价", "架构负责人"],
+          ["5. 恢复演练", "每年包含的演练次数、测试时长与人工协助", "额外演练或超时按高额突发小时费率结算", "每年至少 1 至 2 次完整文档化恢复演练", "DBA 与可靠性"],
+          ["6. 防勒索隔离", "是否支持对象锁、多重验证删除保护与独立账号", "生产权限失窃导致主库与备份同时被清空", "核验独立备份账号与不可变保留锁定", "安全与合规"],
+          ["7. 导出可移植", "退订流程、加密密钥托管及历史数据导出方式", "私有压缩格式须持续付费才可读取旧备份", "验证标准 SQL/pg_dump/S3 开放格式导出", "数据库架构师"],
+          ["8. 法律与 SLA", "明确赔付条款、免责例外及合规附件边界", "误将软件价格表当作 HIPAA/SOC2 或保险达标", "交由法务审阅，价格参考不代表任何保证", "法务与风控"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么 CopyLoon 目录里 26 款灾难恢复产品中有 25 款只提供定制询价？",
+      "a": "灾难恢复账单同时受受保护虚拟机与数据库数量、日志写入速度（RPO）、待命计算开机比例（RTO）、跨区带宽、防勒索隔离要求以及年度演练时长影响，无法用单一席位单价覆盖。因此云厂商、复制软件商和托管 DRaaS 服务商大多只给定制报价或按用量计算。"
+    },
+    {
+      "q": "如何理解 SQLBackupAndFTP 的 20 美元 Professional 订阅与买断版本？",
+      "a": "在 2026 年 12 月 25 日核查记录中，SQLBackupAndFTP 含免费层、Professional 单数据库订阅 20 美元、5 许可包 100 美元起，以及可选买断版 Lite 28 美元、Standard 48 美元、Pro 68 美元。由于订阅周期、按服务器或按库计数以及买断版后续大版本维护规则可能变动，请在下单前直接前往官方定价页核实。"
+    },
+    {
+      "q": "Ottomatik 固定档位在什么规模下比按数据库计费更省钱？",
+      "a": "Ottomatik 的 Lite 档为 14 美元/月（3 个自动任务），Professional 档 79 美元/月，Agency 档 199 美元/月（最高 250 个备份资产）。单库场景差异很小，一旦活跃数据库超过约 4 至 10 个，固定档位往往低于按每库 20 美元线性增长的支出，前提是引擎兼容性与频率限制满足要求。"
+    },
+    {
+      "q": "Wasabi（7.99 美元/TB/月）比自带存储加购包便宜很多，使用时要注意什么？",
+      "a": "按十进制 1 TB 等于 1,000 GB 计算，SimpleBackups 的 +50 GB（10 美元/月）折合 200 美元/TB/月，+250 GB 数据库存储（25 美元/月）折合 100 美元/TB/月，明显高于 Wasabi 的 7.99 美元/TB/月。但使用独立对象存储需要自行配置桶权限与密钥管理，同时必须确认最短保存期限政策，防止高频删除短期备份产生额外计费。"
+    },
+    {
+      "q": "Comet Backup 适合替代专门的数据库备份软件吗？",
+      "a": "Comet Backup 云控制台起步 49 美元/月，加每终端 2 美元/月起，促销存储 6.99 美元/TB/月（自建控制台 99 美元/月起）。它非常适合托管服务商或需要同时保护物理机、虚拟机和基础数据库的团队；若需要深度 PostgreSQL 时间点恢复、MongoDB 分片一致性备份等能力，仍可配合 Barman、postgresus 或 Percona Backup for MongoDB 等专用工具。"
+    },
+    {
+      "q": "数据量完全相同的两个数据库，为什么 RPO 和 RTO 会让 DRaaS 报价相差很大？",
+      "a": "把 RPO 从 24 小时压缩到秒级，需要持续传输与存储大量日志块并增加跨区带宽；把 RTO 从数小时冷恢复缩短到数分钟，则需要把目标端从关机保存改成温备甚至热备多活，全天 730 小时运行计算实例。因此即使静态库大小一致，业务指标越严格，报价越高。"
+    },
+    {
+      "q": "为何 pgBackRest、WAL-G、Percona XtraBackup、clickhouse-backup 和 Clonezilla 没有算进 20 款已核实开源总数？",
+      "a": "CopyLoon 2026 年 12 月 25 日统计严格只将已核实 SPDX 许可证、星标数、最近推送日期与归档状态的 20 个 GitHub 仓库计入开源总量（合计 316,808 星标）。这 5 个常见开源来源项目目前仍展示在目录中并暂列询价分类，待完成许可元数据核验后再纳入统计，确保核心指标可复核。"
+    },
+    {
+      "q": "灾难恢复演练和真实回切过程里最容易出现哪些计划外费用？",
+      "a": "最常见的计划外费用包括：演练期间启动生产规格实例的小时突发费、超过合同赠送次数的演练人工服务费、灾难恢复后把数据传回主站点的传出流量费、临时公网 IP 与负载均衡月租，以及销毁演练临时快照触发的最短保存期限计费。"
+    },
+    {
+      "q": "新项目还可以选用已归档的 superfly/litefs 吗？",
+      "a": "不建议。在已核实开源审计中，superfly/litefs（Apache-2.0，4,925 星标）最近推送时间为 2026-10-30，且已标记为 [ARCHIVED]。新构建的 SQLite 备份或复制方案建议优先考察持续更新的 Litestream（benbjohnson/litestream，Apache-2.0，14,863 星标，推送 2026-12-23）或 rqlite（rqlite/rqlite，MIT，18,034 星标，推送 2026-12-25）。"
+    },
+    {
+      "q": "本报告里的价格信息能否用于合规审计或网络安全保险核保？",
+      "a": "不能。本文仅为信息参考型的软件定价汇总，不构成网络安全保险核保结论、HIPAA、SOC2、GDPR 合规认证或勒索软件恢复 SLA 保证。涉及合规签核、不可变存储配置与恢复赔付条款，请直接与供应商、专业审计机构及保险顾问确认。"
+    }
+  ],
+  "sources": [
+    { "label": "SQLBackupAndFTP 官方定价页", "url": "https://sqlbackupandftp.com/pricing" },
+    { "label": "Ottomatik 官方定价页", "url": "https://ottomatik.io/pricing" },
+    { "label": "SimpleBackups 官方定价页", "url": "https://simplebackups.com/pricing" },
+    { "label": "Wasabi Hot Cloud Storage 官方定价页", "url": "https://wasabi.com/pricing" },
+    { "label": "Comet Backup 官方定价页", "url": "https://cometbackup.com/pricing" },
+    { "label": "IDrive 官方定价页", "url": "https://www.idrive.com/pricing" },
+    { "label": "AWS Elastic Disaster Recovery", "url": "https://aws.amazon.com/disaster-recovery/" },
+    { "label": "Azure Site Recovery", "url": "https://azure.microsoft.com/en-us/products/site-recovery" },
+    { "label": "IBM Cloud 灾难恢复", "url": "https://www.ibm.com/cloud" },
+    { "label": "Zerto 官方网站", "url": "https://www.zerto.com" },
+    { "label": "VMware Live Recovery", "url": "https://www.vmware.com" },
+    { "label": "11:11 Systems DRaaS", "url": "https://1111systems.com" },
+    { "label": "Elastio 官方网站", "url": "https://www.elastio.com" },
+    { "label": "Pure Storage 官方网站", "url": "https://www.purestorage.com" },
+    { "label": "Redgate SQL Backup", "url": "https://www.red-gate.com" },
+    { "label": "Quest LiteSpeed for SQL Server", "url": "https://www.quest.com/products/litespeed-for-sql-server/" },
+    { "label": "Neon 官方网站", "url": "https://neon.tech" },
+    { "label": "Supabase 官方网站", "url": "https://supabase.com" },
+    { "label": "MongoDB Atlas Backup", "url": "https://www.mongodb.com" },
+    { "label": "CockroachDB 官方网站", "url": "https://www.cockroachlabs.com" },
+    { "label": "FOG Project GitHub 仓库", "url": "https://github.com/FOGProject/fogproject" },
+    { "label": "CloudNativePG GitHub 仓库", "url": "https://github.com/cloudnative-pg/cloudnative-pg" },
+    { "label": "Litestream GitHub 仓库", "url": "https://github.com/benbjohnson/litestream" },
+    { "label": "postgresus GitHub 仓库", "url": "https://github.com/RostislavDugin/postgresus" }
+  ]
+}

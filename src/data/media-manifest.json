@@ -1,0 +1,1202 @@
+{
+  "idrive": {
+    "logo": "/media/items/logos/idrive.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/idrive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "backblaze-backup": {
+    "logo": "/media/items/logos/backblaze-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/backblaze-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carbonite": {
+    "logo": "/media/items/logos/carbonite.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carbonite.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acronis": {
+    "logo": "/media/items/logos/acronis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acronis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crashplan": {
+    "logo": "/media/items/logos/crashplan.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/crashplan.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "arq-backup": {
+    "logo": "/media/items/logos/arq-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arq-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carbon-copy-cloner": {
+    "logo": "/media/items/logos/carbon-copy-cloner.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carbon-copy-cloner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "macrium": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "druva": {
+    "logo": "/media/items/logos/druva.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/druva.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chronosync": {
+    "logo": "/media/items/logos/chronosync.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chronosync.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "code42": {
+    "logo": "/media/items/logos/code42.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/code42.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "superduper": {
+    "logo": "/media/items/logos/superduper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/superduper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aomei-backupper": {
+    "logo": "/media/items/logos/aomei-backupper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aomei-backupper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spideroak": {
+    "logo": "/media/items/logos/spideroak.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spideroak.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easeus-todo": {
+    "logo": "/media/items/logos/easeus-todo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easeus-todo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paragon-backup": {
+    "logo": "/media/items/logos/paragon-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paragon-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tresorit-backup": {
+    "logo": "/media/items/logos/tresorit-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tresorit-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "elephantdrive": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "sync-com": {
+    "logo": "/media/items/logos/sync-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sync-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jottacloud": {
+    "logo": "/media/items/logos/jottacloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jottacloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "livedrive": {
+    "logo": "/media/items/logos/livedrive.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/livedrive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pcloud": {
+    "logo": "/media/items/logos/pcloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pcloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "genie9": {
+    "logo": "/media/items/logos/genie9.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/genie9.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "syncback": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "zoolz": {
+    "logo": "/media/items/logos/zoolz.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zoolz.jpg",
+    "previewSource": "og-image"
+  },
+  "nova-backup": {
+    "logo": "/media/items/logos/nova-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nova-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "handy-backup": {
+    "logo": "/media/items/logos/handy-backup.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/handy-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goodsync": {
+    "logo": "/media/items/logos/goodsync.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/goodsync.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kopia-oss": {
+    "logo": "/media/items/logos/kopia-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/kopia-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "borg-oss": {
+    "logo": "/media/items/logos/borg-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/borg-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "restic-oss": {
+    "logo": "/media/items/logos/restic-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/restic-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "duplicati-oss": {
+    "logo": "/media/items/logos/duplicati-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/duplicati-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "syncthing-oss": {
+    "logo": "/media/items/logos/syncthing-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/syncthing-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "ashampoo-backup": {
+    "logo": "/media/items/logos/ashampoo-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ashampoo-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rclone-oss": {
+    "logo": "/media/items/logos/rclone-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/rclone-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "borgmatic-oss": {
+    "logo": "/media/items/logos/borgmatic-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/borgmatic-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "bvckup2": {
+    "logo": "/media/items/logos/bvckup2.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bvckup2.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vorta-oss": {
+    "logo": "/media/items/logos/vorta-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/vorta-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "rustic-oss": {
+    "logo": "/media/items/logos/rustic-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/rustic-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "duplicity-oss": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/duplicity-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "msp360": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "veeam": {
+    "logo": "/media/items/logos/veeam.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/veeam.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cove-dp": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "borgbase": {
+    "logo": "/media/items/logos/borgbase.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/borgbase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rsync-net": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/rsync-net.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nakivo": {
+    "logo": "/media/items/logos/nakivo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nakivo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unitrends": {
+    "logo": "/media/items/logos/unitrends.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/unitrends.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "datto-siris": {
+    "logo": "/media/items/logos/datto-siris.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/datto-siris.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rubrik": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "cohesity": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "veritas-netbackup": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "ninjaone-backup": {
+    "logo": "/media/items/logos/ninjaone-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ninjaone-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "commvault": {
+    "logo": "/media/items/logos/commvault.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/commvault.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cometbackup": {
+    "logo": "/media/items/logos/cometbackup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cometbackup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "arcserve": {
+    "logo": "/media/items/logos/arcserve.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arcserve.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hycu": {
+    "logo": "/media/items/logos/hycu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hycu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kasten": {
+    "logo": "/media/items/logos/kasten.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kasten.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trilio": {
+    "logo": "/media/items/logos/trilio.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trilio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "alcion": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "bacula-enterprise": {
+    "logo": "/media/items/logos/bacula-enterprise.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bacula-enterprise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hornetsecurity": {
+    "logo": "/media/items/logos/hornetsecurity.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hornetsecurity.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storware": {
+    "logo": "/media/items/logos/storware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coro-backup": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "bareos": {
+    "logo": "/media/items/logos/bareos.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bareos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "iperius": {
+    "logo": "/media/items/logos/iperius.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/iperius.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vembu-bdr": {
+    "logo": "/media/items/logos/vembu-bdr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vembu-bdr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "uranium-backup": {
+    "logo": "/media/items/logos/uranium-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/uranium-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quest-rapid": {
+    "logo": "/media/items/logos/quest-rapid.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quest-rapid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "barracuda-bp": {
+    "logo": "/media/items/logos/barracuda-bp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/barracuda-bp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dell-datadomain": {
+    "logo": "/media/items/logos/dell-datadomain.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dell-datadomain.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wasabi-cloud": {
+    "logo": "/media/items/logos/wasabi-cloud.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wasabi-cloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hetzner-box": {
+    "logo": "/media/items/logos/hetzner-box.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hetzner-box.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aws-backup": {
+    "logo": "/media/items/logos/aws-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aws-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "scaleway-glacier": {
+    "logo": "/media/items/logos/scaleway-glacier.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/scaleway-glacier.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hpe-storeonce": {
+    "logo": "/media/items/logos/hpe-storeonce.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hpe-storeonce.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ibm-defender": {
+    "logo": "/media/items/logos/ibm-defender.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ibm-defender.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "velero-oss": {
+    "logo": "/media/items/logos/velero-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/velero-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "gcp-backup": {
+    "logo": "/media/items/logos/gcp-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gcp-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proxmox-bs": {
+    "logo": "/media/items/logos/proxmox-bs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/proxmox-bs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zmanda": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "b2-backup": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "urbackup-oss": {
+    "logo": "/media/items/logos/urbackup-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/urbackup-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "amanda-oss": {
+    "logo": "/media/items/logos/amanda-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/amanda-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "bacula-oss": {
+    "logo": "/media/items/logos/bacula-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bacula-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ovh-backup": {
+    "logo": "/media/items/logos/ovh-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ovh-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rewind": {
+    "logo": "/media/items/logos/rewind.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rewind.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "keepit": {
+    "logo": "/media/items/logos/keepit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/keepit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "azure-backup": {
+    "logo": "/media/items/logos/azure-backup.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/azure-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropsuite": {
+    "logo": "/media/items/logos/dropsuite.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropsuite.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "backupify": {
+    "logo": "/media/items/logos/backupify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/backupify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spanning": {
+    "logo": "/media/items/logos/spanning.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/spanning.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "own-company": {
+    "logo": "/media/items/logos/own-company.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/own-company.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avepoint": {
+    "logo": "/media/items/logos/avepoint.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/avepoint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "odaseva": {
+    "logo": "/media/items/logos/odaseva.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/odaseva.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "afi-ai": {
+    "logo": "/media/items/logos/afi-ai.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/afi-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "corso-oss": {
+    "logo": "/media/items/logos/corso-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/corso-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "syscloud": {
+    "logo": "/media/items/logos/syscloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/syscloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grax": {
+    "logo": "/media/items/logos/grax.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/grax.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "backrightup": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "spinone": {
+    "logo": "/media/items/logos/spinone.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spinone.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gearset": {
+    "logo": "/media/items/logos/gearset.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gearset.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "backup-radar": {
+    "logo": "/media/items/logos/backup-radar.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/backup-radar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "probackup": {
+    "logo": "/media/items/logos/probackup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/probackup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gitprotect": {
+    "logo": "/media/items/logos/gitprotect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gitprotect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simplebackups": {
+    "logo": "/media/items/logos/simplebackups.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/simplebackups.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cube-backup": {
+    "logo": "/media/items/logos/cube-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cube-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vaultme": {
+    "logo": "/media/items/logos/vaultme.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vaultme.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "skyvia-backup": {
+    "logo": "/media/items/logos/skyvia-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/skyvia-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "skykick": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "cloudally": {
+    "logo": "/media/items/logos/cloudally.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudally.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "metallic-saas": {
+    "logo": "/media/items/logos/metallic-saas.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/metallic-saas.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "barracuda-c2c": {
+    "logo": "/media/items/logos/barracuda-c2c.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/barracuda-c2c.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hornet-m365": {
+    "logo": "/media/items/logos/hornet-m365.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hornet-m365.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "synology-abm": {
+    "logo": "/media/items/logos/synology-abm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/synology-abm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qnap-boxafe": {
+    "logo": "/media/items/logos/qnap-boxafe.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qnap-boxafe.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "updraftplus": {
+    "logo": "/media/items/logos/updraftplus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/updraftplus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flotiq-backup": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "backup-everything": {
+    "logo": "/media/items/logos/backup-everything.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/backup-everything.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "blogvault": {
+    "logo": "/media/items/logos/blogvault.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/blogvault.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jetpack-vaultpress": {
+    "logo": "/media/items/logos/jetpack-vaultpress.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/jetpack-vaultpress.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "n2ws-saas": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "managewp": {
+    "logo": "/media/items/logos/managewp.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/managewp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "barman-oss": {
+    "logo": "/media/items/logos/barman-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/barman-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "pgbackrest-oss": {
+    "logo": "/media/items/logos/pgbackrest-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pgbackrest-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "litestream-oss": {
+    "logo": "/media/items/logos/litestream-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/litestream-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "cloudfleet-backup": {
+    "logo": "/media/items/logos/cloudfleet-backup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudfleet-backup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kaseya-spanning": {
+    "logo": "/media/items/logos/kaseya-spanning.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kaseya-spanning.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "walg-oss": {
+    "logo": "/media/items/logos/walg-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/walg-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "pgbouncer-dump": {
+    "logo": "/media/items/logos/pgbouncer-dump.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pgbouncer-dump.jpg",
+    "previewSource": "github-og"
+  },
+  "percona-pbm-oss": {
+    "logo": "/media/items/logos/percona-pbm-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/percona-pbm-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "mydumper-oss": {
+    "logo": "/media/items/logos/mydumper-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/mydumper-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "sqlbak": {
+    "logo": "/media/items/logos/sqlbak.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sqlbak.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ottar-backup": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/ottar-backup.jpg",
+    "previewSource": "github-og"
+  },
+  "redgate-sqlbackup": {
+    "logo": "/media/items/logos/redgate-sqlbackup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/redgate-sqlbackup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sqlbackupandftp": {
+    "logo": "/media/items/logos/sqlbackupandftp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sqlbackupandftp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "percona-xb-oss": {
+    "logo": "/media/items/logos/percona-xb-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/percona-xb-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "databasus": {
+    "logo": "/media/items/logos/databasus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/databasus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "neon-branch": {
+    "logo": "/media/items/logos/neon-branch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/neon-branch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "supabase-pitr": {
+    "logo": "/media/items/logos/supabase-pitr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/supabase-pitr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "backup-ninja": {
+    "logo": "/media/items/logos/backup-ninja.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/backup-ninja.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "planetscale-bk": {
+    "logo": "/media/items/logos/planetscale-bk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/planetscale-bk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quest-litespeed": {
+    "logo": "/media/items/logos/quest-litespeed.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quest-litespeed.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "idera-sqlsafe": {
+    "logo": "/media/items/logos/idera-sqlsafe.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/idera-sqlsafe.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snapshooter": {
+    "logo": "/media/items/logos/snapshooter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snapshooter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ottowork": {
+    "logo": "/media/items/logos/ottowork.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ottowork.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vitess-oss": {
+    "logo": "/media/items/logos/vitess-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/vitess-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "mongodb-atlas": {
+    "logo": "/media/items/logos/mongodb-atlas.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mongodb-atlas.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "litefs-oss": {
+    "logo": "/media/items/logos/litefs-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/litefs-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "cnpg-oss": {
+    "logo": "/media/items/logos/cnpg-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/cnpg-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "dbbackup-go": {
+    "logo": "/media/items/logos/dbbackup-go.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/dbbackup-go.jpg",
+    "previewSource": "github-og"
+  },
+  "rqlite-oss": {
+    "logo": "/media/items/logos/rqlite-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/rqlite-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "dumplify": {
+    "logo": "/media/items/logos/dumplify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dumplify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clickhouse-bk-oss": {
+    "logo": "/media/items/logos/clickhouse-bk-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/clickhouse-bk-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "redis-rdb": {
+    "logo": "/media/items/logos/redis-rdb.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/redis-rdb.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yugabyte-bk": {
+    "logo": "/media/items/logos/yugabyte-bk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yugabyte-bk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "edb-postgres": {
+    "logo": "/media/items/logos/edb-postgres.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/edb-postgres.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "medusa-mysql": {
+    "logo": "/media/items/logos/medusa-mysql.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/medusa-mysql.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cockroach-bk": {
+    "logo": "/media/items/logos/cockroach-bk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cockroach-bk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crunchy-data": {
+    "logo": "/media/items/logos/crunchy-data.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/crunchy-data.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "digitalocean-db": {
+    "logo": "/media/items/logos/digitalocean-db.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/digitalocean-db.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aiven-bk": {
+    "logo": "/media/items/logos/aiven-bk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aiven-bk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "timescale-bk": {
+    "logo": "/media/items/logos/timescale-bk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/timescale-bk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zerto": {
+    "logo": "/media/items/logos/zerto.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zerto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expedient-dr": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "iland-dr": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "drvaas-aws": {
+    "logo": "/media/items/logos/drvaas-aws.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/drvaas-aws.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vmware-srm": {
+    "logo": "/media/items/logos/vmware-srm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vmware-srm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sungard-as": {
+    "logo": "/media/items/logos/sungard-as.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sungard-as.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagecraft": {
+    "logo": "/media/items/logos/storagecraft.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "rapidscale-dr": {
+    "logo": "/media/items/logos/rapidscale-dr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rapidscale-dr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tierpoint-dr": {
+    "logo": "/media/items/logos/tierpoint-dr.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tierpoint-dr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "infrascale": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/infrascale.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carbonite-avail": {
+    "logo": "/media/items/logos/carbonite-avail.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/carbonite-avail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "veritas-resiliency": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "doubletake": {
+    "logo": "/media/items/logos/doubletake.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/doubletake.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sanbolic": {
+    "logo": "/media/items/logos/sanbolic.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "sios-lifekeeper": {
+    "logo": "/media/items/logos/sios-lifekeeper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sios-lifekeeper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cobalt-iron": {
+    "logo": "/media/items/logos/cobalt-iron.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cobalt-iron.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "elastio": {
+    "logo": "/media/items/logos/elastio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/elastio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fenixpyre": {
+    "logo": "/media/items/logos/fenixpyre.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fenixpyre.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hystax": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "azure-site-rec": {
+    "logo": "/media/items/logos/azure-site-rec.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/azure-site-rec.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rackware": {
+    "logo": "/media/items/logos/rackware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rackware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cyberhaven-dr": {
+    "logo": "/media/items/logos/cyberhaven-dr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cyberhaven-dr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "appranix": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/appranix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unitrends-dr": {
+    "logo": "/media/items/logos/unitrends-dr.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "rivermeadow": {
+    "logo": "/media/items/logos/rivermeadow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rivermeadow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coro-dr": {
+    "logo": "/media/items/logos/coro-dr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coro-dr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "iland-secure": {
+    "logo": "/media/items/logos/iland-secure.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/iland-secure.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "otava-dr": {
+    "logo": "/media/items/logos/otava-dr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/otava-dr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "us-signal": {
+    "logo": "/media/items/logos/us-signal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/us-signal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "netapp-snapmirror": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "oracle-dr": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "phoenixnap": {
+    "logo": "/media/items/logos/phoenixnap.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/phoenixnap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rear-oss": {
+    "logo": "/media/items/logos/rear-oss.png",
+    "logoSource": "github-avatar",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "infinidat": {
+    "logo": "/media/items/logos/infinidat.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/infinidat.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pure-storage": {
+    "logo": "/media/items/logos/pure-storage.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pure-storage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fogproject-oss": {
+    "logo": "/media/items/logos/fogproject-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/fogproject-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "clonezilla-oss": {
+    "logo": "/media/items/logos/clonezilla-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clonezilla-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ibm-resiliency": {
+    "logo": "/media/items/logos/ibm-resiliency.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ibm-resiliency.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

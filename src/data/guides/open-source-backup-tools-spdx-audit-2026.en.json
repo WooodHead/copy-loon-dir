@@ -1,0 +1,384 @@
+{
+  "slug": "open-source-backup-tools-spdx-audit-2026",
+  "title": "Open-Source Backup Tools SPDX License and Activity Audit (2026)",
+  "subtitle": "Complete verification of all 20 clean-SPDX GitHub backup, replication, and recovery repositories (316,808 total stars as of December 25, 2026), covering permissive vs copyleft obligations, maintenance freshness, archive risk, and storage pairing costs.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not cyber-insurance underwriting, HIPAA/SOC2/GDPR compliance certification, or ransomware recovery SLA guarantees. SPDX license summaries are informational and do not constitute legal advice; consult qualified legal counsel before commercial redistribution or SaaS bundling.",
+  "sections": [
+    {
+      "heading": "1. Audit Scope and Portfolio Summary: 20 Clean-SPDX Repositories, 316,808 Stars",
+      "paragraphs": [
+        "Open-source software eliminates upfront license invoices for backup engines, replication agents, and Kubernetes operators, yet it introduces two governance questions that commercial sticker prices hide: license obligations under corporate redistribution or SaaS packaging, and upstream maintenance risk when repositories go quiet or get archived. CopyLoon's December 25, 2026 open-source audit evaluates every verified clean-SPDX GitHub backup repository in the 169-platform catalog. Exactly 20 repositories pass the clean-SPDX verification gate, representing a combined total of 316,808 GitHub stars.",
+        "Across those 20 repositories, community attention concentrates heavily at the top. The three largest projects—syncthing/syncthing (92,102 stars), rclone/rclone (61,937 stars), and restic/restic (38,186 stars)—account for 192,225 stars, or 60.68 percent of the entire 316,808-star total. All three sit inside the endpoint-backup category, reflecting massive developer and homelab adoption for encrypted file synchronization, cloud storage transfers, and deduplicated snapshots. Database backup accounts for the largest repository count—10 of the 20 verified projects (50.00 percent of repos, 88,571 stars, or 27.96 percent of stars)—while server-cloud-backup, disaster-recovery, and saas-m365-backup each contain exactly 1 clean-SPDX repository.",
+        "Maintenance health across the audited cohort is remarkably strong overall, with two explicit archive exceptions that buyers must isolate immediately. Eighteen repositories remain actively maintained (311,693 stars, 98.39 percent of total stars), every one of which recorded a GitHub push between November 29, 2026 and December 25, 2026. The remaining 2 repositories—superfly/litefs (4,925 stars, pushed 2026-10-30, [ARCHIVED]) and alcionai/corso (190 stars, pushed 2024-10-11, [ARCHIVED])—represent 5,115 combined stars (1.61 percent) and are archived read-only on GitHub. CopyLoon retains both archived entries in the 20-repository audit specifically so teams auditing legacy deployments can spot EOL dependencies quickly rather than overlooking them.",
+        "Equally important is clarifying what this 20-repository audit does not count. Five additional open-source-origin projects appear inside CopyLoon's 169-platform catalog—pgbackrest/pgbackrest, wal-g/wal-g, percona/percona-xtrabackup, Altinity/clickhouse-backup, and clonezilla.org—but remain classified in the quote bucket pending clean-SPDX license verification in this snapshot. Keeping those five projects out of the 316,808-star total ensures every headline figure in this guide is strictly reproducible from the verified December 25, 2026 metadata record."
+      ],
+      "bullets": [
+        "Snapshot verification date: December 25, 2026 across CopyLoon's 169-platform catalog.",
+        "Verified clean-SPDX repository count: 20 GitHub repositories totaling exactly 316,808 stars.",
+        "Active vs archived split: 18 active repositories (311,693 stars, 98.39 percent) vs 2 archived repositories (5,115 stars, 1.61 percent).",
+        "Top-3 star concentration: syncthing/syncthing, rclone/rclone, and restic/restic combine for 192,225 stars (60.68 percent of 316,808).",
+        "License family split: 14 permissive repositories (Apache-2.0, MIT, BSD-2-Clause; 211,481 stars, 66.75 percent), 1 weak copyleft repository (MPL-2.0; 92,102 stars, 29.07 percent), and 5 strong copyleft repositories (GPL-3.0; 13,225 stars, 4.17 percent).",
+        "Catalog context: 169 total platforms = 13 commercial + 2 freemium + 20 verified clean-SPDX OSS + 134 quote-tier entries (35 priced or verified OSS)."
+      ],
+      "table": {
+        "headers": [
+          "Audit Metric",
+          "Verified Count",
+          "Star Total",
+          "Share of 316,808 Stars",
+          "Verification Note"
+        ],
+        "rows": [
+          ["All Verified Clean-SPDX OSS Repos", "20", "316,808", "100.00%", "Exact sum across CopyLoon 2026-12-25 OSS snapshot"],
+          ["Active Repositories (Unarchived)", "18", "311,693", "98.39%", "All pushed between 2026-11-29 and 2026-12-25"],
+          ["Archived Repositories [ARCHIVED]", "2", "5,115", "1.61%", "superfly/litefs (4,925) and alcionai/corso (190)"],
+          ["Permissive Licenses (Apache-2.0, MIT, BSD-2-Clause)", "14", "211,481", "66.75%", "10 Apache-2.0, 3 MIT, 1 BSD-2-Clause"],
+          ["Weak Copyleft (MPL-2.0)", "1", "92,102", "29.07%", "syncthing/syncthing only"],
+          ["Strong Copyleft (GPL-3.0)", "5", "13,225", "4.17%", "Barman, mydumper, Vorta, Borgmatic, FOG Project"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Master Registry: All 20 Clean-SPDX Open-Source Backup Repositories",
+      "paragraphs": [
+        "The master table below lists every single verified clean-SPDX GitHub backup repository in CopyLoon's December 25, 2026 snapshot, sorted in descending order by GitHub star count. Every repository slug, display name, exact GitHub owner/repository identifier, assigned CopyLoon category, exact SPDX license tag, exact star count, share of the 316,808-star total, exact pushedAt date, and archive status appears verbatim without omission or rounding.",
+        "Reading the table from top to bottom highlights the diversity of architectures represented inside modern open-source backup tooling. At the infrastructure and file layer sit peer-to-peer synchronization (syncthing/syncthing), multi-cloud object transfer (rclone/rclone), and encrypted deduplicated snapshot engines (restic/restic, kopia/kopia, rustic-rs/rustic). At the database layer sit horizontal MySQL clustering (vitessio/vitess), Raft-replicated SQLite (rqlite/rqlite), SQLite streaming replication (benbjohnson/litestream), Kubernetes PostgreSQL operations (cloudnative-pg/cloudnative-pg), PostgreSQL PITR UI automation (RostislavDugin/postgresus), archived FUSE-based SQLite replication (superfly/litefs [ARCHIVED]), PostgreSQL recovery management (EnterpriseDB/barman), multi-threaded MySQL dumping (mydumper/mydumper), scheduled CLI cloud database backups (gobackup/gobackup), and MongoDB sharded backups (percona/percona-backup-mongodb).",
+        "Rounding out the 20 repositories are Kubernetes workload and persistent-volume migration (vmware-tanzu/velero), desktop and configuration-driven Borg clients (borgbase/vorta and borgmatic-collective/borgmatic), network computer cloning and management (FOGProject/fogproject), and archived Microsoft 365 backup (alcionai/corso [ARCHIVED]). Readers comparing percentages should note that individual star shares rounded to two decimal places sum to approximately 99.99 percent because of standard rounding, while the integer star column sums to exactly 316,808."
+      ],
+      "bullets": [
+        "Verification rule: Star counts, SPDX identifiers, pushedAt dates, and archive flags reflect exact GitHub metadata captured on 2026-12-25.",
+        "Archive markers: superfly/litefs is explicitly marked [ARCHIVED] (pushed 2026-10-30, 4,925 stars); alcionai/corso is explicitly marked [ARCHIVED] (pushed 2024-10-11, 190 stars).",
+        "Note on Borg clients: borgbase/vorta and borgmatic-collective/borgmatic wrap the underlying Borg Backup workflow; confirm upstream Borg Backup dependencies and licenses independently before commercial packaging.",
+        "Note on Rust and Go ecosystems: restic/restic, rclone/rclone, kopia/kopia, syncthing/syncthing, vmware-tanzu/velero, benbjohnson/litestream, cloudnative-pg/cloudnative-pg, vitessio/vitess, rqlite/rqlite, and gobackup/gobackup give teams single-binary deployment options; rustic-rs/rustic implements a Rust-powered backup engine.",
+        "Direct sum check: 92,102 + 61,937 + 38,186 + 21,463 + 18,034 + 15,177 + 14,863 + 10,418 + 9,774 + 9,512 + 4,925 + 3,558 + 3,292 + 3,264 + 3,100 + 2,553 + 2,385 + 1,731 + 344 + 190 = 316,808 stars."
+      ],
+      "table": {
+        "headers": [
+          "Rank",
+          "Display Name (Catalog Slug)",
+          "GitHub Repo",
+          "Category",
+          "SPDX License",
+          "Stars",
+          "Share",
+          "pushedAt",
+          "Status"
+        ],
+        "rows": [
+          ["1", "Syncthing (syncthing-oss)", "syncthing/syncthing", "endpoint-backup", "MPL-2.0", "92,102", "29.07%", "2026-12-23", "Active"],
+          ["2", "Rclone (rclone-oss)", "rclone/rclone", "endpoint-backup", "MIT", "61,937", "19.55%", "2026-12-21", "Active"],
+          ["3", "Restic (restic-oss)", "restic/restic", "endpoint-backup", "BSD-2-Clause", "38,186", "12.05%", "2026-12-24", "Active"],
+          ["4", "Vitess (vitess-oss)", "vitessio/vitess", "database-backup", "Apache-2.0", "21,463", "6.77%", "2026-12-24", "Active"],
+          ["5", "rqlite (rqlite-oss)", "rqlite/rqlite", "database-backup", "MIT", "18,034", "5.69%", "2026-12-25", "Active"],
+          ["6", "Kopia (kopia-oss)", "kopia/kopia", "endpoint-backup", "Apache-2.0", "15,177", "4.79%", "2026-12-23", "Active"],
+          ["7", "Litestream (litestream-oss)", "benbjohnson/litestream", "database-backup", "Apache-2.0", "14,863", "4.69%", "2026-12-23", "Active"],
+          ["8", "Velero (velero-oss)", "vmware-tanzu/velero", "server-cloud-backup", "Apache-2.0", "10,418", "3.29%", "2026-12-24", "Active"],
+          ["9", "CloudNativePG (cnpg-oss)", "cloudnative-pg/cloudnative-pg", "database-backup", "Apache-2.0", "9,774", "3.09%", "2026-12-25", "Active"],
+          ["10", "postgresus / pg_dump UI (pgbouncer-dump)", "RostislavDugin/postgresus", "database-backup", "Apache-2.0", "9,512", "3.00%", "2026-12-24", "Active"],
+          ["11", "LiteFS (litefs-oss)", "superfly/litefs", "database-backup", "Apache-2.0", "4,925", "1.55%", "2026-10-30", "[ARCHIVED]"],
+          ["12", "Rustic (rustic-oss)", "rustic-rs/rustic", "endpoint-backup", "Apache-2.0", "3,558", "1.12%", "2026-12-19", "Active"],
+          ["13", "Barman (barman-oss)", "EnterpriseDB/barman", "database-backup", "GPL-3.0", "3,292", "1.04%", "2026-12-14", "Active"],
+          ["14", "mydumper (mydumper-oss)", "mydumper/mydumper", "database-backup", "GPL-3.0", "3,264", "1.03%", "2026-12-22", "Active"],
+          ["15", "gobackup (dbbackup-go)", "gobackup/gobackup", "database-backup", "MIT", "3,100", "0.98%", "2026-12-08", "Active"],
+          ["16", "Vorta (vorta-oss)", "borgbase/vorta", "endpoint-backup", "GPL-3.0", "2,553", "0.81%", "2026-11-29", "Active"],
+          ["17", "Borgmatic (borgmatic-oss)", "borgmatic-collective/borgmatic", "endpoint-backup", "GPL-3.0", "2,385", "0.75%", "2026-12-24", "Active"],
+          ["18", "FOG Project (fogproject-oss)", "FOGProject/fogproject", "disaster-recovery", "GPL-3.0", "1,731", "0.55%", "2026-12-25", "Active"],
+          ["19", "Percona MongoDB Backup (percona-pbm-oss)", "percona/percona-backup-mongodb", "database-backup", "Apache-2.0", "344", "0.11%", "2026-12-23", "Active"],
+          ["20", "Corso (M365) (corso-oss)", "alcionai/corso", "saas-m365-backup", "Apache-2.0", "190", "0.06%", "2024-10-11", "[ARCHIVED]"]
+        ]
+      }
+    },
+    {
+      "heading": "3. SPDX License Distribution and Factual Obligation Matrix (Not Legal Advice)",
+      "paragraphs": [
+        "Five SPDX license identifiers cover the entire 20-repository cohort: Apache-2.0, MIT, BSD-2-Clause, MPL-2.0, and GPL-3.0. Notably, zero repositories in this verified 20-repo set carry AGPL-3.0, SSPL, BSL, or custom source-available tags. Understanding the factual differences among these five standard licenses helps engineering and procurement teams flag items that deserve legal counsel review—especially when a company builds managed appliances, commercial installers, or proprietary backup agents rather than simply running backup jobs on internal servers.",
+        "By repository count, Apache-2.0 dominates with 10 of 20 repositories (50.00 percent of repo count) and 90,224 stars (28.48 percent of stars). Apache-2.0 is a permissive license that includes an express patent license grant, requires preserving copyright and NOTICE attributions, and asks distributors to mark modified files. MIT accounts for 3 repositories and 83,071 stars (26.22 percent), while BSD-2-Clause accounts for 1 repository (restic/restic) and 38,186 stars (12.05 percent). Together, the 14 permissive repositories hold 211,481 stars, or 66.75 percent of the audited portfolio.",
+        "The remaining 105,327 stars (33.25 percent) belong to copyleft licenses. MPL-2.0 appears on exactly 1 repository—syncthing/syncthing—yet that single project accounts for 92,102 stars (29.07 percent), making MPL-2.0 the single largest SPDX tag by star count. MPL-2.0 applies file-level copyleft: modifications made directly to MPL-covered source files must generally be shared under MPL-2.0 when distributed, while separate proprietary files combined into a larger work can typically remain under different licenses. GPL-3.0 covers 5 repositories totaling 13,225 stars (4.17 percent). GPL-3.0 applies strong copyleft to distributed derivative works, meaning organizations distributing modified versions or tightly integrated proprietary binaries trigger source-code availability obligations under GPL-3.0.",
+        "All summaries in this section are strictly factual descriptions of standard SPDX license terms for software evaluation, not legal advice. Before bundling any binary, Docker image, GUI client, or modified source file inside a customer-facing product or commercial appliance, teams should run a full transitive dependency scan (checking third-party Go, Rust, Python, or C libraries and linked utilities) and obtain review from qualified legal counsel."
+      ],
+      "bullets": [
+        "Informational notice only: Nothing in this SPDX breakdown constitutes legal advice or a compliance warranty for redistribution or SaaS packaging.",
+        "Apache-2.0 (10 repos, 90,224 stars, 28.48 percent): Permissive with express patent grant, notice preservation, and modification notices.",
+        "MIT (3 repos, 83,071 stars, 26.22 percent): Short permissive license requiring copyright and permission notice preservation; no express patent grant text.",
+        "BSD-2-Clause (1 repo, 38,186 stars, 12.05 percent): Permissive license requiring retention of copyright notice, conditions list, and warranty disclaimer in source/binary distributions.",
+        "MPL-2.0 (1 repo, 92,102 stars, 29.07 percent): File-level weak copyleft; modified MPL-2.0 files stay MPL-2.0 when distributed, while separate new files may use other terms.",
+        "GPL-3.0 (5 repos, 13,225 stars, 4.17 percent): Strong copyleft on distributed derivatives, plus anti-tivoization installation provisions for certain consumer products.",
+        "Missing from this clean-SPDX set: Network-interaction copyleft licenses (such as AGPL-3.0) and source-available licenses (such as BSL or SSPL) do not appear in these 20 verified repos."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "License Category",
+          "Repo Count",
+          "Total Stars",
+          "Star Share",
+          "Factual Key Notice / Obligation Summary (Not Legal Advice)",
+          "Internal Use vs Redistribution Note"
+        ],
+        "rows": [
+          ["Apache-2.0", "Permissive", "10", "90,224", "28.48%", "Preserve license, copyright, and NOTICE; state changes; includes express patent grant", "Generally low friction for both internal use and commercial bundling"],
+          ["MIT", "Permissive", "3", "83,071", "26.22%", "Preserve copyright and permission notice; no express patent grant clause", "Generally low friction; check transitive dependency licenses"],
+          ["BSD-2-Clause", "Permissive", "1", "38,186", "12.05%", "Retain copyright notice, two conditions, and disclaimer in source/binary form", "Generally low friction; verify trademark/endorsement guidelines"],
+          ["MPL-2.0", "Weak Copyleft (File-Level)", "1", "92,102", "29.07%", "Share modifications to MPL-covered files under MPL-2.0 upon distribution", "Internal use unobstructed; keep modified MPL files isolated on redistribution"],
+          ["GPL-3.0", "Strong Copyleft", "5", "13,225", "4.17%", "Distributed modified or combined derivative works must provide corresponding source under GPL-3.0", "Internal execution typically distinct from external binary/appliance distribution; consult counsel"]
+        ]
+      }
+    },
+    {
+      "heading": "4. Permissive Core Audit: 14 Apache-2.0, MIT, and BSD-2-Clause Repositories",
+      "paragraphs": [
+        "Fourteen of the 20 verified repositories—holding 211,481 stars, or 66.75 percent of the total—use permissive licenses (Apache-2.0, MIT, or BSD-2-Clause). Because permissive terms typically impose minimal downstream friction for enterprises embedding agents inside internal platforms, CI/CD runners, or customer-deployed appliances (subject to notice preservation and legal review), these 14 tools form the core shortlist for commercial IT teams building vendor-neutral backup stacks.",
+        "Within endpoint and server backups, rclone/rclone (MIT, 61,937 stars, pushed 2026-12-21) functions as a universal cloud storage transport spanning S3, Google Drive, Dropbox, Backblaze B2, OneDrive, Wasabi, Google Cloud Storage, Azure Blob, and Azure Files. Restic (restic/restic, BSD-2-Clause, 38,186 stars, pushed 2026-12-24) delivers encrypted, deduplicated repository snapshots widely paired with Rclone backends or native S3 endpoints. Kopia (kopia/kopia, Apache-2.0, 15,177 stars, pushed 2026-12-23) differentiates itself by bundling both CLI and GUI clients with client-side encryption, compression, and deduplication across Windows, macOS, and Linux. Rustic (rustic-rs/rustic, Apache-2.0, 3,558 stars, pushed 2026-12-19) brings Rust-powered fast, encrypted, deduplicated backups for teams comparing memory-safe implementations and Apache-2.0 licensing against Restic's BSD-2-Clause license.",
+        "Within database infrastructure and Kubernetes operations, Apache-2.0 and MIT cover nearly every major engine except classic standalone PostgreSQL Barman and MySQL mydumper. Vitess (vitessio/vitess, Apache-2.0, 21,463 stars, pushed 2026-12-24) manages horizontally scaled MySQL clusters; rqlite (rqlite/rqlite, MIT, 18,034 stars, pushed 2026-12-25) builds a lightweight fault-tolerant replicated database atop SQLite; Litestream (benbjohnson/litestream, Apache-2.0, 14,863 stars, pushed 2026-12-23) streams SQLite WAL changes to durable storage; Velero (vmware-tanzu/velero, Apache-2.0, 10,418 stars, pushed 2026-12-24) backs up and migrates Kubernetes applications and persistent volumes; CloudNativePG (cloudnative-pg/cloudnative-pg, Apache-2.0, 9,774 stars, pushed 2026-12-25) operates PostgreSQL on Kubernetes; postgresus / pg_dump UI (RostislavDugin/postgresus, Apache-2.0, 9,512 stars, pushed 2026-12-24) adds PostgreSQL backup UI, PITR, and restore verification; gobackup (gobackup/gobackup, MIT, 3,100 stars, pushed 2026-12-08) schedules database and file backups to cloud storage; and Percona Backup for MongoDB (percona/percona-backup-mongodb, Apache-2.0, 344 stars, pushed 2026-12-23) handles MongoDB backups.",
+        "Two permissive Apache-2.0 entries warrant red flags purely because of archival status rather than licensing: superfly/litefs (4,925 stars, pushed 2026-10-30, [ARCHIVED]) and alcionai/corso (190 stars, pushed 2024-10-11, [ARCHIVED]). A permissive license allows anyone to fork an archived project legally, yet it does not supply upstream security patches, API compatibility updates, or bug fixes."
+      ],
+      "bullets": [
+        "Permissive star sum check: 90,224 (Apache-2.0) + 83,071 (MIT) + 38,186 (BSD-2-Clause) = 211,481 stars across 14 repositories.",
+        "Active permissive subset: 12 active repositories (206,366 stars) plus 2 archived Apache-2.0 repositories (5,115 stars).",
+        "Cross-cloud transfer backbone: rclone/rclone (MIT) pairs cleanly with Wasabi ($7.99/TB/mo) or multiple object-storage providers for 3-2-1 offsite copy workflows.",
+        "Kubernetes-native pair: vmware-tanzu/velero (Apache-2.0) protects cluster manifests and persistent volumes while cloudnative-pg/cloudnative-pg (Apache-2.0) automates PostgreSQL lifecycle and recovery.",
+        "SQLite choice: Choose active benbjohnson/litestream (streaming backup) or rqlite/rqlite (replicated DB), not archived superfly/litefs [ARCHIVED].",
+        "M365 caveat: Do not select archived alcionai/corso [ARCHIVED] expecting active Microsoft Graph API maintenance."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repo",
+          "SPDX License",
+          "Stars",
+          "pushedAt",
+          "Status",
+          "Primary Workload / Role",
+          "Pairing Storage Fit"
+        ],
+        "rows": [
+          ["rclone/rclone", "MIT", "61,937", "2026-12-21", "Active", "Multi-cloud file sync and object storage CLI", "Wasabi, B2, S3, GCS, Azure Blob, Drive"],
+          ["restic/restic", "BSD-2-Clause", "38,186", "2026-12-24", "Active", "Encrypted, deduplicated snapshot backups", "S3-compatible object storage or Rclone backend"],
+          ["vitessio/vitess", "Apache-2.0", "21,463", "2026-12-24", "Active", "Horizontal MySQL clustering and operational resilience", "Object storage for cluster backups"],
+          ["rqlite/rqlite", "MIT", "18,034", "2026-12-25", "Active", "Lightweight fault-tolerant database built on SQLite", "Node quorum + snapshot export to cloud storage"],
+          ["kopia/kopia", "Apache-2.0", "15,177", "2026-12-23", "Active", "Cross-platform CLI + GUI encrypted deduplicated backup", "S3, Wasabi, B2, GCS, WebDAV, filesystem"],
+          ["benbjohnson/litestream", "Apache-2.0", "14,863", "2026-12-23", "Active", "Streaming WAL replication for SQLite databases", "S3-compatible bucket or replica disk"],
+          ["vmware-tanzu/velero", "Apache-2.0", "10,418", "2026-12-24", "Active", "Kubernetes app and persistent volume backup/migration", "S3-compatible object store + volume snapshots"],
+          ["cloudnative-pg/cloudnative-pg", "Apache-2.0", "9,774", "2026-12-25", "Active", "Kubernetes Operator for PostgreSQL HA and recovery", "Object storage WAL archiving and base backups"],
+          ["RostislavDugin/postgresus", "Apache-2.0", "9,512", "2026-12-24", "Active", "PostgreSQL backup UI with PITR and restore verification", "S3-compatible or local backup target"],
+          ["superfly/litefs", "Apache-2.0", "4,925", "2026-10-30", "[ARCHIVED]", "Legacy FUSE-based SQLite cluster replication", "Archived; migrate new builds to active options"],
+          ["rustic-rs/rustic", "Apache-2.0", "3,558", "2026-12-19", "Active", "Fast, encrypted, deduplicated backups in Rust", "S3-compatible storage and local repos"],
+          ["gobackup/gobackup", "MIT", "3,100", "2026-12-08", "Active", "Scheduled CLI backups for databases and files", "Cloud object stores and FTP/SFTP"],
+          ["percona/percona-backup-mongodb", "Apache-2.0", "344", "2026-12-23", "Active", "Consistent backup and restore for MongoDB", "S3-compatible object storage or filesystem"],
+          ["alcionai/corso", "Apache-2.0", "190", "2024-10-11", "[ARCHIVED]", "Legacy open-source Microsoft 365 backup", "Archived; evaluate commercial M365 rate cards"]
+        ]
+      }
+    },
+    {
+      "heading": "5. Copyleft Repository Audit: MPL-2.0 and GPL-3.0 Operational Review",
+      "paragraphs": [
+        "Six repositories totaling 105,327 stars (33.25 percent of the 316,808-star total) carry copyleft SPDX licenses: 1 repository under MPL-2.0 (syncthing/syncthing, 92,102 stars) and 5 repositories under GPL-3.0 (13,225 stars combined). Crucially, copyleft does not prevent an organization from running open-source backup tools internally to safeguard its own servers, laptops, or production databases. Obligation triggers arise primarily around software distribution—modifying the codebase and shipping binaries, containers, VM images, or appliances to external third parties.",
+        "Syncthing (syncthing/syncthing, MPL-2.0, 92,102 stars, pushed 2026-12-23) is the single most-starred repository in the entire CopyLoon catalog. It performs continuous peer-to-peer file synchronization across devices rather than immutable point-in-time archival backups. Security engineers frequently remind teams that synchronization propagates accidental deletions or ransomware-encrypted files unless paired with file versioning or an immutable snapshot tool like Restic or Kopia. Under MPL-2.0, companies embedding unmodified Syncthing binaries as separate executables typically face lighter legal review than modifying MPL-2.0 source files directly, though distributors must still review notice and source-offer terms for any modified MPL-covered files.",
+        "The five GPL-3.0 repositories cover mature operational niches where internal server deployment is standard practice. EnterpriseDB/barman (3,292 stars, pushed 2026-12-14) manages physical PostgreSQL backup and recovery catalogs; mydumper/mydumper (3,264 stars, pushed 2026-12-22) provides fast multi-threaded logical dumps for MySQL/MariaDB; borgbase/vorta (2,553 stars, pushed 2026-11-29) delivers a desktop GUI client for Borg Backup; borgmatic-collective/borgmatic (2,385 stars, pushed 2026-12-24) drives Borg backups via declarative YAML configuration on servers and workstations; and FOGProject/fogproject (1,731 stars, pushed 2026-12-25) provides computer cloning and PXE/imaging management inside LAN environments.",
+        "When MSPs, hardware vendors, or software companies consider bundling any GPL-3.0 tool directly inside a paid downloadable product or pre-imaged appliance, legal review should examine whether the proprietary software dynamically links, modifies, or merely invokes the GPL-3.0 CLI as an independent process, plus verify corresponding source-code delivery obligations. Teams preferring purely permissive stacks without GPL-3.0 review can check alternative permissive projects such as RostislavDugin/postgresus or cloudnative-pg/cloudnative-pg for PostgreSQL, gobackup/gobackup for scheduled dumps, and restic/restic or kopia/kopia for encrypted deduplicated snapshots."
+      ],
+      "bullets": [
+        "Copyleft star sum check: 92,102 (MPL-2.0) + 3,292 + 3,264 + 2,553 + 2,385 + 1,731 = 105,327 stars (33.25 percent of 316,808).",
+        "Sync vs backup warning on syncthing/syncthing: Continuous synchronization is not immutable backup; pair with versioning or snapshot archives to survive accidental deletes or ransomware.",
+        "All 6 copyleft repos are active: Every single MPL-2.0 and GPL-3.0 repository recorded a push between 2026-11-29 and 2026-12-25.",
+        "Packaging distinction: Running Barman, mydumper, Borgmatic, Vorta, or FOG Project internally differs legally from redistributing modified binaries or bundled appliances.",
+        "Upstream Borg dependency check: Vorta and Borgmatic act as front-ends for Borg Backup; teams auditing licenses must inspect Borg Backup's own license alongside these wrappers.",
+        "Zero legal-advice disclaimer: Always consult qualified IP/open-source counsel before shipping copyleft software to customers."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repo",
+          "SPDX License",
+          "Copyleft Scope",
+          "Stars",
+          "pushedAt",
+          "Category",
+          "Operational Role & Packaging Consideration"
+        ],
+        "rows": [
+          ["syncthing/syncthing", "MPL-2.0", "File-level weak", "92,102", "2026-12-23", "endpoint-backup", "P2P continuous sync; pair with immutable snapshots; share changes to MPL files if distributed"],
+          ["EnterpriseDB/barman", "GPL-3.0", "Strong copyleft", "3,292", "2026-12-14", "database-backup", "PostgreSQL backup/recovery manager; internal DBA use common; review appliance bundling"],
+          ["mydumper/mydumper", "GPL-3.0", "Strong copyleft", "3,264", "2026-12-22", "database-backup", "Parallel logical MySQL dump/restore; verify source-offer duties if redistributed"],
+          ["borgbase/vorta", "GPL-3.0", "Strong copyleft", "2,553", "2026-11-29", "endpoint-backup", "Desktop GUI client for Borg Backup; audit Borg Backup dependency license separately"],
+          ["borgmatic-collective/borgmatic", "GPL-3.0", "Strong copyleft", "2,385", "2026-12-24", "endpoint-backup", "Config-driven server/workstation Borg automation; audit Borg dependency separately"],
+          ["FOGProject/fogproject", "GPL-3.0", "Strong copyleft", "1,731", "2026-12-25", "disaster-recovery", "LAN computer cloning and imaging; not continuous cloud DRaaS"]
+        ]
+      }
+    },
+    {
+      "heading": "6. Category Coverage Across Endpoint, Database, Kubernetes, DR, and M365",
+      "paragraphs": [
+        "Examining how the 20 verified clean-SPDX repositories map onto CopyLoon's five catalog categories reveals a lopsided ecosystem. Open-source strength is overwhelming in developer-friendly endpoint/file tooling and databases, thin in Kubernetes/server backups, limited to disk cloning in disaster recovery, and effectively extinct in Microsoft 365 SaaS backups.",
+        "Endpoint-backup contains 7 repositories totaling 215,898 stars—68.15 percent of all audited stars—and all 7 remain actively maintained. Those 7 projects give individuals, Linux administrators, and engineering teams mature choices across P2P sync (syncthing/syncthing), cloud transport (rclone/rclone), deduplicated snapshots (restic/restic, kopia/kopia, rustic-rs/rustic), and Borg-based automation (borgbase/vorta, borgmatic-collective/borgmatic). Notice what they lack relative to commercial endpoint tools such as Backblaze ($8.25/mo amortized annual) or CrashPlan ($7.33/user/mo annual): turnkey central compliance dashboards, MDM rollout installers, legal-hold workflows, and vendor-hosted unlimited storage.",
+        "Database-backup holds the highest count of repositories—10 of 20 (50.00 percent)—totaling 88,571 stars (27.96 percent). Nine of the 10 remain active (83,646 stars), while 1 (superfly/litefs, 4,925 stars) is [ARCHIVED]. Coverage spans SQLite, PostgreSQL, MySQL, and MongoDB, explaining why database engineers often blend self-hosted open-source backup engines with raw cloud object storage rather than buying quote-tier enterprise database tools.",
+        "By contrast, the remaining three categories rely on a single verified clean-SPDX repository each. Server-cloud-backup has vmware-tanzu/velero (10,418 stars, active, Kubernetes-focused, 3.29 percent of stars). Disaster-recovery has FOGProject/fogproject (1,731 stars, active, LAN cloning/imaging, 0.55 percent of stars)—no clean-SPDX open-source platform delivers turnkey cloud DRaaS comparable to Zerto or AWS Elastic Disaster Recovery. Most starkly, saas-m365-backup has only alcionai/corso (190 stars, 0.06 percent of stars), which was last pushed on 2024-10-11 and is [ARCHIVED]. Teams protecting Microsoft 365 or Google Workspace mailboxes and SharePoint sites therefore face zero active clean-SPDX open-source options in this verified snapshot and must budget commercial SaaS backup seats."
+      ],
+      "bullets": [
+        "endpoint-backup: 7 repos (all active), 215,898 stars (68.15 percent) — strongest overall OSS maturity and license variety.",
+        "database-backup: 10 repos (9 active, 1 [ARCHIVED]), 88,571 stars (27.96 percent) — broad SQLite, PostgreSQL, MySQL, and MongoDB coverage.",
+        "server-cloud-backup: 1 repo (active), 10,418 stars (3.29 percent) — vmware-tanzu/velero covers Kubernetes apps and PVs, leaving classic VM/hypervisor fleets to commercial or quote-tier tools.",
+        "disaster-recovery: 1 repo (active), 1,731 stars (0.55 percent) — FOGProject/fogproject covers cloning/imaging, leaving continuous multi-region DRaaS purely in quote tier.",
+        "saas-m365-backup: 1 repo ([ARCHIVED]), 190 stars (0.06 percent) — zero active verified clean-SPDX OSS options after alcionai/corso archival.",
+        "Percentage sum check: 68.15% + 27.96% + 3.29% + 0.55% + 0.06% = 100.01% (rounding to 2 decimals)."
+      ],
+      "table": {
+        "headers": [
+          "CopyLoon Category",
+          "OSS Repo Count",
+          "Active / Archived",
+          "Category Star Total",
+          "Share of 316,808 Stars",
+          "Verified Repos Included",
+          "Key Functional Gap vs Commercial Tools"
+        ],
+        "rows": [
+          ["endpoint-backup", "7", "7 active / 0 archived", "215,898", "68.15%", "syncthing, rclone, restic, kopia, rustic, vorta, borgmatic", "Central MDM fleet admin, legal hold, bundled unlimited cloud storage"],
+          ["database-backup", "10", "9 active / 1 archived", "88,571", "27.96%", "vitess, rqlite, litestream, cnpg, postgresus, litefs [ARCHIVED], barman, mydumper, gobackup, percona-pbm", "24/7 vendor SLA, SQL Server enterprise integrations"],
+          ["server-cloud-backup", "1", "1 active / 0 archived", "10,418", "3.29%", "velero", "Non-Kubernetes bare-metal/VMware fleets and MSP multi-tenant consoles"],
+          ["disaster-recovery", "1", "1 active / 0 archived", "1,731", "0.55%", "fogproject", "Continuous multi-region replication, warm standby failover, DRaaS runbooks"],
+          ["saas-m365-backup", "1", "0 active / 1 archived", "190", "0.06%", "corso [ARCHIVED]", "Zero active verified clean-SPDX M365/Workspace backup repos"]
+        ]
+      }
+    },
+    {
+      "heading": "7. Maintenance Freshness, pushedAt Recency, and Archive Risk Audit",
+      "paragraphs": [
+        "Open-source license compliance is meaningless if an unmaintained backup agent silently breaks after a database major upgrade, cloud SDK deprecation, or operating-system kernel change. Tracking exact GitHub pushedAt dates across all 20 repositories as of December 25, 2026 separates actively maintained core tooling from aging or archived codebases. Note that pushedAt measures the latest branch/commit activity captured by GitHub metadata rather than guaranteeing a formal stable release, so production teams should inspect release cadence and security advisory response history alongside push dates.",
+        "Seventeen of the 20 verified repositories (85.00 percent) pushed updates in December 2026 alone. Specifically, 3 repositories pushed directly on 2026-12-25 (rqlite/rqlite, cloudnative-pg/cloudnative-pg, FOGProject/fogproject); 5 pushed on 2026-12-24 (restic/restic, vitessio/vitess, vmware-tanzu/velero, RostislavDugin/postgresus, borgmatic-collective/borgmatic); 4 pushed on 2026-12-23 (syncthing/syncthing, kopia/kopia, benbjohnson/litestream, percona/percona-backup-mongodb); 1 pushed on 2026-12-22 (mydumper/mydumper); 1 on 2026-12-21 (rclone/rclone); 1 on 2026-12-19 (rustic-rs/rustic); 1 on 2026-12-14 (EnterpriseDB/barman); and 1 on 2026-12-08 (gobackup/gobackup). One additional active repository, borgbase/vorta, last pushed on 2026-11-29—still within 26 days of the verification snapshot.",
+        "Two repositories cross into archive risk and require concrete replacement planning. First, superfly/litefs (Apache-2.0, 4,925 stars) last pushed on 2026-10-30 and is flagged [ARCHIVED]. Existing teams running LiteFS for FUSE-based SQLite cluster replication should freeze upgrades, verify backup restore copies independent of FUSE hooks, and evaluate actively maintained SQLite paths: benbjohnson/litestream (Apache-2.0, 14,863 stars, pushed 2026-12-23) when streaming single-writer WAL snapshots to object storage meets recovery needs, or rqlite/rqlite (MIT, 18,034 stars, pushed 2026-12-25) when distributed Raft fault tolerance is required.",
+        "Second, alcionai/corso (Apache-2.0, 190 stars) last pushed on 2024-10-11—more than 26 months before the December 25, 2026 audit—and is flagged [ARCHIVED]. Because Microsoft 365 Graph API endpoints, authentication rules, and Exchange/SharePoint throttling limits evolve continuously, relying on an archived 2024 codebase for corporate M365 protection carries severe silent-failure risk. CopyLoon's verified commercial rate cards offer clear reference benchmarks for migrating off Corso: Rewind (avg $5.20/user/month listed on SaaS tiers; base plans start at $30-$52/mo) and CloudAlly (MSP monthly bundle starting at $5.50/user/seat/month; alternate bundle $8.00/seat/month)."
+      ],
+      "bullets": [
+        "Dec 21-25, 2026 push band: 14 of 20 repositories (70 percent), representing 299,190 stars (94.44 percent of 316,808).",
+        "Dec 8-19, 2026 push band: 3 repositories (rustic-rs/rustic, EnterpriseDB/barman, gobackup/gobackup), representing 9,950 stars.",
+        "Late Nov 2026 push band: 1 repository (borgbase/vorta, 2026-11-29, 2,553 stars), still active within 26 days of audit.",
+        "Archive action for superfly/litefs [ARCHIVED]: Audit SQLite write/failover topology and transition greenfield projects to benbjohnson/litestream or rqlite/rqlite.",
+        "Archive action for alcionai/corso [ARCHIVED]: Plan migration to actively supported commercial M365 backup (benchmark Rewind $5.20/user/mo avg or CloudAlly $5.50/seat/mo MSP bundle) and export historical archives.",
+        "Governance cadence: Re-verify pushedAt, archived status, open CVEs, and latest signed release tags every quarter."
+      ],
+      "table": {
+        "headers": [
+          "Freshness Band",
+          "Repo Count",
+          "Combined Stars",
+          "Exact Repos & pushedAt Dates",
+          "Risk Assessment & Action"
+        ],
+        "rows": [
+          ["2026-12-25 (Snapshot Day)", "3", "29,539", "rqlite/rqlite, cloudnative-pg/cloudnative-pg, FOGProject/fogproject (all 2026-12-25)", "Very low staleness risk; verify stable release tags"],
+          ["2026-12-21 to 2026-12-24", "11", "269,651", "restic, vitess, velero, postgresus, borgmatic (2026-12-24); syncthing, kopia, litestream, percona-pbm (2026-12-23); mydumper (2026-12-22); rclone (2026-12-21)", "Active core; standard quarterly CVE and restore test cadence"],
+          ["2026-12-08 to 2026-12-19", "3", "9,950", "rustic-rs/rustic (2026-12-19), EnterpriseDB/barman (2026-12-14), gobackup/gobackup (2026-12-08)", "Active; monitor release frequency and dependency updates"],
+          ["2026-11-29 (Late Nov 2026)", "1", "2,553", "borgbase/vorta (2026-11-29)", "Active desktop client; track compatibility with Borg releases"],
+          ["2026-10-30 [ARCHIVED]", "1", "4,925", "superfly/litefs (2026-10-30) [ARCHIVED]", "Do not use for new builds; evaluate litestream or rqlite"],
+          ["2024-10-11 [ARCHIVED]", "1", "190", "alcionai/corso (2024-10-11) [ARCHIVED]", "High silent-break risk on M365 APIs; migrate to commercial SaaS backup"]
+        ]
+      }
+    },
+    {
+      "heading": "8. Total Cost of Ownership: Pairing OSS With Paid Storage and Non-Counted Catalog Repos",
+      "paragraphs": [
+        "Software license price zero does not mean total backup cost zero. Every open-source deployment still requires durable offsite cloud storage, monitoring alerts, encrypted secret management, and scheduled restore testing. CopyLoon's verified commercial storage rate cards let teams price the exact recurring storage bill underneath any clean-SPDX engine. Pairing Restic, Kopia, Rustic, Rclone, Litestream, CloudNativePG, Barman, or Velero directly with Wasabi Hot Cloud Storage ($7.99/TB/month, zero separate egress fee; confirm minimum storage duration policy) delivers 1 TB for $7.99/month ($95.88/year), 5 TB for $39.95/month ($479.40/year), 10 TB for $79.90/month ($958.80/year), and 50 TB for $399.50/month ($4,794.00/year).",
+        "Comparing that self-hosted OSS + Wasabi stack against verified commercial alternatives clarifies exactly when paying for managed convenience makes sense. At the laptop endpoint level, Backblaze Computer Backup publishes $99/year per workstation ($8.25/month amortized; $9/month monthly) with unlimited backed-up data, and CrashPlan Professional lists $7.33/user/month billed annually ($88/year; Server tier $15.75/server/month at $189/year). A workstation holding 5 TB would cost $39.95/month on Wasabi alone—nearly five times Backblaze's $8.25/month unlimited rate—so heavy desktop users often save money with flat-rate commercial agents while servers and databases favor OSS + object storage. At the multi-server MSP layer, Comet Backup ($49/month base + $2/endpoint/month + $6.99/TB/month promotional storage) bundles console management for teams unwilling to operate self-hosted alerting and key rotation.",
+        "Teams building enterprise governance inventories should also track the five open-source-adjacent catalog records held outside the 20-repo clean-SPDX count: pgBackRest (pgbackrest/pgbackrest), WAL-G (wal-g/wal-g), Percona XtraBackup (percona/percona-xtrabackup), clickhouse-backup (Altinity/clickhouse-backup), and Clonezilla (clonezilla.org). All five appear inside CopyLoon's 169-platform catalog under quote status pending clean-SPDX metadata verification. Keeping them separate preserves strict audit traceability so no unverified star count or license claim leaks into the 316,808-star total.",
+        "For procurement teams comparing all 169 platforms—including all 20 clean-SPDX open-source repositories, 15 priced rate cards, and 134 quote-tier entries—CopyLoon offers the $12 one-time Pro Excel workbook with 5 sheets (Inputs, Model, Categories, OpenSource, Catalog). Vendors wishing to showcase verified pricing or updated open-source-backed commercial plans may submit a $29 one-time vendor featured listing (48-hour review, verified badge, and dofollow link)."
+      ],
+      "bullets": [
+        "OSS + Wasabi raw storage benchmark: 1 TB = $7.99/mo ($95.88/yr); 5 TB = $39.95/mo ($479.40/yr); 10 TB = $79.90/mo ($958.80/yr); 50 TB = $399.50/mo ($4,794.00/yr).",
+        "Commercial endpoint crossover: Backblaze ($8.25/mo annual unlimited per computer) beats 5 TB raw Wasabi ($39.95/mo) for heavy single-workstation data, whereas OSS + Wasabi excels for deduplicated server and database archives.",
+        "Commercial M365 replacement benchmark for archived Corso: Rewind averages $5.20/user/mo ($30-$52/mo base) and CloudAlly starts at $5.50/seat/mo MSP monthly bundle.",
+        "Non-counted catalog records (pending clean-SPDX audit): pgbackrest/pgbackrest, wal-g/wal-g, percona/percona-xtrabackup, Altinity/clickhouse-backup, and clonezilla.org.",
+        "Hidden operational lines to budget in hours (not invented salaries): monitoring setup, encryption-key custody/escrow, upgrade patching, quarterly restore drills, and incident escalation coverage."
+      ],
+      "table": {
+        "headers": [
+          "Stack Option / Non-Counted Record",
+          "Software License Fee",
+          "Verified Storage / Plan Benchmark",
+          "10 TB Annual Baseline (Excl. Labor)",
+          "Best Fit / Audit Status"
+        ],
+        "rows": [
+          ["Active OSS Engine + Wasabi", "$0 (verified clean-SPDX)", "$7.99/TB/mo, zero separate egress", "$958.80/yr (10 TB)", "Engineering-led servers, DBs, and Kubernetes"],
+          ["Active OSS Engine + IDrive 5 TB (ref)", "$0 (verified clean-SPDX)", "5 TB list $11.99/mo ($2.40/TB/mo); 10 TB $17.99/mo", "$215.88/yr (10 TB list; verify S3 fit)", "Verify API compatibility & immutability first"],
+          ["Comet Backup Cloud Console (10 ep)", "Included in platform base", "$49/mo base + $2/ep/mo + $6.99/TB/mo promo", "$1,666.80/yr (10 ep, 10 TB)", "MSPs wanting managed multi-server dashboard"],
+          ["Backblaze Computer Backup (1 PC)", "Commercial flat rate", "$99/yr ($8.25/mo amortized) unlimited", "$99.00/yr per computer (data cap rules apply)", "Heavy workstation backup vs raw object storage"],
+          ["pgbackrest/pgbackrest (pgbackrest-oss)", "Pending clean-SPDX check", "Listed in quote tier; not in 316,808 stars", "Storage + DBA ops labor", "Verify upstream license text manually before adoption"],
+          ["wal-g/wal-g (walg-oss)", "Pending clean-SPDX check", "Listed in quote tier; not in 316,808 stars", "Storage + DBA ops labor", "Verify upstream license text manually before adoption"],
+          ["percona/percona-xtrabackup (percona-xb-oss)", "Pending clean-SPDX check", "Listed in quote tier; not in 316,808 stars", "Storage + DBA ops labor", "Verify upstream license text manually before adoption"],
+          ["Altinity/clickhouse-backup (clickhouse-bk-oss)", "Pending clean-SPDX check", "Listed in quote tier; not in 316,808 stars", "Storage + DBA ops labor", "Verify upstream license text manually before adoption"],
+          ["clonezilla.org (clonezilla-oss)", "Pending clean-SPDX check", "Listed in quote tier; not in 316,808 stars", "Local/LAN media + ops labor", "Verify upstream license text manually before adoption"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is the 316,808 total star count verified in this 2026 audit?",
+      "a": "The 316,808 figure is the exact integer sum of GitHub star counts across all 20 clean-SPDX repositories captured in CopyLoon's December 25, 2026 metadata snapshot. Adding all 20 rows from syncthing/syncthing (92,102) down to alcionai/corso (190) equals 316,808 stars exactly, split into 311,693 stars across 18 active repositories and 5,115 stars across 2 archived repositories."
+    },
+    {
+      "q": "Why are superfly/litefs [ARCHIVED] and alcionai/corso [ARCHIVED] still included in the 20-repository table?",
+      "a": "Excluding archived repositories hides real legacy risk from infrastructure teams conducting inventory audits. Both superfly/litefs (Apache-2.0, 4,925 stars, pushed 2026-10-30, [ARCHIVED]) and alcionai/corso (Apache-2.0, 190 stars, pushed 2024-10-11, [ARCHIVED]) retain clean Apache-2.0 metadata and remain in CopyLoon's 20-repository OSS count, flagged explicitly so buyers avoid selecting them for new deployments and plan migrations for existing systems."
+    },
+    {
+      "q": "Does using a GPL-3.0 backup tool like Barman or mydumper force my company to open-source our proprietary app?",
+      "a": "This summary is informational and not legal advice. Under standard interpretations of GPL-3.0, simply running an unmodified GPL-3.0 tool internally to back up your own company's databases does not typically require releasing your proprietary application source code, because no external software distribution occurs. Obligations generally arise when distributing modified versions or combined derivative works externally; consult qualified legal counsel before bundling GPL-3.0 software into shipped products or appliances."
+    },
+    {
+      "q": "How does MPL-2.0 on syncthing/syncthing differ from GPL-3.0 and MIT?",
+      "a": "MPL-2.0 is a file-level weak copyleft license. Factually, it sits between permissive licenses (MIT, BSD-2-Clause, Apache-2.0) and strong copyleft (GPL-3.0): if you modify MPL-2.0 source files and distribute them, those modified MPL-2.0 files generally must stay under MPL-2.0, while separate proprietary files in a larger work can remain under different licenses. Always verify full redistribution rules with legal counsel."
+    },
+    {
+      "q": "Why do enterprise legal teams often prefer Apache-2.0 over MIT or BSD-2-Clause?",
+      "a": "Apache-2.0 includes an express patent license grant from contributors alongside notice preservation and change-marking rules, whereas the short texts of MIT and BSD-2-Clause do not contain an express patent grant clause. That patent wording makes Apache-2.0 popular across cloud-native foundations, reflected by its 10 repositories in this 20-repo audit (including kopia, velero, litestream, vitess, cloudnative-pg, postgresus, rustic, percona-backup-mongodb, litefs [ARCHIVED], and corso [ARCHIVED])."
+    },
+    {
+      "q": "What is the practical difference between Restic (BSD-2-Clause) and Rustic (Apache-2.0)?",
+      "a": "In CopyLoon's verified catalog, restic/restic carries BSD-2-Clause (38,186 stars, pushed 2026-12-24) and is a long-established encrypted, deduplicated backup tool. rustic-rs/rustic carries Apache-2.0 (3,558 stars, pushed 2026-12-19) and provides Rust-powered encrypted, deduplicated backups. Teams should confirm repository format compatibility, encryption defaults, and feature parity directly in each project's official documentation before migrating live backup stores."
+    },
+    {
+      "q": "Why are pgBackRest, WAL-G, Percona XtraBackup, clickhouse-backup, and Clonezilla excluded from the 20-repo sum?",
+      "a": "All five remain visible inside CopyLoon's 169-platform catalog, yet they are placed in the quote bucket in the December 25, 2026 snapshot because clean-SPDX license metadata was not yet confirmed inside the active OSS dataset. Separating pending entries guarantees strict reproducibility for both the 20-repository count and the 316,808-star total."
+    },
+    {
+      "q": "What does Microsoft 365 backup look like after alcionai/corso's archival?",
+      "a": "Because alcionai/corso (pushed 2024-10-11) is the sole M365 entry in CopyLoon's clean-SPDX OSS list and is [ARCHIVED], organizations have zero active verified clean-SPDX open-source options in this dataset for Microsoft 365 backup. Buyers should budget commercial alternatives such as Rewind ($5.20/user/month avg on SaaS tiers; $30-$52/mo base) or CloudAlly ($5.50/user/seat/month MSP monthly bundle; $8.00/seat/mo alternate bundle), or verify any vendor quotes covering Exchange, SharePoint, OneDrive, and Teams."
+    },
+    {
+      "q": "What real costs remain when deploying zero-license-fee open-source backup tools?",
+      "a": "Beyond $0 software licensing, teams still pay for offsite object storage (for example, Wasabi at $7.99/TB/month with zero separate egress fee; confirm minimum storage duration policy), monitoring and alerting infrastructure, secure off-host encryption-key escrow, periodic upgrade testing, and scheduled manual or automated restore verification."
+    },
+    {
+      "q": "Does passing a clean-SPDX check mean an open-source backup tool satisfies HIPAA, SOC2, GDPR, or cyber-insurance rules?",
+      "a": "No. A clean-SPDX license tag confirms only the repository's published open-source software license identifier in this snapshot. It provides zero warranty of security quality, cyber-insurance underwriting eligibility, HIPAA/SOC2/GDPR certification, or ransomware recovery SLA guarantees."
+    }
+  ],
+  "sources": [
+    { "label": "SPDX License List Official Reference", "url": "https://spdx.org/licenses/" },
+    { "label": "syncthing/syncthing (MPL-2.0)", "url": "https://github.com/syncthing/syncthing" },
+    { "label": "rclone/rclone (MIT)", "url": "https://github.com/rclone/rclone" },
+    { "label": "restic/restic (BSD-2-Clause)", "url": "https://github.com/restic/restic" },
+    { "label": "vitessio/vitess (Apache-2.0)", "url": "https://github.com/vitessio/vitess" },
+    { "label": "rqlite/rqlite (MIT)", "url": "https://github.com/rqlite/rqlite" },
+    { "label": "kopia/kopia (Apache-2.0)", "url": "https://github.com/kopia/kopia" },
+    { "label": "benbjohnson/litestream (Apache-2.0)", "url": "https://github.com/benbjohnson/litestream" },
+    { "label": "vmware-tanzu/velero (Apache-2.0)", "url": "https://github.com/vmware-tanzu/velero" },
+    { "label": "cloudnative-pg/cloudnative-pg (Apache-2.0)", "url": "https://github.com/cloudnative-pg/cloudnative-pg" },
+    { "label": "RostislavDugin/postgresus (Apache-2.0)", "url": "https://github.com/RostislavDugin/postgresus" },
+    { "label": "superfly/litefs (Apache-2.0, ARCHIVED)", "url": "https://github.com/superfly/litefs" },
+    { "label": "rustic-rs/rustic (Apache-2.0)", "url": "https://github.com/rustic-rs/rustic" },
+    { "label": "EnterpriseDB/barman (GPL-3.0)", "url": "https://github.com/EnterpriseDB/barman" },
+    { "label": "mydumper/mydumper (GPL-3.0)", "url": "https://github.com/mydumper/mydumper" },
+    { "label": "gobackup/gobackup (MIT)", "url": "https://github.com/gobackup/gobackup" },
+    { "label": "borgbase/vorta (GPL-3.0)", "url": "https://github.com/borgbase/vorta" },
+    { "label": "borgmatic-collective/borgmatic (GPL-3.0)", "url": "https://github.com/borgmatic-collective/borgmatic" },
+    { "label": "FOGProject/fogproject (GPL-3.0)", "url": "https://github.com/FOGProject/fogproject" },
+    { "label": "percona/percona-backup-mongodb (Apache-2.0)", "url": "https://github.com/percona/percona-backup-mongodb" },
+    { "label": "alcionai/corso (Apache-2.0, ARCHIVED)", "url": "https://github.com/alcionai/corso" },
+    { "label": "Wasabi Hot Cloud Storage Pricing", "url": "https://wasabi.com/pricing" },
+    { "label": "IDrive Official Pricing", "url": "https://www.idrive.com/pricing" },
+    { "label": "Comet Backup Official Pricing", "url": "https://cometbackup.com/pricing" },
+    { "label": "Rewind Official Pricing", "url": "https://rewind.com/pricing/" },
+    { "label": "CloudAlly Official Pricing", "url": "https://www.cloudally.com/pricing/" }
+  ]
+}
