@@ -26,7 +26,10 @@
     },
     "prod": {
       "name": "copy-loon-dir",
-      "routes": [{ "pattern": "copyloon.windseed.app/*", "zone_name": "windseed.app" }],
+      "routes": [
+        { "pattern": "copyloon.windseed.app/*", "zone_name": "windseed.app" },
+        { "pattern": "copyloon-dev.windseed.app/*", "zone_name": "windseed.app" }
+      ],
       "triggers": { "crons": ["37 12 * * *"] },
       "vars": {
         "SITE_STAGE": "prod",
